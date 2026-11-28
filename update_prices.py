@@ -1,0 +1,379 @@
+import json
+import statistics
+import time
+import urllib.error
+import urllib.request
+from datetime import datetime, timezone
+
+HEADERS = {
+    "User-Agent": "TennoWatch-PriceCache/1.0",
+    "Accept": "application/json",
+    "Platform": "pc",
+    "Language": "en",
+}
+
+# Pause between API calls to stay safely below warframe.market's 3 req/sec cap
+REQUEST_DELAY = 0.40
+
+# High-demand Syndicate offerings (add any extra slug here anytime)
+SYNDICATE_ITEMS = [
+    # Pledge Syndicates (25,000 Standing augments & 100k-125k weapons)
+    ("Steel Meridian", "Pledge", "Accumulating Whipclaw", "accumulating_whipclaw", 25000),
+    ("Steel Meridian", "Pledge", "Chromatic Blade", "chromatic_blade", 25000),
+    ("Steel Meridian", "Pledge", "Pilfering Strangledome", "pilfering_strangledome", 25000),
+    ("Steel Meridian", "Pledge", "Venom Dose", "venom_dose", 25000),
+    ("Steel Meridian", "Pledge", "Blazing Pillage", "blazing_pillage", 25000),
+    ("Steel Meridian", "Pledge", "Scattered Justice", "scattered_justice", 25000),
+    ("Arbiters of Hexis", "Pledge", "Gilded Truth", "gilded_truth", 25000),
+    ("Arbiters of Hexis", "Pledge", "Vampire Leech", "vampire_leech", 25000),
+    ("Arbiters of Hexis", "Pledge", "Chromatic Blade", "chromatic_blade", 25000),
+    ("Arbiters of Hexis", "Pledge", "Razorwing Blitz", "razorwing_blitz", 25000),
+    ("Arbiters of Hexis", "Pledge", "Fused Reservoir", "fused_reservoir", 25000),
+    ("Arbiters of Hexis", "Pledge", "Elusive Retribution", "elusive_retribution", 25000),
+    ("Cephalon Suda", "Pledge", "Pilfering Swarm", "pilfering_swarm", 25000),
+    ("Cephalon Suda", "Pledge", "Resonating Quake", "resonating_quake", 25000),
+    ("Cephalon Suda", "Pledge", "Thermal Transfer", "thermal_transfer", 25000),
+    ("Cephalon Suda", "Pledge", "Critical Surge", "critical_surge", 25000),
+    ("Cephalon Suda", "Pledge", "Molecular Fission", "molecular_fission", 25000),
+    ("Cephalon Suda", "Pledge", "Entropy Burst", "entropy_burst", 25000),
+    ("The Perrin Sequence", "Pledge", "Despoil", "despoil", 25000),
+    ("The Perrin Sequence", "Pledge", "Shield of Shadows", "shield_of_shadows", 25000),
+    ("The Perrin Sequence", "Pledge", "Intrepid Stand", "intrepid_stand", 25000),
+    ("The Perrin Sequence", "Pledge", "Blazing Pillage", "blazing_pillage", 25000),
+    ("The Perrin Sequence", "Pledge", "Vampire Leech", "vampire_leech", 25000),
+    ("The Perrin Sequence", "Pledge", "Deadly Sequence", "deadly_sequence", 25000),
+    ("Red Veil", "Pledge", "Despoil", "despoil", 25000),
+    ("Red Veil", "Pledge", "Accumulating Whipclaw", "accumulating_whipclaw", 25000),
+    ("Red Veil", "Pledge", "Pilfering Strangledome", "pilfering_strangledome", 25000),
+    ("Red Veil", "Pledge", "Venom Dose", "venom_dose", 25000),
+    ("Red Veil", "Pledge", "Mesmer Shield", "mesmer_shield", 25000),
+    ("Red Veil", "Pledge", "Gleaming Blight", "gleaming_blight", 25000),
+    ("New Loka", "Pledge", "Pilfering Swarm", "pilfering_swarm", 25000),
+    ("New Loka", "Pledge", "Razorwing Blitz", "razorwing_blitz", 25000),
+    ("New Loka", "Pledge", "Fused Reservoir", "fused_reservoir", 25000),
+    ("New Loka", "Pledge", "Intrepid Stand", "intrepid_stand", 25000),
+    ("New Loka", "Pledge", "Bright Purity", "bright_purity", 25000),
+    ("New Loka", "Pledge", "Winds of Purity", "winds_of_purity", 25000),
+
+    # Hub Syndicates
+    ("The Holdfasts", "Hub", "Molt Augmented", "molt_augmented", 10000),
+    ("The Holdfasts", "Hub", "Molt Efficiency", "molt_efficiency", 7500),
+    ("The Holdfasts", "Hub", "Cascadia Flare", "cascadia_flare", 5500),
+    ("The Holdfasts", "Hub", "Eternal Onslaught", "eternal_onslaught", 5500),
+    ("The Holdfasts", "Hub", "Eternal Eradicate", "eternal_eradicate", 5500),
+    ("Cavia", "Hub", "Melee Influence", "melee_influence", 7500),
+    ("Cavia", "Hub", "Melee Exposure", "melee_exposure", 7500),
+    ("Cavia", "Hub", "Melee Vortex", "melee_vortex", 7500),
+    ("Cavia", "Hub", "Melee Animosity", "melee_animosity", 7500),
+    ("The Hex", "Hub", "Arcane Bellicose", "arcane_bellicose", 7500),
+    ("The Hex", "Hub", "Arcane Crepuscular", "arcane_crepuscular", 7500),
+    ("The Hex", "Hub", "Arcane Camisado", "arcane_camisado", 7500),
+    ("The Hex", "Hub", "Arcane Impetus", "arcane_impetus", 7500),
+    ("The Hex", "Hub", "Primary Crux", "primary_crux", 7500),
+    ("The Hex", "Hub", "Secondary Enervate", "secondary_enervate", 7500),
+    ("Vox Solaris", "Hub", "Magus Lockdown", "magus_lockdown", 10000),
+    ("Vox Solaris", "Hub", "Magus Repair", "magus_repair", 10000),
+    ("Vox Solaris", "Hub", "Magus Melt", "magus_melt", 10000),
+    ("The Quills", "Hub", "Magus Elevate", "magus_elevate", 10000),
+    ("The Quills", "Hub", "Virtuos Shadow", "virtuos_shadow", 10000),
+    ("Ostrons", "Hub", "Exodia Force", "exodia_force", 10000),
+    ("Ostrons", "Hub", "Exodia Hunt", "exodia_hunt", 10000),
+    ("Entrati", "Hub", "Damzav-Vati", "damzav_vati", 20000),
+    ("Entrati", "Hub", "Zazvat-Kar", "zazvat_kar", 20000),
+]
+
+# All 9 Loid Vosfor Arcane Dissolution Collections (200 Vosfor = 3 random unranked arcanes)
+VOSFOR_COLLECTIONS = {
+    "Hollvania Collection": [
+        ("Arcane Hot Shot", "arcane_hot_shot", "Legendary"),
+        ("Arcane Universal Fallout", "arcane_universal_fallout", "Legendary"),
+        ("Arcane Escapist", "arcane_escapist", "Legendary"),
+        ("Arcane Bellicose", "arcane_bellicose", "Rare"),
+        ("Arcane Camisado", "arcane_camisado", "Rare"),
+        ("Arcane Crepuscular", "arcane_crepuscular", "Rare"),
+        ("Arcane Impetus", "arcane_impetus", "Rare"),
+        ("Arcane Truculence", "arcane_truculence", "Rare"),
+        ("Primary Crux", "primary_crux", "Rare"),
+        ("Melee Doughty", "melee_doughty", "Rare"),
+        ("Secondary Enervate", "secondary_enervate", "Rare"),
+    ],
+    "Eidolon Collection": [
+        ("Arcane Energize", "arcane_energize", "Legendary"),
+        ("Arcane Grace", "arcane_grace", "Legendary"),
+        ("Arcane Barrier", "arcane_barrier", "Legendary"),
+        ("Arcane Aegis", "arcane_aegis", "Rare"),
+        ("Arcane Avenger", "arcane_avenger", "Rare"),
+        ("Arcane Fury", "arcane_fury", "Rare"),
+        ("Arcane Precision", "arcane_precision", "Rare"),
+        ("Arcane Rage", "arcane_rage", "Rare"),
+        ("Arcane Ultimatum", "arcane_ultimatum", "Rare"),
+        ("Arcane Arachne", "arcane_arachne", "Rare"),
+        ("Arcane Pulse", "arcane_pulse", "Rare"),
+        ("Arcane Velocity", "arcane_velocity", "Uncommon"),
+        ("Arcane Strike", "arcane_strike", "Uncommon"),
+        ("Arcane Guardian", "arcane_guardian", "Uncommon"),
+        ("Arcane Nullifier", "arcane_nullifier", "Common"),
+        ("Arcane Momentum", "arcane_momentum", "Common"),
+    ],
+    "Cavia Collection": [
+        ("Melee Duplicate", "melee_duplicate", "Legendary"),
+        ("Melee Crescendo", "melee_crescendo", "Legendary"),
+        ("Melee Influence", "melee_influence", "Rare"),
+        ("Melee Exposure", "melee_exposure", "Rare"),
+        ("Melee Vortex", "melee_vortex", "Rare"),
+        ("Melee Animosity", "melee_animosity", "Rare"),
+        ("Melee Retaliation", "melee_retaliation", "Rare"),
+        ("Melee Fortification", "melee_fortification", "Rare"),
+    ],
+    "Duviri Collection": [
+        ("Arcane Reaper", "arcane_reaper", "Rare"),
+        ("Longbow Sharpshot", "longbow_sharpshot", "Rare"),
+        ("Primary Blight", "primary_blight", "Rare"),
+        ("Primary Obstruct", "primary_obstruct", "Rare"),
+        ("Secondary Shiver", "secondary_shiver", "Rare"),
+        ("Shotgun Vendetta", "shotgun_vendetta", "Rare"),
+        ("Magus Aggress", "magus_aggress", "Rare"),
+        ("Arcane Power Ramp", "arcane_power_ramp", "Uncommon"),
+        ("Primary Exhilarate", "primary_exhilarate", "Uncommon"),
+        ("Secondary Outburst", "secondary_outburst", "Uncommon"),
+        ("Arcane Intention", "arcane_intention", "Common"),
+    ],
+    "Holdfasts Collection": [
+        ("Molt Augmented", "molt_augmented", "Rare"),
+        ("Molt Efficiency", "molt_efficiency", "Rare"),
+        ("Molt Reconstruct", "molt_reconstruct", "Rare"),
+        ("Molt Vigor", "molt_vigor", "Rare"),
+        ("Cascadia Flare", "cascadia_flare", "Rare"),
+        ("Cascadia Empowered", "cascadia_empowered", "Rare"),
+        ("Cascadia Overcharge", "cascadia_overcharge", "Rare"),
+        ("Eternal Eradicate", "eternal_eradicate", "Rare"),
+        ("Eternal Onslaught", "eternal_onslaught", "Rare"),
+        ("Emergence Dissipate", "emergence_dissipate", "Rare"),
+        ("Fractalized Reset", "fractalized_reset", "Rare"),
+    ],
+    "Necralisk Collection": [
+        ("Secondary Encumber", "secondary_encumber", "Rare"),
+        ("Arcane Blessing", "arcane_blessing", "Rare"),
+        ("Arcane Steadfast", "arcane_steadfast", "Rare"),
+        ("Arcane Double Back", "arcane_double_back", "Rare"),
+        ("Primary Plated Round", "primary_plated_round", "Rare"),
+        ("Theorem Contagion", "theorem_contagion", "Rare"),
+        ("Theorem Demulcent", "theorem_demulcent", "Rare"),
+        ("Theorem Infection", "theorem_infection", "Rare"),
+        ("Residual Boils", "residual_boils", "Rare"),
+        ("Residual Shock", "residual_shock", "Rare"),
+    ],
+    "Solaris Collection": [
+        ("Magus Lockdown", "magus_lockdown", "Rare"),
+        ("Magus Repair", "magus_repair", "Rare"),
+        ("Magus Melt", "magus_melt", "Rare"),
+        ("Magus Destruct", "magus_destruct", "Rare"),
+        ("Pax Seeker", "pax_seeker", "Rare"),
+        ("Pax Bolt", "pax_bolt", "Rare"),
+        ("Pax Charge", "pax_charge", "Rare"),
+        ("Pax Soar", "pax_soar", "Rare"),
+        ("Virtuos Trojan", "virtuos_trojan", "Uncommon"),
+        ("Magus Anomaly", "magus_anomaly", "Common"),
+    ],
+    "Ostron Collection": [
+        ("Magus Elevate", "magus_elevate", "Rare"),
+        ("Virtuos Shadow", "virtuos_shadow", "Rare"),
+        ("Virtuos Strike", "virtuos_strike", "Rare"),
+        ("Virtuos Fury", "virtuos_fury", "Rare"),
+        ("Exodia Force", "exodia_force", "Rare"),
+        ("Exodia Hunt", "exodia_hunt", "Rare"),
+        ("Exodia Might", "exodia_might", "Rare"),
+        ("Exodia Triumph", "exodia_triumph", "Rare"),
+        ("Exodia Valor", "exodia_valor", "Rare"),
+        ("Magus Husk", "magus_husk", "Uncommon"),
+        ("Magus Vigor", "magus_vigor", "Common"),
+    ],
+    "Steel Path Collection": [
+        ("Primary Merciless", "primary_merciless", "Rare"),
+        ("Primary Deadhead", "primary_deadhead", "Rare"),
+        ("Primary Dexterity", "primary_dexterity", "Rare"),
+        ("Secondary Merciless", "secondary_merciless", "Rare"),
+        ("Secondary Deadhead", "secondary_deadhead", "Rare"),
+        ("Secondary Dexterity", "secondary_dexterity", "Rare"),
+        ("Arcane Pistoleer", "arcane_pistoleer", "Rare"),
+        ("Arcane Blade Charger", "arcane_blade_charger", "Rare"),
+        ("Arcane Primary Charger", "arcane_primary_charger", "Rare"),
+        ("Arcane Tanker", "arcane_tanker", "Rare"),
+        ("Arcane Bodyguard", "arcane_bodyguard", "Rare"),
+    ],
+}
+
+# Relative tier drop weights for Loid's Dissolution packs
+RARITY_TIER_WEIGHTS = {
+    "Common": 0.45,
+    "Uncommon": 0.30,
+    "Rare": 0.20,
+    "Legendary": 0.05,
+}
+
+price_cache = {}
+
+
+def fetch_json(url, retries=3):
+    for attempt in range(retries):
+        req = urllib.request.Request(url, headers=HEADERS)
+        try:
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                time.sleep(REQUEST_DELAY)
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                time.sleep(2.5 * (attempt + 1))
+                continue
+            if e.code == 404:
+                time.sleep(REQUEST_DELAY)
+                return None
+            time.sleep(1.0)
+        except Exception:
+            time.sleep(1.0)
+    return None
+
+
+def get_market_data(slug):
+    if slug in price_cache:
+        return price_cache[slug]
+
+    result = {"rank0": 0.0, "rank5": 0.0, "dailyVolume": 0}
+
+    # 1. Try closed trade statistics (actual completed sales, last 48h then 90d)
+    stats_url = f"https://api.warframe.market/v1/items/{slug}/statistics"
+    stats_resp = fetch_json(stats_url)
+    if stats_resp and "payload" in stats_resp:
+        closed = stats_resp["payload"].get("statistics_closed", {})
+        entries_48h = closed.get("48hours", [])
+        entries_90d = closed.get("90days", [])
+        source = entries_48h if entries_48h else entries_90d[-7:]
+
+        if source:
+            r0_prices = []
+            r5_prices = []
+            all_prices = []
+            r0_vol = 0
+            all_vol = 0
+
+            for row in source:
+                p = row.get("median") or row.get("avg_price") or 0
+                v = row.get("volume", 0)
+                mr = row.get("mod_rank")
+                if p > 0:
+                    all_prices.append(p)
+                    all_vol += v
+                    if mr == 0 or mr is None:
+                        r0_prices.append(p)
+                        r0_vol += v
+                    elif mr >= 5:
+                        r5_prices.append(p)
+
+            days = 2.0 if entries_48h else max(1.0, float(len(source)))
+            result["rank0"] = round(statistics.median(r0_prices or all_prices), 1)
+            result["dailyVolume"] = int(round((r0_vol if r0_prices else all_vol) / days))
+            if r5_prices:
+                result["rank5"] = round(statistics.median(r5_prices), 1)
+
+    # 2. Fallback to v2 live top sell orders if closed stats were empty
+    if result["rank0"] == 0:
+        v2_url = f"https://api.warframe.market/v2/orders/item/{slug}/top"
+        v2_resp = fetch_json(v2_url)
+        if v2_resp and "data" in v2_resp:
+            sells = v2_resp["data"].get("sell", [])
+            r0_sells = [o["platinum"] for o in sells if o.get("rank", 0) == 0]
+            r5_sells = [o["platinum"] for o in sells if o.get("rank", 0) >= 5]
+            if r0_sells:
+                result["rank0"] = round(statistics.median(r0_sells[:5]), 1)
+            if r5_sells and result["rank5"] == 0:
+                result["rank5"] = round(statistics.median(r5_sells[:5]), 1)
+
+    if result["rank5"] == 0 and result["rank0"] > 0:
+        result["rank5"] = round(result["rank0"] * 21, 1)
+
+    price_cache[slug] = result
+    return result
+
+
+def build_prices_json():
+    syndicate_rows = []
+    for syndicate, category, name, slug, cost in SYNDICATE_ITEMS:
+        data = get_market_data(slug)
+        median_price = data["rank0"]
+        if median_price <= 0:
+            continue
+        plat_per_1k = round((median_price / cost) * 1000.0, 2)
+        syndicate_rows.append(
+            {
+                "syndicate": syndicate,
+                "category": category,
+                "itemName": name,
+                "slug": slug,
+                "standingCost": cost,
+                "medianPrice": median_price,
+                "dailyVolume": data["dailyVolume"],
+                "platPer1k": plat_per_1k,
+            }
+        )
+
+    syndicate_rows.sort(key=lambda x: x["platPer1k"], reverse=True)
+
+    vosfor_rows = []
+    for pack_name, items in VOSFOR_COLLECTIONS.items():
+        # Group items by rarity to normalize tier probabilities
+        by_rarity = {}
+        for name, slug, rarity in items:
+            by_rarity.setdefault(rarity, []).append((name, slug, rarity))
+
+        total_tier_weight = sum(RARITY_TIER_WEIGHTS[r] for r in by_rarity)
+        expected_single_arcane = 0.0
+        scored_hits = []
+
+        for rarity, group in by_rarity.items():
+            tier_prob = RARITY_TIER_WEIGHTS[rarity] / total_tier_weight
+            item_prob = tier_prob / len(group)
+            for name, slug, _ in group:
+                data = get_market_data(slug)
+                r0 = data["rank0"]
+                r5 = data["rank5"]
+                expected_single_arcane += r0 * item_prob
+                scored_hits.append(
+                    {
+                        "name": name,
+                        "rarity": rarity,
+                        "rank0Price": r0,
+                        "rank5Price": r5,
+                    }
+                )
+
+        # Each 200-Vosfor pack grants 3 unranked arcanes
+        expected_per_pack = round(expected_single_arcane * 3.0, 2)
+        plat_per_1000_vosfor = round(expected_per_pack * 5.0, 2)
+        scored_hits.sort(key=lambda x: x["rank0Price"], reverse=True)
+
+        vosfor_rows.append(
+            {
+                "packName": pack_name,
+                "vosforCost": 200,
+                "expectedPlatPerPack": expected_per_pack,
+                "platPer1000Vosfor": plat_per_1000_vosfor,
+                "topHits": scored_hits[:4],
+            }
+        )
+
+    vosfor_rows.sort(key=lambda x: x["expectedPlatPerPack"], reverse=True)
+
+    output = {
+        "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "syndicates": syndicate_rows,
+        "vosforPacks": vosfor_rows,
+    }
+
+    with open("prices.json", "w", encoding="utf-8") as f:
+        json.dump(output, f, indent=2)
+
+    print(f"Wrote {len(syndicate_rows)} syndicate items and {len(vosfor_rows)} Vosfor packs.")
+
+
+if __name__ == "__main__":
+    build_prices_json()
