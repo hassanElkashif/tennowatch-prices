@@ -496,7 +496,8 @@ def get_market_data(slug):
     price_cache[slug] = result
     return result
 
-    SEASON_LABELS = {
+
+SEASON_LABELS = {
     "CST_WINTER": "Winter",
     "CST_SPRING": "Spring",
     "CST_SUMMER": "Summer",
