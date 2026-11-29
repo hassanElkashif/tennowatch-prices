@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:04:51Z",
+  "updatedAt": "2026-11-29T10:15:32Z",
   "syndicates": [
     {
       "syndicate": "Ostrons",
@@ -128,7 +128,7 @@
       "slug": "magus_melt",
       "standingCost": 10000,
       "medianPrice": 5.0,
-      "dailyVolume": 26,
+      "dailyVolume": 29,
       "platPer1k": 0.5
     },
     {
@@ -278,7 +278,7 @@
       "slug": "mesmer_shield",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 30,
+      "dailyVolume": 31,
       "platPer1k": 0.4
     },
     {
@@ -378,7 +378,7 @@
       "slug": "razorwing_blitz",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 46,
+      "dailyVolume": 45,
       "platPer1k": 0.36
     },
     {
@@ -388,7 +388,7 @@
       "slug": "despoil",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 34,
+      "dailyVolume": 35,
       "platPer1k": 0.36
     },
     {
@@ -398,7 +398,7 @@
       "slug": "despoil",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 34,
+      "dailyVolume": 35,
       "platPer1k": 0.36
     },
     {
@@ -428,7 +428,7 @@
       "slug": "razorwing_blitz",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 46,
+      "dailyVolume": 45,
       "platPer1k": 0.36
     },
     {
@@ -458,7 +458,7 @@
       "slug": "eternal_eradicate",
       "standingCost": 5500,
       "medianPrice": 2.0,
-      "dailyVolume": 80,
+      "dailyVolume": 70,
       "platPer1k": 0.36
     },
     {
@@ -468,7 +468,7 @@
       "slug": "pilfering_strangledome",
       "standingCost": 25000,
       "medianPrice": 8.0,
-      "dailyVolume": 31,
+      "dailyVolume": 32,
       "platPer1k": 0.32
     },
     {
@@ -478,7 +478,7 @@
       "slug": "pilfering_strangledome",
       "standingCost": 25000,
       "medianPrice": 8.0,
-      "dailyVolume": 31,
+      "dailyVolume": 32,
       "platPer1k": 0.32
     },
     {
@@ -488,7 +488,7 @@
       "slug": "molt_augmented",
       "standingCost": 10000,
       "medianPrice": 3.0,
-      "dailyVolume": 278,
+      "dailyVolume": 294,
       "platPer1k": 0.3
     },
     {
@@ -508,7 +508,7 @@
       "slug": "melee_influence",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 187,
+      "dailyVolume": 209,
       "platPer1k": 0.27
     },
     {
@@ -518,7 +518,7 @@
       "slug": "melee_exposure",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 200,
+      "dailyVolume": 221,
       "platPer1k": 0.27
     },
     {
@@ -528,7 +528,7 @@
       "slug": "melee_vortex",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 47,
+      "dailyVolume": 46,
       "platPer1k": 0.27
     },
     {
@@ -558,7 +558,7 @@
       "slug": "arcane_crepuscular",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 115,
+      "dailyVolume": 126,
       "platPer1k": 0.27
     },
     {
@@ -568,7 +568,7 @@
       "slug": "arcane_camisado",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 208,
+      "dailyVolume": 210,
       "platPer1k": 0.27
     },
     {
@@ -598,7 +598,7 @@
       "slug": "secondary_enervate",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 194,
+      "dailyVolume": 206,
       "platPer1k": 0.27
     }
   ],
@@ -734,8 +734,8 @@
     {
       "packName": "Solaris Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 22.66,
-      "platPer1000Vosfor": 113.3,
+      "expectedPlatPerPack": 22.62,
+      "platPer1000Vosfor": 113.1,
       "topHits": [
         {
           "name": "Pax Soar",
@@ -758,8 +758,8 @@
         {
           "name": "Pax Charge",
           "rarity": "Rare",
-          "rank0Price": 8.0,
-          "rank5Price": 168.0
+          "rank0Price": 7.5,
+          "rank5Price": 157.5
         }
       ]
     },
@@ -869,7 +869,7 @@
           "name": "Molt Augmented",
           "rarity": "Rare",
           "rank0Price": 3.0,
-          "rank5Price": 36.0
+          "rank5Price": 35.5
         },
         {
           "name": "Molt Efficiency",
@@ -894,7 +894,7 @@
   ],
   "shopRolls": {
     "source": "wiki.warframe.com",
-    "scrapedAt": "2026-11-29T10:04:51Z",
+    "scrapedAt": "2026-11-29T10:15:32Z",
     "codaActiveBatch": "Batch B",
     "coda": {
       "Coda Bassocyst": {
@@ -949,5 +949,174 @@
       }
     }
   },
-  "calendar1999": null
+  "calendar1999": {
+    "season": "Spring",
+    "yearIteration": 25,
+    "expiry": "2026-11-30T00:00:00Z",
+    "prizes": [
+      {
+        "day": 94,
+        "options": [
+          {
+            "name": "3 Day Resource Drop Chance Booster",
+            "raw": "/Lotus/Types/StoreItems/Boosters/ResourceDropChance3DayStoreItem"
+          },
+          {
+            "name": "3 Day Mod Drop Chance Booster",
+            "raw": "/Lotus/Types/StoreItems/Boosters/ModDropChanceBooster3DayStoreItem"
+          }
+        ]
+      },
+      {
+        "day": 109,
+        "options": [
+          {
+            "name": "Arcane Enhancements",
+            "raw": "/Lotus/StoreItems/Types/BoosterPacks/CalendarArtifactPack"
+          },
+          {
+            "name": "Exilus Weapon Adapter Blueprint",
+            "raw": "/Lotus/StoreItems/Types/Recipes/Components/WeaponUtilityUnlockerBlueprint"
+          }
+        ]
+      },
+      {
+        "day": 128,
+        "options": [
+          {
+            "name": "Vosfor Cache",
+            "raw": "/Lotus/Types/StoreItems/Packages/Calendar/CalendarVosforPack"
+          },
+          {
+            "name": "Archon Crystal Violet",
+            "raw": "/Lotus/StoreItems/Types/Gameplay/NarmerSorties/ArchonCrystalViolet"
+          }
+        ]
+      },
+      {
+        "day": 147,
+        "options": [
+          {
+            "name": "Weapon Primary Arcane Unlocker",
+            "raw": "/Lotus/StoreItems/Types/Items/MiscItems/WeaponPrimaryArcaneUnlocker"
+          },
+          {
+            "name": "Riven",
+            "raw": "/Lotus/StoreItems/Types/BoosterPacks/CalendarRivenPack"
+          }
+        ]
+      },
+      {
+        "day": 163,
+        "options": [
+          {
+            "name": "6,000 Endo",
+            "raw": "/Lotus/StoreItems/Upgrades/Mods/FusionBundles/CircuitSilverSteelPathFusionBundle"
+          },
+          {
+            "name": "Secondary Arcane Adapter",
+            "raw": "/Lotus/StoreItems/Types/Items/MiscItems/WeaponSecondaryArcaneUnlocker"
+          }
+        ]
+      },
+      {
+        "day": 177,
+        "options": [
+          {
+            "name": "Arcane Enhancements: Double Pack",
+            "raw": "/Lotus/StoreItems/Types/BoosterPacks/CalendarMajorArtifactPack"
+          },
+          {
+            "name": "Aura Forma Blueprint",
+            "raw": "/Lotus/StoreItems/Types/Recipes/Components/FormaAuraBlueprint"
+          }
+        ]
+      }
+    ],
+    "challenges": [
+      {
+        "day": 91,
+        "title": "Demonstration of power",
+        "description": "Kill 150 Enemies with Abilities"
+      },
+      {
+        "day": 98,
+        "title": "Starve the beast",
+        "description": "Destroy 75 Containers"
+      },
+      {
+        "day": 123,
+        "title": "Punish Scaldra",
+        "description": "Kill 350 Scaldra Troops"
+      },
+      {
+        "day": 135,
+        "title": "Purge the infection",
+        "description": "Kill 500 Techrot"
+      },
+      {
+        "day": 155,
+        "title": "Tankless Work",
+        "description": "Destroy 1 Tanks"
+      },
+      {
+        "day": 165,
+        "title": "By The Blade",
+        "description": "Kill 500 Enemies with Melee Weapons"
+      }
+    ],
+    "overrides": [
+      {
+        "day": 97,
+        "options": [
+          {
+            "name": "Thick Skin",
+            "description": "Gain +250 Armor."
+          },
+          {
+            "name": "Bottled Lightning",
+            "description": "Add 25% Status Damage and Electricity Status Chance to all weapons."
+          },
+          {
+            "name": "Emergency Medicine",
+            "description": "All restoration effects provided by Orb pickups increased by 25%."
+          }
+        ]
+      },
+      {
+        "day": 142,
+        "options": [
+          {
+            "name": "Electric Damage Per Distance",
+            "description": ""
+          },
+          {
+            "name": "Heavy Javelin",
+            "description": "Heavy melee attacks trigger Radial Javelin with 3m range and 1000 damage scaling both with combo multiplier."
+          },
+          {
+            "name": "Magnetic Menace",
+            "description": "Every 5th ability cast applies a Magnetic Status Effect to an enemy in front of you within 50m."
+          }
+        ]
+      },
+      {
+        "day": 159,
+        "options": [
+          {
+            "name": "Thick Skin",
+            "description": "Gain +250 Armor."
+          },
+          {
+            "name": "Emergency Medicine",
+            "description": "All restoration effects provided by Orb pickups increased by 25%."
+          },
+          {
+            "name": "Bottled Lightning",
+            "description": "Add 25% Status Damage and Electricity Status Chance to all weapons."
+          }
+        ]
+      }
+    ]
+  }
 }
