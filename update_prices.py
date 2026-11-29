@@ -523,7 +523,7 @@ def fetch_calendar_1999():
         "Accept-Encoding": "gzip",
     }
     urls = [
-        "https://content.warframe.com/dynamic/worldState.php",
+        "https://raw.githubusercontent.com/calamity-inc/warframe-worldstate-history/senpai/worldState.json",
         "https://api.warframe.com/cdn/worldState.php",
     ]
 
