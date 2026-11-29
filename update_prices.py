@@ -1,23 +1,29 @@
+import html
 import json
+import re
 import statistics
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
 HEADERS = {
-    "User-Agent": "TennoWatch-PriceCache/1.0",
+    "User-Agent": "TennoWatch-PriceCache/1.1 (GitHubActions)",
     "Accept": "application/json",
     "Platform": "pc",
     "Language": "en",
 }
 
-# Pause between API calls to stay safely below warframe.market's 3 req/sec cap
+WIKI_HEADERS = {
+    "User-Agent": "TennoWatch-PriceCache/1.1 (https://github.com)",
+    "Accept": "application/json, text/html",
+}
+
 REQUEST_DELAY = 0.40
 
-# High-demand Syndicate offerings (add any extra slug here anytime)
 SYNDICATE_ITEMS = [
-    # Pledge Syndicates (25,000 Standing augments & 100k-125k weapons)
+    # Pledge Syndicates
     ("Steel Meridian", "Pledge", "Accumulating Whipclaw", "accumulating_whipclaw", 25000),
     ("Steel Meridian", "Pledge", "Chromatic Blade", "chromatic_blade", 25000),
     ("Steel Meridian", "Pledge", "Pilfering Strangledome", "pilfering_strangledome", 25000),
@@ -82,7 +88,6 @@ SYNDICATE_ITEMS = [
     ("Entrati", "Hub", "Zazvat-Kar", "zazvat_kar", 20000),
 ]
 
-# All 9 Loid Vosfor Arcane Dissolution Collections (200 Vosfor = 3 random unranked arcanes)
 VOSFOR_COLLECTIONS = {
     "Hollvania Collection": [
         ("Arcane Hot Shot", "arcane_hot_shot", "Legendary"),
@@ -203,7 +208,6 @@ VOSFOR_COLLECTIONS = {
     ],
 }
 
-# Relative tier drop weights for Loid's Dissolution packs
 RARITY_TIER_WEIGHTS = {
     "Common": 0.45,
     "Uncommon": 0.30,
@@ -211,27 +215,227 @@ RARITY_TIER_WEIGHTS = {
     "Legendary": 0.05,
 }
 
+CODA_BATCH_A = [
+    "Dual Coda Torxica",
+    "Coda Sporothrix",
+    "Coda Hema",
+    "Coda Mire",
+    "Coda Motovore",
+    "Coda Catabolyst",
+    "Coda Pox",
+]
+
+CODA_BATCH_B = [
+    "Coda Bassocyst",
+    "Coda Bubonico",
+    "Coda Pathocyst",
+    "Coda Synapse",
+    "Coda Hirudo",
+    "Coda Caustacyst",
+    "Coda Tysis",
+]
+
+TENET_ERGO_WEAPONS = [
+    "Tenet Exec",
+    "Tenet Grigori",
+    "Tenet Agendus",
+    "Tenet Livia",
+    "Tenet Ferrox",
+]
+
+ELEMENT_REGEX = r"(Impact|Heat|Cold|Electric(?:ity)?|Toxin|Magnetic|Radiation)"
+
 price_cache = {}
 
 
-def fetch_json(url, retries=3):
+def fetch_url(url, headers=None, retries=3, delay=REQUEST_DELAY):
+    req_headers = headers or HEADERS
     for attempt in range(retries):
-        req = urllib.request.Request(url, headers=HEADERS)
+        req = urllib.request.Request(url, headers=req_headers)
         try:
-            with urllib.request.urlopen(req, timeout=15) as resp:
-                time.sleep(REQUEST_DELAY)
-                return json.loads(resp.read().decode("utf-8"))
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                if delay:
+                    time.sleep(delay)
+                return resp.read().decode("utf-8", errors="replace")
         except urllib.error.HTTPError as e:
             if e.code == 429:
                 time.sleep(2.5 * (attempt + 1))
                 continue
             if e.code == 404:
-                time.sleep(REQUEST_DELAY)
+                if delay:
+                    time.sleep(delay)
                 return None
             time.sleep(1.0)
         except Exception:
             time.sleep(1.0)
     return None
+
+
+def fetch_json(url, headers=None, retries=3, delay=REQUEST_DELAY):
+    raw = fetch_url(url, headers=headers, retries=retries, delay=delay)
+    if not raw:
+        return None
+    try:
+        return json.loads(raw)
+    except json.JSONDecodeError:
+        return None
+
+
+def canonical_element(name):
+    lower = name.strip().lower()
+    if lower.startswith("electric"):
+        return "Electricity"
+    return lower.capitalize()
+
+
+def fetch_wiki_html(page_title):
+    encoded = urllib.parse.quote(page_title)
+    api_urls = [
+        f"https://wiki.warframe.com/api.php?action=parse&page={encoded}&prop=text&format=json",
+        f"https://wiki.warframe.com/w/api.php?action=parse&page={encoded}&prop=text&format=json",
+    ]
+    for api_url in api_urls:
+        data = fetch_json(api_url, headers=WIKI_HEADERS, retries=2, delay=0.5)
+        if data and "parse" in data and "text" in data["parse"]:
+            text_obj = data["parse"]["text"]
+            if isinstance(text_obj, dict) and "*" in text_obj:
+                return text_obj["*"]
+            if isinstance(text_obj, str):
+                return text_obj
+
+    return fetch_url(
+        f"https://wiki.warframe.com/w/{encoded}",
+        headers=WIKI_HEADERS,
+        retries=2,
+        delay=0.5,
+    )
+
+
+def normalize_wiki_html(raw_html):
+    # Preserve element names hidden inside icon alt/title/data-param attributes
+    attr_pattern = re.compile(
+        r'<(?P<tag>img|a|span)\b[^>]*(?:alt|title|data-param|href)="[^"]*?'
+        + ELEMENT_REGEX
+        + r'[^"]*?"[^>]*>',
+        re.IGNORECASE,
+    )
+
+    def inject_element(match):
+        elem = canonical_element(match.group(2))
+        return f"{match.group(0)} {elem} "
+
+    return attr_pattern.sub(inject_element, raw_html)
+
+
+def strip_html(fragment):
+    text = re.sub(r"<script[^>]*>.*?</script>", " ", fragment, flags=re.S | re.I)
+    text = re.sub(r"<style[^>]*>.*?</style>", " ", text, flags=re.S | re.I)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = html.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def extract_roll_from_text(text):
+    # Match "54.2% Toxin" or "Toxin 54.2%" closely paired so stats tables are ignored
+    patterns = [
+        (
+            re.compile(
+                r"(\d{2}(?:\.\d+)?)\s*%[^A-Za-z0-9]{0,25}?" + ELEMENT_REGEX + r"\b",
+                re.IGNORECASE,
+            ),
+            1,
+            2,
+        ),
+        (
+            re.compile(
+                r"\b" + ELEMENT_REGEX + r"[^A-Za-z0-9]{0,25}?(\d{2}(?:\.\d+)?)\s*%",
+                re.IGNORECASE,
+            ),
+            2,
+            1,
+        ),
+    ]
+    for pattern, pct_idx, elem_idx in patterns:
+        for match in pattern.finditer(text):
+            pct = float(match.group(pct_idx))
+            if 25.0 <= pct <= 60.0:
+                return {
+                    "element": canonical_element(match.group(elem_idx)),
+                    "bonus": round(pct, 1),
+                }
+    return None
+
+
+def parse_wiki_rolls(raw_html, weapon_names):
+    found = {}
+    if not raw_html:
+        return found
+
+    normalized = normalize_wiki_html(raw_html)
+
+    # Pass 1: Parse table rows (<tr>...</tr>)
+    rows = re.findall(r"<tr\b[^>]*>.*?</tr>", normalized, flags=re.S | re.I)
+    for row in rows:
+        row_text = strip_html(row)
+        for weapon in weapon_names:
+            if weapon in found:
+                continue
+            if weapon.lower() in row_text.lower():
+                roll = extract_roll_from_text(row_text)
+                if roll:
+                    found[weapon] = roll
+
+    # Pass 2: Fallback scan in narrow text window after weapon name (for card/div layouts)
+    if len(found) < len(weapon_names):
+        full_text = strip_html(normalized)
+        lower_full = full_text.lower()
+        for weapon in weapon_names:
+            if weapon in found:
+                continue
+            start = 0
+            w_lower = weapon.lower()
+            while True:
+                idx = lower_full.find(w_lower, start)
+                if idx == -1:
+                    break
+                window = full_text[idx : idx + 140]
+                roll = extract_roll_from_text(window)
+                if roll:
+                    found[weapon] = roll
+                    break
+                start = idx + len(w_lower)
+
+    return found
+
+
+def fetch_shop_rolls():
+    coda_html = fetch_wiki_html("Coda_Weapons")
+    coda_rolls = parse_wiki_rolls(coda_html, CODA_BATCH_A + CODA_BATCH_B)
+
+    batch_a_hits = sum(1 for w in CODA_BATCH_A if w in coda_rolls)
+    batch_b_hits = sum(1 for w in CODA_BATCH_B if w in coda_rolls)
+    active_batch = None
+    if batch_a_hits > batch_b_hits:
+        active_batch = "Batch A"
+    elif batch_b_hits > batch_a_hits:
+        active_batch = "Batch B"
+
+    tenet_rolls = {}
+    for page in ("Tenet_Weapons", "Ergo_Glast"):
+        page_html = fetch_wiki_html(page)
+        parsed = parse_wiki_rolls(page_html, TENET_ERGO_WEAPONS)
+        for weapon, roll in parsed.items():
+            tenet_rolls.setdefault(weapon, roll)
+        if len(tenet_rolls) == len(TENET_ERGO_WEAPONS):
+            break
+
+    return {
+        "source": "wiki.warframe.com",
+        "scrapedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "codaActiveBatch": active_batch,
+        "coda": coda_rolls,
+        "tenet": tenet_rolls,
+    }
 
 
 def get_market_data(slug):
@@ -240,7 +444,6 @@ def get_market_data(slug):
 
     result = {"rank0": 0.0, "rank5": 0.0, "dailyVolume": 0}
 
-    # 1. Try closed trade statistics (actual completed sales, last 48h then 90d)
     stats_url = f"https://api.warframe.market/v1/items/{slug}/statistics"
     stats_resp = fetch_json(stats_url)
     if stats_resp and "payload" in stats_resp:
@@ -275,7 +478,6 @@ def get_market_data(slug):
             if r5_prices:
                 result["rank5"] = round(statistics.median(r5_prices), 1)
 
-    # 2. Fallback to v2 live top sell orders if closed stats were empty
     if result["rank0"] == 0:
         v2_url = f"https://api.warframe.market/v2/orders/item/{slug}/top"
         v2_resp = fetch_json(v2_url)
@@ -320,7 +522,6 @@ def build_prices_json():
 
     vosfor_rows = []
     for pack_name, items in VOSFOR_COLLECTIONS.items():
-        # Group items by rarity to normalize tier probabilities
         by_rarity = {}
         for name, slug, rarity in items:
             by_rarity.setdefault(rarity, []).append((name, slug, rarity))
@@ -346,7 +547,6 @@ def build_prices_json():
                     }
                 )
 
-        # Each 200-Vosfor pack grants 3 unranked arcanes
         expected_per_pack = round(expected_single_arcane * 3.0, 2)
         plat_per_1000_vosfor = round(expected_per_pack * 5.0, 2)
         scored_hits.sort(key=lambda x: x["rank0Price"], reverse=True)
@@ -363,16 +563,22 @@ def build_prices_json():
 
     vosfor_rows.sort(key=lambda x: x["expectedPlatPerPack"], reverse=True)
 
+    shop_rolls = fetch_shop_rolls()
+
     output = {
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "syndicates": syndicate_rows,
         "vosforPacks": vosfor_rows,
+        "shopRolls": shop_rolls,
     }
 
     with open("prices.json", "w", encoding="utf-8") as f:
         json.dump(output, f, indent=2)
 
-    print(f"Wrote {len(syndicate_rows)} syndicate items and {len(vosfor_rows)} Vosfor packs.")
+    print(
+        f"Wrote {len(syndicate_rows)} syndicate items, {len(vosfor_rows)} Vosfor packs, "
+        f"{len(shop_rolls['coda'])} Coda rolls, and {len(shop_rolls['tenet'])} Tenet rolls."
+    )
 
 
 if __name__ == "__main__":
