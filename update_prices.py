@@ -515,12 +515,41 @@ def clean_lotus_path(path):
 
 
 def fetch_calendar_1999():
-    world = fetch_json("https://api.warframe.com/cdn/worldState.php", delay=0)
+    import gzip
+
+    ws_headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+        "Accept": "application/json, text/plain, */*",
+        "Accept-Encoding": "gzip",
+    }
+    urls = [
+        "https://content.warframe.com/dynamic/worldState.php",
+        "https://api.warframe.com/cdn/worldState.php",
+    ]
+
+    world = None
+    for url in urls:
+        req = urllib.request.Request(url, headers=ws_headers)
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                raw_bytes = resp.read()
+                if resp.headers.get("Content-Encoding") == "gzip" or raw_bytes[:2] == b"\x1f\x8b":
+                    raw_bytes = gzip.decompress(raw_bytes)
+                world = json.loads(raw_bytes.decode("utf-8", errors="replace"))
+                if world and world.get("KnownCalendarSeasons"):
+                    print(f"Loaded worldState from {url}")
+                    break
+                print(f"No KnownCalendarSeasons in {url}")
+                world = None
+        except Exception as e:
+            print(f"worldState fetch failed for {url}: {e}")
+
     if not world or not world.get("KnownCalendarSeasons"):
         return None
 
     langs = fetch_json(
         "https://raw.githubusercontent.com/WFCD/warframe-worldstate-data/master/data/languages.json",
+        headers=WIKI_HEADERS,
         delay=0,
     ) or {}
     langs_lower = {k.lower(): v for k, v in langs.items() if isinstance(v, dict)}
@@ -574,8 +603,10 @@ def fetch_calendar_1999():
             overrides.append({"day": day_num, "options": day_upgrades})
 
     exp_ms = int(active.get("Expiry", {}).get("$date", {}).get("$numberLong", 0))
+    season_name = SEASON_LABELS.get(active.get("Season", ""), active.get("Season", "Unknown"))
+    print(f"Parsed 1999 Calendar: {season_name} ({len(prizes)} prize stops, {len(challenges)} challenges)")
     return {
-        "season": SEASON_LABELS.get(active.get("Season", ""), active.get("Season", "Unknown")),
+        "season": season_name,
         "yearIteration": active.get("YearIteration", 1),
         "expiry": datetime.fromtimestamp(exp_ms / 1000, tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if exp_ms else None,
         "prizes": prizes,
