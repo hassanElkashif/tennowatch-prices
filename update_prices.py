@@ -496,7 +496,92 @@ def get_market_data(slug):
     price_cache[slug] = result
     return result
 
+    SEASON_LABELS = {
+    "CST_WINTER": "Winter",
+    "CST_SPRING": "Spring",
+    "CST_SUMMER": "Summer",
+    "CST_AUTUMN": "Autumn",
+}
 
+
+def clean_lotus_path(path):
+    if not path:
+        return ""
+    slug = path.rstrip("/").split("/")[-1]
+    slug = re.sub(r"^(Calendar|Hex|Season)", "", slug)
+    slug = re.sub(r"([a-z0-9])([A-Z])", r"\1 \2", slug)
+    return slug.strip()
+
+
+def fetch_calendar_1999():
+    world = fetch_json("https://api.warframe.com/cdn/worldState.php", delay=0)
+    if not world or not world.get("KnownCalendarSeasons"):
+        return None
+
+    langs = fetch_json(
+        "https://raw.githubusercontent.com/WFCD/warframe-worldstate-data/master/data/languages.json",
+        delay=0,
+    ) or {}
+    langs_lower = {k.lower(): v for k, v in langs.items() if isinstance(v, dict)}
+
+    now_ms = int(time.time() * 1000)
+    seasons = world["KnownCalendarSeasons"]
+    active = seasons[0]
+    for s in seasons:
+        act = int(s.get("Activation", {}).get("$date", {}).get("$numberLong", 0))
+        exp = int(s.get("Expiry", {}).get("$date", {}).get("$numberLong", 0))
+        if act <= now_ms <= exp:
+            active = s
+            break
+
+    def resolve(path):
+        if not path:
+            return {"name": "", "desc": ""}
+        entry = langs.get(path) or langs_lower.get(path.lower())
+        if entry:
+            return {
+                "name": entry.get("value") or clean_lotus_path(path),
+                "desc": entry.get("desc") or "",
+            }
+        return {"name": clean_lotus_path(path), "desc": ""}
+
+    prizes, challenges, overrides = [], [], []
+    for day_obj in active.get("Days", []):
+        day_num = day_obj.get("day", 0)
+        day_rewards, day_upgrades = [], []
+        for ev in day_obj.get("events", []):
+            ev_type = ev.get("type", "")
+            if ev_type == "CET_REWARD":
+                info = resolve(ev.get("reward", ""))
+                day_rewards.append({"name": info["name"], "raw": ev.get("reward", "")})
+            elif ev_type == "CET_CHALLENGE":
+                info = resolve(ev.get("challenge", ""))
+                challenges.append({
+                    "day": day_num,
+                    "title": info["name"],
+                    "description": info["desc"],
+                })
+            elif ev_type == "CET_UPGRADE":
+                info = resolve(ev.get("upgrade", ""))
+                day_upgrades.append({
+                    "name": info["name"],
+                    "description": info["desc"],
+                })
+        if day_rewards:
+            prizes.append({"day": day_num, "options": day_rewards})
+        if day_upgrades:
+            overrides.append({"day": day_num, "options": day_upgrades})
+
+    exp_ms = int(active.get("Expiry", {}).get("$date", {}).get("$numberLong", 0))
+    return {
+        "season": SEASON_LABELS.get(active.get("Season", ""), active.get("Season", "Unknown")),
+        "yearIteration": active.get("YearIteration", 1),
+        "expiry": datetime.fromtimestamp(exp_ms / 1000, tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if exp_ms else None,
+        "prizes": prizes,
+        "challenges": challenges,
+        "overrides": overrides,
+    }
+    
 def build_prices_json():
     syndicate_rows = []
     for syndicate, category, name, slug, cost in SYNDICATE_ITEMS:
