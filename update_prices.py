@@ -649,12 +649,14 @@ def build_prices_json():
     vosfor_rows.sort(key=lambda x: x["expectedPlatPerPack"], reverse=True)
 
     shop_rolls = fetch_shop_rolls()
-
+    calendar_1999 = fetch_calendar_1999()
+    
     output = {
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "syndicates": syndicate_rows,
         "vosforPacks": vosfor_rows,
         "shopRolls": shop_rolls,
+        "calendar1999": calendar_1999,
     }
 
     with open("prices.json", "w", encoding="utf-8") as f:
