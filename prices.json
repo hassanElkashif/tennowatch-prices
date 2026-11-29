@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:54:39Z",
+  "updatedAt": "2026-11-29T10:04:51Z",
   "syndicates": [
     {
       "syndicate": "Ostrons",
@@ -82,16 +82,6 @@
       "platPer1k": 0.55
     },
     {
-      "syndicate": "Arbiters of Hexis",
-      "category": "Pledge",
-      "itemName": "Vampire Leech",
-      "slug": "vampire_leech",
-      "standingCost": 25000,
-      "medianPrice": 13.0,
-      "dailyVolume": 8,
-      "platPer1k": 0.52
-    },
-    {
       "syndicate": "Cephalon Suda",
       "category": "Pledge",
       "itemName": "Critical Surge",
@@ -102,14 +92,24 @@
       "platPer1k": 0.52
     },
     {
+      "syndicate": "Arbiters of Hexis",
+      "category": "Pledge",
+      "itemName": "Vampire Leech",
+      "slug": "vampire_leech",
+      "standingCost": 25000,
+      "medianPrice": 12.5,
+      "dailyVolume": 8,
+      "platPer1k": 0.5
+    },
+    {
       "syndicate": "The Perrin Sequence",
       "category": "Pledge",
       "itemName": "Vampire Leech",
       "slug": "vampire_leech",
       "standingCost": 25000,
-      "medianPrice": 13.0,
+      "medianPrice": 12.5,
       "dailyVolume": 8,
-      "platPer1k": 0.52
+      "platPer1k": 0.5
     },
     {
       "syndicate": "Vox Solaris",
@@ -218,7 +218,7 @@
       "slug": "resonating_quake",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 26,
+      "dailyVolume": 27,
       "platPer1k": 0.4
     },
     {
@@ -238,7 +238,7 @@
       "slug": "molecular_fission",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 24,
+      "dailyVolume": 25,
       "platPer1k": 0.4
     },
     {
@@ -248,7 +248,7 @@
       "slug": "shield_of_shadows",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 10,
+      "dailyVolume": 8,
       "platPer1k": 0.4
     },
     {
@@ -338,7 +338,7 @@
       "slug": "chromatic_blade",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 16,
+      "dailyVolume": 18,
       "platPer1k": 0.36
     },
     {
@@ -348,7 +348,7 @@
       "slug": "venom_dose",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 43,
+      "dailyVolume": 42,
       "platPer1k": 0.36
     },
     {
@@ -358,7 +358,7 @@
       "slug": "gilded_truth",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 36,
+      "dailyVolume": 37,
       "platPer1k": 0.36
     },
     {
@@ -368,7 +368,7 @@
       "slug": "chromatic_blade",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 16,
+      "dailyVolume": 18,
       "platPer1k": 0.36
     },
     {
@@ -418,7 +418,7 @@
       "slug": "venom_dose",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 43,
+      "dailyVolume": 42,
       "platPer1k": 0.36
     },
     {
@@ -702,8 +702,8 @@
     {
       "packName": "Eidolon Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 25.21,
-      "platPer1000Vosfor": 126.05,
+      "expectedPlatPerPack": 25.16,
+      "platPer1000Vosfor": 125.8,
       "topHits": [
         {
           "name": "Arcane Momentum",
@@ -894,7 +894,7 @@
   ],
   "shopRolls": {
     "source": "wiki.warframe.com",
-    "scrapedAt": "2026-11-29T09:54:35Z",
+    "scrapedAt": "2026-11-29T10:04:51Z",
     "codaActiveBatch": "Batch B",
     "coda": {
       "Coda Bassocyst": {
