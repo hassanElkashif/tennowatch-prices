@@ -902,6 +902,7 @@ def build_prices_json():
 
     shop_rolls = fetch_shop_rolls()
     calendar_1999 = fetch_calendar_1999()
+    prime_relics = fetch_prime_relics()
     
     output = {
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -909,6 +910,7 @@ def build_prices_json():
         "vosforPacks": vosfor_rows,
         "shopRolls": shop_rolls,
         "calendar1999": calendar_1999,
+        "primeRelics": prime_relics,
     }
 
     with open("prices.json", "w", encoding="utf-8") as f:
