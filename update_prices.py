@@ -613,6 +613,226 @@ def fetch_calendar_1999():
         "challenges": challenges,
         "overrides": overrides,
     }
+RELIC_NAME_RE = re.compile(r"\b(Lith|Meso|Neo|Axi)\s+([A-Z]\d+)\s+Relic\b", re.IGNORECASE)
+
+ITEM_CATEGORY_FILES = [
+    ("Warframes.json", "Warframes"),
+    ("Primary.json", "Weapons"),
+    ("Secondary.json", "Weapons"),
+    ("Melee.json", "Weapons"),
+    ("Sentinels.json", "Companions"),
+    ("Pets.json", "Companions"),
+    ("Archwing.json", "Archwing"),
+    ("Arch-Gun.json", "Archwing"),
+    ("Arch-Melee.json", "Archwing"),
+]
+
+META_FARM_NODES = {
+    "Lith": "Hepit, Void (Capture)",
+    "Meso": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+    "Neo": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+    "Axi": "Apollo, Lua (Disruption)",
+}
+
+
+def _collect_relics_from_obj(obj, out_set):
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k == "itemName" and isinstance(v, str):
+                m = RELIC_NAME_RE.search(v)
+                if m:
+                    out_set.add(f"{m.group(1).capitalize()} {m.group(2).upper()}")
+            else:
+                _collect_relics_from_obj(v, out_set)
+    elif isinstance(obj, list):
+        for entry in obj:
+            _collect_relics_from_obj(entry, out_set)
+
+
+def fetch_prime_relics():
+    import gzip
+
+    ws_headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+        "Accept": "application/json, text/plain, */*",
+        "Accept-Encoding": "gzip",
+    }
+
+    # 1. Active mission-drop relics
+    mission_data = (
+        fetch_json("https://drops.warframestat.us/data/missionRewards.json", headers=WIKI_HEADERS, delay=0)
+        or fetch_json(
+            "https://raw.githubusercontent.com/WFCD/warframe-drop-data/gh-pages/data/missionRewards.json",
+            headers=WIKI_HEADERS,
+            delay=0,
+        )
+    )
+    dropping_relics = set()
+    if mission_data:
+        _collect_relics_from_obj(mission_data, dropping_relics)
+
+    # 2. Active Prime Resurgence relics from Varzia (worldState mirror)
+    resurgence_relics = set()
+    resurgence_expiry = None
+    world = None
+    for url in (
+        "https://raw.githubusercontent.com/calamity-inc/warframe-worldstate-history/senpai/worldState.json",
+        "https://api.warframe.com/cdn/worldState.php",
+    ):
+        req = urllib.request.Request(url, headers=ws_headers)
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                raw_bytes = resp.read()
+                if resp.headers.get("Content-Encoding") == "gzip" or raw_bytes[:2] == b"\x1f\x8b":
+                    raw_bytes = gzip.decompress(raw_bytes)
+                world = json.loads(raw_bytes.decode("utf-8", errors="replace"))
+                if world:
+                    break
+        except Exception:
+            world = None
+
+    if world and world.get("PrimeVaultTraders"):
+        langs = fetch_json(
+            "https://raw.githubusercontent.com/WFCD/warframe-worldstate-data/master/data/languages.json",
+            headers=WIKI_HEADERS,
+            delay=0,
+        ) or {}
+        langs_lower = {k.lower(): v for k, v in langs.items() if isinstance(v, dict)}
+
+        trader = world["PrimeVaultTraders"][0]
+        exp_ms = int(trader.get("Expiry", {}).get("$date", {}).get("$numberLong", 0))
+        if exp_ms:
+            resurgence_expiry = datetime.fromtimestamp(exp_ms / 1000, tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+        for item in trader.get("Manifest", []):
+            raw_path = item.get("ItemType", "")
+            alt_path = raw_path.replace("/StoreItems/", "/")
+            entry = langs_lower.get(raw_path.lower()) or langs_lower.get(alt_path.lower())
+            if entry and entry.get("value"):
+                m = RELIC_NAME_RE.search(entry["value"])
+                if m:
+                    resurgence_relics.add(f"{m.group(1).capitalize()} {m.group(2).upper()}")
+
+    # 3. Map every Prime part from WFCD relics.json (Intact tier)
+    relics_data = (
+        fetch_json("https://drops.warframestat.us/data/relics.json", headers=WIKI_HEADERS, delay=0)
+        or fetch_json(
+            "https://raw.githubusercontent.com/WFCD/warframe-drop-data/gh-pages/data/relics.json",
+            headers=WIKI_HEADERS,
+            delay=0,
+        )
+    )
+    if not relics_data or not relics_data.get("relics"):
+        return None
+
+    all_parts = {}
+    dropping_map = {}
+    resurgence_map = {}
+
+    for rel in relics_data["relics"]:
+        if rel.get("state") != "Intact":
+            continue
+        tier = rel.get("tier", "")
+        code = rel.get("relicName", "")
+        if tier not in META_FARM_NODES:
+            continue
+        relic_key = f"{tier} {code}"
+
+        for rw in rel.get("rewards", []):
+            iname = rw.get("itemName", "")
+            if " Prime " not in iname:
+                continue
+            prefix, part_raw = iname.split(" Prime ", 1)
+            prime_name = f"{prefix} Prime"
+            part_name = part_raw[:-10] if (part_raw != "Blueprint" and part_raw.endswith(" Blueprint")) else part_raw
+
+            chance = float(rw.get("chance", 0))
+            rarity = "Rare" if chance < 5.0 else ("Uncommon" if chance < 20.0 else "Common")
+            rec = {"relic": relic_key, "tier": tier, "rarity": rarity}
+
+            all_parts.setdefault(prime_name, set()).add(part_name)
+            if relic_key in dropping_relics:
+                dropping_map.setdefault(prime_name, {}).setdefault(part_name, []).append(rec)
+            if relic_key in resurgence_relics:
+                resurgence_map.setdefault(prime_name, {}).setdefault(part_name, []).append(rec)
+
+    # 4. Pull categories and official thumbnails from WFCD/warframe-items
+    item_meta = {}
+    for fname, cat in ITEM_CATEGORY_FILES:
+        entries = fetch_json(
+            f"https://raw.githubusercontent.com/WFCD/warframe-items/master/data/json/{fname}",
+            headers=WIKI_HEADERS,
+            delay=0,
+        )
+        if not isinstance(entries, list):
+            continue
+        for entry in entries:
+            name = entry.get("name", "")
+            if name.endswith(" Prime") and name not in item_meta:
+                img = entry.get("imageName")
+                item_meta[name] = {
+                    "category": cat,
+                    "image": f"https://cdn.warframestat.us/img/{img}" if img else "",
+                }
+
+    rarity_rank = {"Common": 0, "Uncommon": 1, "Rare": 2}
+
+    def build_prime_card(prime_name, status, parts_source, fallback_source=None):
+        parts_list = []
+        unique_relics = []
+        for part_name in sorted(all_parts[prime_name]):
+            options = parts_source.get(part_name) or (fallback_source.get(part_name) if fallback_source else [])
+            options = sorted(options, key=lambda x: rarity_rank.get(x["rarity"], 2))
+            best = options[0]
+            for opt in options:
+                if opt["relic"] not in unique_relics:
+                    unique_relics.append(opt["relic"])
+            farm_node = (
+                "Varzia (Buy with Aya, farm at Deimos Brute Force / Ukko)"
+                if status == "resurgence" and part_name in parts_source
+                else META_FARM_NODES.get(best["tier"], "Void Capture / Disruption")
+            )
+            parts_list.append({
+                "part": part_name,
+                "bestRelic": best["relic"],
+                "tier": best["tier"],
+                "rarity": best["rarity"],
+                "refinement": "Radshare" if best["rarity"] == "Rare" else ("Flawless/Rad" if best["rarity"] == "Uncommon" else "Intact"),
+                "farmNode": farm_node,
+                "allRelics": [o["relic"] for o in options],
+            })
+
+        slug = re.sub(r"[^a-z0-9]+", "_", prime_name.lower()).strip("_") + "_set"
+        market = get_market_data(slug)
+        meta = item_meta.get(prime_name, {"category": "Weapons", "image": ""})
+        return {
+            "name": prime_name,
+            "status": status,
+            "category": meta["category"],
+            "image": meta["image"],
+            "setPrice": market["rank0"],
+            "relics": unique_relics,
+            "parts": parts_list,
+        }
+
+    dropping_list = []
+    resurgence_list = []
+    for prime_name, req_parts in sorted(all_parts.items()):
+        if len(req_parts) < 2:
+            continue
+        d_parts = dropping_map.get(prime_name, {})
+        r_parts = resurgence_map.get(prime_name, {})
+        if req_parts.issubset(d_parts.keys()):
+            dropping_list.append(build_prime_card(prime_name, "dropping", d_parts))
+        elif r_parts and req_parts.issubset(set(d_parts.keys()) | set(r_parts.keys())):
+            resurgence_list.append(build_prime_card(prime_name, "resurgence", r_parts, fallback_source=d_parts))
+
+    print(f"Parsed Prime Relics: {len(dropping_list)} dropping, {len(resurgence_list)} resurgence.")
+    return {
+        "resurgenceExpiry": resurgence_expiry,
+        "dropping": dropping_list,
+        "resurgence": resurgence_list,
+    }
     
 def build_prices_json():
     syndicate_rows = []
