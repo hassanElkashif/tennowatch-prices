@@ -84,8 +84,25 @@ SYNDICATE_ITEMS = [
     ("The Quills", "Hub", "Virtuos Shadow", "virtuos_shadow", 10000),
     ("Ostrons", "Hub", "Exodia Force", "exodia_force", 10000),
     ("Ostrons", "Hub", "Exodia Hunt", "exodia_hunt", 10000),
-    ("Entrati", "Hub", "Damzav-Vati", "damzav_vati", 20000),
-    ("Entrati", "Hub", "Zazvat-Kar", "zazvat_kar", 20000),
+    ("Ostrons", "Hub", "Manifold Bond", "manifold_bond", 20000),
+    ("Ostrons", "Hub", "Mystic Bond", "mystic_bond", 20000),
+    ("Ostrons", "Hub", "Restorative Bond", "restorative_bond", 20000),
+    ("Ostrons", "Hub", "Tandem Bond", "tandem_bond", 20000),
+    ("Solaris United", "Hub", "Tenacious Bond", "tenacious_bond", 20000),
+    ("Solaris United", "Hub", "Reinforced Bond", "reinforced_bond", 20000),
+    ("Solaris United", "Hub", "Momentous Bond", "momentous_bond", 20000),
+    ("Solaris United", "Hub", "Aerial Bond", "aerial_bond", 20000),
+    ("Solaris United", "Hub", "Astral Bond", "astral_bond", 20000),
+    ("Entrati", "Hub", "Duplex Bond", "duplex_bond", 20000),
+    ("Entrati", "Hub", "Contagious Bond", "contagious_bond", 20000),
+    ("Entrati", "Hub", "Vicious Bond", "vicious_bond", 20000),
+    ("Entrati", "Hub", "Seismic Bond", "seismic_bond", 20000),
+    ("Necraloid", "Hub", "Necramech Intensify", "necramech_intensify", 25000),
+    ("Necraloid", "Hub", "Necramech Flow", "necramech_flow", 25000),
+    ("Necraloid", "Hub", "Necramech Efficiency", "necramech_efficiency", 25000),
+    ("Necraloid", "Hub", "Necramech Pressure Point", "necramech_pressure_point", 25000),
+    ("Cephalon Simaris", "Hub", "Health Conversion", "health_conversion", 100000),
+    ("Cephalon Simaris", "Hub", "Energy Conversion", "energy_conversion", 100000),
 ]
 
 VOSFOR_COLLECTIONS = {
@@ -928,6 +945,7 @@ def fix_pledge_syndicates(syndicate_items):
             fixed.append(new_row)
 
     fixed.sort(key=lambda x: x.get("platPer1k", 0), reverse=True)
+    fixed = [row for row in fixed if (row.get("dailyVolume") or 0) >= 1]
     return fixed
 
 def build_prices_json():
