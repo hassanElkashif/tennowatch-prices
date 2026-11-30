@@ -865,7 +865,71 @@ def fetch_weapon_variants():
         families[base].sort()
     print(f"Parsed Weapon Variants: {len(families)} weapon families.")
     return families
-    
+PLEDGE_SYNDICATES = {
+    "SteelMeridianSyndicate": "Steel Meridian",
+    "ArbitersSyndicate": "Arbiters of Hexis",
+    "CephalonSudaSyndicate": "Cephalon Suda",
+    "PerrinSyndicate": "The Perrin Sequence",
+    "RedVeilSyndicate": "Red Veil",
+    "NewLokaSyndicate": "New Loka",
+}
+
+
+def fix_pledge_syndicates(syndicate_items):
+    base = "https://raw.githubusercontent.com/calamity-inc/warframe-public-export-plus/senpai"
+    syndicates_raw = fetch_json(f"{base}/ExportSyndicates.json", headers=WIKI_HEADERS, delay=0) or {}
+    upgrades_raw = fetch_json(f"{base}/ExportUpgrades.json", headers=WIKI_HEADERS, delay=0) or {}
+    weapons_raw = fetch_json(f"{base}/ExportWeapons.json", headers=WIKI_HEADERS, delay=0) or {}
+    dict_en = fetch_json(f"{base}/dict.en.json", headers=WIKI_HEADERS, delay=0) or {}
+
+    if not syndicates_raw or not dict_en:
+        print("Warning: Could not load ExportSyndicates, keeping existing Pledge list.")
+        return syndicate_items
+
+    real_map = {}
+    for syn_key, syn_name in PLEDGE_SYNDICATES.items():
+        for offer in syndicates_raw.get(syn_key, {}).get("favours", []):
+            store_item = offer.get("storeItem", "")
+            if not store_item:
+                continue
+            normal_path = store_item.replace("/Lotus/StoreItems/", "/Lotus/", 1)
+            obj = upgrades_raw.get(normal_path) or weapons_raw.get(normal_path)
+            if not obj:
+                continue
+            name_key = obj.get("name", "")
+            item_name = dict_en.get(name_key, name_key).strip()
+            if item_name and not item_name.startswith("/"):
+                real_map.setdefault(item_name.lower(), [])
+                if syn_name not in real_map[item_name.lower()]:
+                    real_map[item_name.lower()].append(syn_name)
+
+    fixed = []
+    seen_pledge = set()
+
+    for row in syndicate_items:
+        if row.get("category") != "Pledge":
+            fixed.append(row)
+            continue
+
+        key = row.get("itemName", "").strip().lower()
+        real_syns = real_map.get(key)
+        if not real_syns:
+            print(f"Unmatched Pledge item (kept as-is): {row.get('itemName')}")
+            fixed.append(row)
+            continue
+
+        if key in seen_pledge:
+            continue
+        seen_pledge.add(key)
+
+        for syn_name in real_syns:
+            new_row = dict(row)
+            new_row["syndicate"] = syn_name
+            fixed.append(new_row)
+
+    fixed.sort(key=lambda x: x.get("platPer1k", 0), reverse=True)
+    return fixed
+
 def build_prices_json():
     syndicate_rows = []
     for syndicate, category, name, slug, cost in SYNDICATE_ITEMS:
@@ -939,7 +1003,7 @@ def build_prices_json():
     
     output = {
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "syndicates": syndicate_rows,
+        "syndicates": fix_pledge_syndicates(syndicate_rows),
         "vosforPacks": vosfor_rows,
         "shopRolls": shop_rolls,
         "calendar1999": calendar_1999,
