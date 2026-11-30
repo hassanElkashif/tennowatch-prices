@@ -833,6 +833,38 @@ def fetch_prime_relics():
         "dropping": dropping_list,
         "resurgence": resurgence_list,
     }
+VARIANT_PREFIX_RE = re.compile(
+    r"^(MK1-|Kuva |Tenet |Coda |Prisma |Dex |Vaykor |Telos |Synoid |Secura |Rakta |Sancti |Mara |Carmine |Ceti )",
+    re.IGNORECASE,
+)
+VARIANT_SUFFIX_RE = re.compile(r"\s+(Prime|Wraith|Vandal)$", re.IGNORECASE)
+
+
+def fetch_weapon_variants():
+    families = {}
+    for fname in ("Primary.json", "Secondary.json", "Melee.json"):
+        entries = fetch_json(
+            f"https://raw.githubusercontent.com/WFCD/warframe-items/master/data/json/{fname}",
+            headers=WIKI_HEADERS,
+            delay=0,
+        )
+        if not isinstance(entries, list):
+            continue
+        for entry in entries:
+            name = entry.get("name", "").strip()
+            if not name or entry.get("masterable") is False:
+                continue
+            base = VARIANT_PREFIX_RE.sub("", name)
+            base = re.sub(r"\bCoda\s+", "", base, flags=re.IGNORECASE)
+            base = VARIANT_SUFFIX_RE.sub("", base).strip()
+            families.setdefault(base, [])
+            if name not in families[base]:
+                families[base].append(name)
+
+    for base in families:
+        families[base].sort()
+    print(f"Parsed Weapon Variants: {len(families)} weapon families.")
+    return families
     
 def build_prices_json():
     syndicate_rows = []
@@ -903,6 +935,7 @@ def build_prices_json():
     shop_rolls = fetch_shop_rolls()
     calendar_1999 = fetch_calendar_1999()
     prime_relics = fetch_prime_relics()
+    weapon_variants = fetch_weapon_variants()
     
     output = {
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -911,6 +944,7 @@ def build_prices_json():
         "shopRolls": shop_rolls,
         "calendar1999": calendar_1999,
         "primeRelics": prime_relics,
+        "weaponVariants": weapon_variants,
     }
 
     with open("prices.json", "w", encoding="utf-8") as f:
