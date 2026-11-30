@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T06:13:58Z",
+  "updatedAt": "2026-11-30T22:26:17Z",
   "syndicates": [
     {
       "syndicate": "Vox Solaris",
@@ -17,9 +17,19 @@
       "itemName": "Exodia Hunt",
       "slug": "exodia_hunt",
       "standingCost": 10000,
-      "medianPrice": 40.0,
+      "medianPrice": 67.5,
       "dailyVolume": 1,
-      "platPer1k": 4.0
+      "platPer1k": 6.75
+    },
+    {
+      "syndicate": "Entrati",
+      "category": "Hub",
+      "itemName": "Damzav-Vati",
+      "slug": "damzav_vati",
+      "standingCost": 20000,
+      "medianPrice": 19.0,
+      "dailyVolume": 0,
+      "platPer1k": 0.95
     },
     {
       "syndicate": "Entrati",
@@ -42,24 +52,14 @@
       "platPer1k": 0.9
     },
     {
-      "syndicate": "Entrati",
-      "category": "Hub",
-      "itemName": "Damzav-Vati",
-      "slug": "damzav_vati",
-      "standingCost": 20000,
-      "medianPrice": 17.0,
-      "dailyVolume": 1,
-      "platPer1k": 0.85
-    },
-    {
-      "syndicate": "Cephalon Suda",
+      "syndicate": "New Loka",
       "category": "Pledge",
-      "itemName": "Entropy Burst",
-      "slug": "entropy_burst",
+      "itemName": "Winds of Purity",
+      "slug": "winds_of_purity",
       "standingCost": 25000,
-      "medianPrice": 15.0,
-      "dailyVolume": 0,
-      "platPer1k": 0.6
+      "medianPrice": 14.0,
+      "dailyVolume": 2,
+      "platPer1k": 0.56
     },
     {
       "syndicate": "Arbiters of Hexis",
@@ -67,9 +67,19 @@
       "itemName": "Elusive Retribution",
       "slug": "elusive_retribution",
       "standingCost": 25000,
-      "medianPrice": 14.0,
-      "dailyVolume": 4,
-      "platPer1k": 0.56
+      "medianPrice": 13.0,
+      "dailyVolume": 2,
+      "platPer1k": 0.52
+    },
+    {
+      "syndicate": "Cephalon Suda",
+      "category": "Pledge",
+      "itemName": "Critical Surge",
+      "slug": "critical_surge",
+      "standingCost": 25000,
+      "medianPrice": 12.5,
+      "dailyVolume": 6,
+      "platPer1k": 0.5
     },
     {
       "syndicate": "Vox Solaris",
@@ -102,44 +112,14 @@
       "platPer1k": 0.5
     },
     {
-      "syndicate": "Arbiters of Hexis",
-      "category": "Pledge",
-      "itemName": "Vampire Leech",
-      "slug": "vampire_leech",
-      "standingCost": 25000,
-      "medianPrice": 12.0,
-      "dailyVolume": 10,
-      "platPer1k": 0.48
-    },
-    {
       "syndicate": "Cephalon Suda",
       "category": "Pledge",
-      "itemName": "Critical Surge",
-      "slug": "critical_surge",
+      "itemName": "Entropy Burst",
+      "slug": "entropy_burst",
       "standingCost": 25000,
-      "medianPrice": 12.0,
-      "dailyVolume": 8,
-      "platPer1k": 0.48
-    },
-    {
-      "syndicate": "The Perrin Sequence",
-      "category": "Pledge",
-      "itemName": "Vampire Leech",
-      "slug": "vampire_leech",
-      "standingCost": 25000,
-      "medianPrice": 12.0,
-      "dailyVolume": 10,
-      "platPer1k": 0.48
-    },
-    {
-      "syndicate": "New Loka",
-      "category": "Pledge",
-      "itemName": "Winds of Purity",
-      "slug": "winds_of_purity",
-      "standingCost": 25000,
-      "medianPrice": 12.0,
+      "medianPrice": 11.5,
       "dailyVolume": 1,
-      "platPer1k": 0.48
+      "platPer1k": 0.46
     },
     {
       "syndicate": "The Quills",
@@ -152,13 +132,33 @@
       "platPer1k": 0.45
     },
     {
+      "syndicate": "Arbiters of Hexis",
+      "category": "Pledge",
+      "itemName": "Vampire Leech",
+      "slug": "vampire_leech",
+      "standingCost": 25000,
+      "medianPrice": 11.0,
+      "dailyVolume": 6,
+      "platPer1k": 0.44
+    },
+    {
+      "syndicate": "The Perrin Sequence",
+      "category": "Pledge",
+      "itemName": "Vampire Leech",
+      "slug": "vampire_leech",
+      "standingCost": 25000,
+      "medianPrice": 11.0,
+      "dailyVolume": 6,
+      "platPer1k": 0.44
+    },
+    {
       "syndicate": "Steel Meridian",
       "category": "Pledge",
       "itemName": "Blazing Pillage",
       "slug": "blazing_pillage",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 8,
+      "dailyVolume": 6,
       "platPer1k": 0.4
     },
     {
@@ -168,7 +168,7 @@
       "slug": "scattered_justice",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 2,
+      "dailyVolume": 4,
       "platPer1k": 0.4
     },
     {
@@ -178,7 +178,7 @@
       "slug": "fused_reservoir",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 24,
+      "dailyVolume": 20,
       "platPer1k": 0.4
     },
     {
@@ -188,7 +188,7 @@
       "slug": "pilfering_swarm",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 25,
+      "dailyVolume": 24,
       "platPer1k": 0.4
     },
     {
@@ -198,7 +198,7 @@
       "slug": "resonating_quake",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 32,
+      "dailyVolume": 30,
       "platPer1k": 0.4
     },
     {
@@ -208,7 +208,7 @@
       "slug": "thermal_transfer",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 36,
+      "dailyVolume": 33,
       "platPer1k": 0.4
     },
     {
@@ -218,7 +218,7 @@
       "slug": "molecular_fission",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 25,
+      "dailyVolume": 24,
       "platPer1k": 0.4
     },
     {
@@ -228,7 +228,7 @@
       "slug": "shield_of_shadows",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 13,
+      "dailyVolume": 14,
       "platPer1k": 0.4
     },
     {
@@ -238,7 +238,7 @@
       "slug": "intrepid_stand",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 23,
+      "dailyVolume": 20,
       "platPer1k": 0.4
     },
     {
@@ -248,7 +248,7 @@
       "slug": "blazing_pillage",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 8,
+      "dailyVolume": 6,
       "platPer1k": 0.4
     },
     {
@@ -268,7 +268,7 @@
       "slug": "mesmer_shield",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 37,
+      "dailyVolume": 38,
       "platPer1k": 0.4
     },
     {
@@ -278,7 +278,7 @@
       "slug": "gleaming_blight",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 1,
+      "dailyVolume": 2,
       "platPer1k": 0.4
     },
     {
@@ -288,7 +288,7 @@
       "slug": "pilfering_swarm",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 25,
+      "dailyVolume": 24,
       "platPer1k": 0.4
     },
     {
@@ -298,7 +298,7 @@
       "slug": "fused_reservoir",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 24,
+      "dailyVolume": 20,
       "platPer1k": 0.4
     },
     {
@@ -308,18 +308,18 @@
       "slug": "intrepid_stand",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 23,
+      "dailyVolume": 20,
       "platPer1k": 0.4
     },
     {
-      "syndicate": "New Loka",
+      "syndicate": "Steel Meridian",
       "category": "Pledge",
-      "itemName": "Bright Purity",
-      "slug": "bright_purity",
+      "itemName": "Venom Dose",
+      "slug": "venom_dose",
       "standingCost": 25000,
-      "medianPrice": 10.0,
-      "dailyVolume": 0,
-      "platPer1k": 0.4
+      "medianPrice": 9.5,
+      "dailyVolume": 58,
+      "platPer1k": 0.38
     },
     {
       "syndicate": "Arbiters of Hexis",
@@ -332,13 +332,23 @@
       "platPer1k": 0.38
     },
     {
+      "syndicate": "Red Veil",
+      "category": "Pledge",
+      "itemName": "Venom Dose",
+      "slug": "venom_dose",
+      "standingCost": 25000,
+      "medianPrice": 9.5,
+      "dailyVolume": 58,
+      "platPer1k": 0.38
+    },
+    {
       "syndicate": "Steel Meridian",
       "category": "Pledge",
       "itemName": "Accumulating Whipclaw",
       "slug": "accumulating_whipclaw",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 35,
+      "dailyVolume": 30,
       "platPer1k": 0.36
     },
     {
@@ -348,17 +358,7 @@
       "slug": "chromatic_blade",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 20,
-      "platPer1k": 0.36
-    },
-    {
-      "syndicate": "Steel Meridian",
-      "category": "Pledge",
-      "itemName": "Venom Dose",
-      "slug": "venom_dose",
-      "standingCost": 25000,
-      "medianPrice": 9.0,
-      "dailyVolume": 48,
+      "dailyVolume": 25,
       "platPer1k": 0.36
     },
     {
@@ -368,7 +368,7 @@
       "slug": "chromatic_blade",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 20,
+      "dailyVolume": 25,
       "platPer1k": 0.36
     },
     {
@@ -378,17 +378,17 @@
       "slug": "accumulating_whipclaw",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 35,
+      "dailyVolume": 30,
       "platPer1k": 0.36
     },
     {
-      "syndicate": "Red Veil",
+      "syndicate": "New Loka",
       "category": "Pledge",
-      "itemName": "Venom Dose",
-      "slug": "venom_dose",
+      "itemName": "Bright Purity",
+      "slug": "bright_purity",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 48,
+      "dailyVolume": 1,
       "platPer1k": 0.36
     },
     {
@@ -398,7 +398,7 @@
       "slug": "cascadia_flare",
       "standingCost": 5500,
       "medianPrice": 2.0,
-      "dailyVolume": 104,
+      "dailyVolume": 112,
       "platPer1k": 0.36
     },
     {
@@ -418,7 +418,7 @@
       "slug": "eternal_eradicate",
       "standingCost": 5500,
       "medianPrice": 2.0,
-      "dailyVolume": 75,
+      "dailyVolume": 56,
       "platPer1k": 0.36
     },
     {
@@ -428,27 +428,7 @@
       "slug": "razorwing_blitz",
       "standingCost": 25000,
       "medianPrice": 8.5,
-      "dailyVolume": 45,
-      "platPer1k": 0.34
-    },
-    {
-      "syndicate": "The Perrin Sequence",
-      "category": "Pledge",
-      "itemName": "Despoil",
-      "slug": "despoil",
-      "standingCost": 25000,
-      "medianPrice": 8.5,
-      "dailyVolume": 32,
-      "platPer1k": 0.34
-    },
-    {
-      "syndicate": "Red Veil",
-      "category": "Pledge",
-      "itemName": "Despoil",
-      "slug": "despoil",
-      "standingCost": 25000,
-      "medianPrice": 8.5,
-      "dailyVolume": 32,
+      "dailyVolume": 48,
       "platPer1k": 0.34
     },
     {
@@ -458,7 +438,7 @@
       "slug": "razorwing_blitz",
       "standingCost": 25000,
       "medianPrice": 8.5,
-      "dailyVolume": 45,
+      "dailyVolume": 48,
       "platPer1k": 0.34
     },
     {
@@ -469,6 +449,26 @@
       "standingCost": 25000,
       "medianPrice": 8.0,
       "dailyVolume": 31,
+      "platPer1k": 0.32
+    },
+    {
+      "syndicate": "The Perrin Sequence",
+      "category": "Pledge",
+      "itemName": "Despoil",
+      "slug": "despoil",
+      "standingCost": 25000,
+      "medianPrice": 8.0,
+      "dailyVolume": 26,
+      "platPer1k": 0.32
+    },
+    {
+      "syndicate": "Red Veil",
+      "category": "Pledge",
+      "itemName": "Despoil",
+      "slug": "despoil",
+      "standingCost": 25000,
+      "medianPrice": 8.0,
+      "dailyVolume": 26,
       "platPer1k": 0.32
     },
     {
@@ -487,9 +487,9 @@
       "itemName": "Molt Augmented",
       "slug": "molt_augmented",
       "standingCost": 10000,
-      "medianPrice": 3.0,
-      "dailyVolume": 307,
-      "platPer1k": 0.3
+      "medianPrice": 2.7,
+      "dailyVolume": 331,
+      "platPer1k": 0.27
     },
     {
       "syndicate": "The Holdfasts",
@@ -498,7 +498,7 @@
       "slug": "molt_efficiency",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 50,
+      "dailyVolume": 59,
       "platPer1k": 0.27
     },
     {
@@ -508,7 +508,7 @@
       "slug": "melee_influence",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 164,
+      "dailyVolume": 139,
       "platPer1k": 0.27
     },
     {
@@ -518,7 +518,7 @@
       "slug": "melee_exposure",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 150,
+      "dailyVolume": 110,
       "platPer1k": 0.27
     },
     {
@@ -528,7 +528,7 @@
       "slug": "melee_vortex",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 46,
+      "dailyVolume": 33,
       "platPer1k": 0.27
     },
     {
@@ -538,7 +538,7 @@
       "slug": "melee_animosity",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 24,
+      "dailyVolume": 22,
       "platPer1k": 0.27
     },
     {
@@ -548,7 +548,7 @@
       "slug": "arcane_bellicose",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 136,
+      "dailyVolume": 132,
       "platPer1k": 0.27
     },
     {
@@ -558,7 +558,7 @@
       "slug": "arcane_crepuscular",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 100,
+      "dailyVolume": 97,
       "platPer1k": 0.27
     },
     {
@@ -568,7 +568,7 @@
       "slug": "arcane_camisado",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 172,
+      "dailyVolume": 117,
       "platPer1k": 0.27
     },
     {
@@ -578,7 +578,7 @@
       "slug": "arcane_impetus",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 166,
+      "dailyVolume": 156,
       "platPer1k": 0.27
     },
     {
@@ -588,7 +588,7 @@
       "slug": "primary_crux",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 104,
+      "dailyVolume": 79,
       "platPer1k": 0.27
     },
     {
@@ -598,7 +598,7 @@
       "slug": "secondary_enervate",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 220,
+      "dailyVolume": 218,
       "platPer1k": 0.27
     }
   ],
@@ -606,9 +606,15 @@
     {
       "packName": "Ostron Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 87.09,
-      "platPer1000Vosfor": 435.45,
+      "expectedPlatPerPack": 89.82,
+      "platPer1000Vosfor": 449.1,
       "topHits": [
+        {
+          "name": "Exodia Hunt",
+          "rarity": "Rare",
+          "rank0Price": 67.5,
+          "rank5Price": 1417.5
+        },
         {
           "name": "Exodia Might",
           "rarity": "Rare",
@@ -618,28 +624,22 @@
         {
           "name": "Exodia Valor",
           "rarity": "Rare",
-          "rank0Price": 48.0,
-          "rank5Price": 1008.0
+          "rank0Price": 51.5,
+          "rank5Price": 1081.5
         },
         {
           "name": "Magus Husk",
           "rarity": "Uncommon",
-          "rank0Price": 45.0,
-          "rank5Price": 45.0
-        },
-        {
-          "name": "Exodia Hunt",
-          "rarity": "Rare",
-          "rank0Price": 40.0,
-          "rank5Price": 840.0
+          "rank0Price": 47.0,
+          "rank5Price": 47.0
         }
       ]
     },
     {
       "packName": "Solaris Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 25.62,
-      "platPer1000Vosfor": 128.1,
+      "expectedPlatPerPack": 23.57,
+      "platPer1000Vosfor": 117.85,
       "topHits": [
         {
           "name": "Magus Repair",
@@ -654,93 +654,93 @@
           "rank5Price": 798.0
         },
         {
-          "name": "Pax Bolt",
-          "rarity": "Rare",
-          "rank0Price": 29.0,
-          "rank5Price": 609.0
-        },
-        {
           "name": "Pax Seeker",
           "rarity": "Rare",
-          "rank0Price": 11.0,
-          "rank5Price": 231.0
+          "rank0Price": 10.5,
+          "rank5Price": 220.5
+        },
+        {
+          "name": "Pax Charge",
+          "rarity": "Rare",
+          "rank0Price": 7.0,
+          "rank5Price": 147.0
         }
       ]
     },
     {
       "packName": "Duviri Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 19.71,
-      "platPer1000Vosfor": 98.55,
+      "expectedPlatPerPack": 19.11,
+      "platPer1000Vosfor": 95.55,
       "topHits": [
         {
           "name": "Primary Exhilarate",
           "rarity": "Uncommon",
-          "rank0Price": 35.0,
-          "rank5Price": 35.0
+          "rank0Price": 30.0,
+          "rank5Price": 30.0
         },
         {
           "name": "Arcane Reaper",
           "rarity": "Rare",
-          "rank0Price": 14.2,
+          "rank0Price": 15.0,
           "rank5Price": 349.0
+        },
+        {
+          "name": "Magus Aggress",
+          "rarity": "Rare",
+          "rank0Price": 13.0,
+          "rank5Price": 13.0
         },
         {
           "name": "Longbow Sharpshot",
           "rarity": "Rare",
           "rank0Price": 9.5,
           "rank5Price": 250.0
-        },
-        {
-          "name": "Secondary Shiver",
-          "rarity": "Rare",
-          "rank0Price": 6.0,
-          "rank5Price": 145.0
         }
       ]
     },
     {
       "packName": "Eidolon Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 13.76,
-      "platPer1000Vosfor": 68.8,
+      "expectedPlatPerPack": 15.38,
+      "platPer1000Vosfor": 76.9,
       "topHits": [
+        {
+          "name": "Arcane Ultimatum",
+          "rarity": "Rare",
+          "rank0Price": 22.0,
+          "rank5Price": 22.0
+        },
         {
           "name": "Arcane Velocity",
           "rarity": "Uncommon",
-          "rank0Price": 9.2,
-          "rank5Price": 188.0
+          "rank0Price": 9.5,
+          "rank5Price": 187.5
         },
         {
           "name": "Arcane Fury",
           "rarity": "Rare",
-          "rank0Price": 8.5,
-          "rank5Price": 180.0
+          "rank0Price": 9.0,
+          "rank5Price": 179.8
         },
         {
           "name": "Arcane Aegis",
           "rarity": "Rare",
           "rank0Price": 8.0,
           "rank5Price": 140.0
-        },
-        {
-          "name": "Arcane Precision",
-          "rarity": "Rare",
-          "rank0Price": 8.0,
-          "rank5Price": 165.0
         }
       ]
     },
     {
       "packName": "Necralisk Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 13.26,
-      "platPer1000Vosfor": 66.3,
+      "expectedPlatPerPack": 13.11,
+      "platPer1000Vosfor": 65.55,
       "topHits": [
         {
           "name": "Arcane Steadfast",
           "rarity": "Rare",
-          "rank0Price": 11.0,
+          "rank0Price": 10.0,
           "rank5Price": 200.0
         },
         {
@@ -750,30 +750,30 @@
           "rank5Price": 115.5
         },
         {
-          "name": "Theorem Demulcent",
+          "name": "Theorem Infection",
           "rarity": "Rare",
-          "rank0Price": 4.5,
-          "rank5Price": 35.0
+          "rank0Price": 5.0,
+          "rank5Price": 70.0
         },
         {
           "name": "Secondary Encumber",
           "rarity": "Rare",
           "rank0Price": 4.0,
-          "rank5Price": 49.0
+          "rank5Price": 50.0
         }
       ]
     },
     {
       "packName": "Steel Path Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 10.5,
-      "platPer1000Vosfor": 52.5,
+      "expectedPlatPerPack": 10.83,
+      "platPer1000Vosfor": 54.15,
       "topHits": [
         {
           "name": "Arcane Bodyguard",
           "rarity": "Rare",
-          "rank0Price": 24.0,
-          "rank5Price": 24.0
+          "rank0Price": 24.5,
+          "rank5Price": 24.5
         },
         {
           "name": "Arcane Pistoleer",
@@ -782,42 +782,74 @@
           "rank5Price": 35.0
         },
         {
+          "name": "Arcane Tanker",
+          "rarity": "Rare",
+          "rank0Price": 2.7,
+          "rank5Price": 16.5
+        },
+        {
           "name": "Arcane Primary Charger",
           "rarity": "Rare",
           "rank0Price": 2.5,
           "rank5Price": 18.0
+        }
+      ]
+    },
+    {
+      "packName": "Holdfasts Collection",
+      "vosforCost": 200,
+      "expectedPlatPerPack": 8.37,
+      "platPer1000Vosfor": 41.85,
+      "topHits": [
+        {
+          "name": "Fractalized Reset",
+          "rarity": "Rare",
+          "rank0Price": 10.0,
+          "rank5Price": 10.0
         },
         {
-          "name": "Arcane Tanker",
+          "name": "Molt Augmented",
+          "rarity": "Rare",
+          "rank0Price": 2.7,
+          "rank5Price": 35.0
+        },
+        {
+          "name": "Molt Efficiency",
           "rarity": "Rare",
           "rank0Price": 2.0,
-          "rank5Price": 15.0
+          "rank5Price": 25.0
+        },
+        {
+          "name": "Molt Reconstruct",
+          "rarity": "Rare",
+          "rank0Price": 2.0,
+          "rank5Price": 20.0
         }
       ]
     },
     {
       "packName": "Hollvania Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 8.4,
-      "platPer1000Vosfor": 42.0,
+      "expectedPlatPerPack": 8.27,
+      "platPer1000Vosfor": 41.35,
       "topHits": [
         {
           "name": "Arcane Hot Shot",
           "rarity": "Legendary",
-          "rank0Price": 11.0,
-          "rank5Price": 250.0
+          "rank0Price": 10.5,
+          "rank5Price": 246.2
         },
         {
           "name": "Arcane Universal Fallout",
           "rarity": "Legendary",
           "rank0Price": 5.0,
-          "rank5Price": 98.2
+          "rank5Price": 97.5
         },
         {
           "name": "Arcane Escapist",
           "rarity": "Legendary",
           "rank0Price": 2.0,
-          "rank5Price": 25.0
+          "rank5Price": 28.0
         },
         {
           "name": "Arcane Bellicose",
@@ -837,7 +869,7 @@
           "name": "Melee Duplicate",
           "rarity": "Legendary",
           "rank0Price": 7.0,
-          "rank5Price": 140.0
+          "rank5Price": 134.5
         },
         {
           "name": "Melee Crescendo",
@@ -858,43 +890,11 @@
           "rank5Price": 30.0
         }
       ]
-    },
-    {
-      "packName": "Holdfasts Collection",
-      "vosforCost": 200,
-      "expectedPlatPerPack": 6.27,
-      "platPer1000Vosfor": 31.35,
-      "topHits": [
-        {
-          "name": "Molt Augmented",
-          "rarity": "Rare",
-          "rank0Price": 3.0,
-          "rank5Price": 35.0
-        },
-        {
-          "name": "Molt Efficiency",
-          "rarity": "Rare",
-          "rank0Price": 2.0,
-          "rank5Price": 25.0
-        },
-        {
-          "name": "Molt Reconstruct",
-          "rarity": "Rare",
-          "rank0Price": 2.0,
-          "rank5Price": 20.0
-        },
-        {
-          "name": "Molt Vigor",
-          "rarity": "Rare",
-          "rank0Price": 2.0,
-          "rank5Price": 24.0
-        }
-      ]
     }
   ],
   "shopRolls": {
     "source": "wiki.warframe.com",
-    "scrapedAt": "2026-11-30T06:13:34Z",
+    "scrapedAt": "2026-11-30T22:25:52Z",
     "codaActiveBatch": "Batch B",
     "coda": {
       "Coda Bassocyst": {
@@ -1127,7 +1127,7 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/AfentisPrime.png",
-        "setPrice": 35.0,
+        "setPrice": 36.0,
         "relics": [
           "Neo C10",
           "Meso A12",
@@ -1186,7 +1186,7 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/AkbroncoPrime.png",
-        "setPrice": 9.0,
+        "setPrice": 8.5,
         "relics": [
           "Meso V17",
           "Lith L8"
@@ -1329,7 +1329,7 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/BratonPrime.png",
-        "setPrice": 9.0,
+        "setPrice": 8.0,
         "relics": [
           "Lith S19",
           "Neo C7",
@@ -1715,7 +1715,7 @@
         "status": "dropping",
         "category": "Warframes",
         "image": "https://cdn.warframestat.us/img/CitrinePrime.png",
-        "setPrice": 54.0,
+        "setPrice": 55.0,
         "relics": [
           "Meso C11",
           "Neo C11",
@@ -1833,7 +1833,7 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/DaikyuPrime.png",
-        "setPrice": 16.0,
+        "setPrice": 15.0,
         "relics": [
           "Axi C12",
           "Neo C11",
@@ -1912,7 +1912,7 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/DualZorenPrime.png",
-        "setPrice": 24.0,
+        "setPrice": 24.5,
         "relics": [
           "Axi D6",
           "Meso D9",
@@ -2081,7 +2081,7 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/HikouPrime.png",
-        "setPrice": 38.0,
+        "setPrice": 38.5,
         "relics": [
           "Axi S8",
           "Lith C7",
@@ -2128,7 +2128,7 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/KestrelPrime.png",
-        "setPrice": 19.5,
+        "setPrice": 20.0,
         "relics": [
           "Lith L8",
           "Lith S18",
@@ -2177,7 +2177,7 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/KompressaPrime.png",
-        "setPrice": 12.5,
+        "setPrice": 12.0,
         "relics": [
           "Neo K10",
           "Lith V11",
@@ -2297,7 +2297,7 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/LexPrime.png",
-        "setPrice": 9.2,
+        "setPrice": 9.5,
         "relics": [
           "Axi V14",
           "Meso N11",
@@ -2696,7 +2696,7 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/SteflosPrime.png",
-        "setPrice": 35.0,
+        "setPrice": 36.0,
         "relics": [
           "Axi S21",
           "Neo Y2",
@@ -3036,7 +3036,7 @@
         "status": "dropping",
         "category": "Warframes",
         "image": "https://cdn.warframestat.us/img/VorunaPrime.png",
-        "setPrice": 34.0,
+        "setPrice": 34.5,
         "relics": [
           "Axi V14",
           "Axi A21",
@@ -3161,5 +3161,1350 @@
       }
     ],
     "resurgence": []
+  },
+  "weaponVariants": {
+    "Acceltra": [
+      "Acceltra",
+      "Acceltra Prime"
+    ],
+    "Aeolak": [
+      "Aeolak"
+    ],
+    "Afentis": [
+      "Afentis",
+      "Afentis Prime"
+    ],
+    "Alternox": [
+      "Alternox",
+      "Alternox Prime"
+    ],
+    "Ambassador": [
+      "Ambassador"
+    ],
+    "Amprex": [
+      "Amprex"
+    ],
+    "Arca Plasmor": [
+      "Arca Plasmor",
+      "Tenet Arca Plasmor"
+    ],
+    "Argonak": [
+      "Argonak"
+    ],
+    "Astilla": [
+      "Astilla",
+      "Astilla Prime"
+    ],
+    "Attica": [
+      "Attica"
+    ],
+    "Ax-52": [
+      "Ax-52"
+    ],
+    "Basmu": [
+      "Basmu"
+    ],
+    "Battacor": [
+      "Battacor"
+    ],
+    "Baza": [
+      "Baza",
+      "Baza Prime"
+    ],
+    "Boar": [
+      "Boar",
+      "Boar Prime"
+    ],
+    "Boltor": [
+      "Boltor",
+      "Boltor Prime",
+      "Telos Boltor"
+    ],
+    "Braton": [
+      "Braton",
+      "Braton Prime",
+      "Braton Vandal",
+      "Mk1-Braton"
+    ],
+    "Bubonico": [
+      "Bubonico",
+      "Coda Bubonico"
+    ],
+    "Burston": [
+      "Burston",
+      "Burston Prime"
+    ],
+    "Buzlok": [
+      "Buzlok"
+    ],
+    "Penta": [
+      "Carmine Penta",
+      "Penta",
+      "Secura Penta"
+    ],
+    "Cedo": [
+      "Cedo",
+      "Cedo Prime"
+    ],
+    "Cernos": [
+      "Cernos",
+      "Cernos Prime",
+      "Rakta Cernos"
+    ],
+    "Cinta": [
+      "Cinta"
+    ],
+    "Bassocyst": [
+      "Coda Bassocyst"
+    ],
+    "Hema": [
+      "Coda Hema",
+      "Hema"
+    ],
+    "Sporothrix": [
+      "Coda Sporothrix",
+      "Sporothrix"
+    ],
+    "Synapse": [
+      "Coda Synapse",
+      "Synapse"
+    ],
+    "Convectrix": [
+      "Convectrix"
+    ],
+    "Corinth": [
+      "Corinth",
+      "Corinth Prime"
+    ],
+    "Daikyu": [
+      "Daikyu",
+      "Daikyu Prime"
+    ],
+    "Dera": [
+      "Dera",
+      "Dera Vandal"
+    ],
+    "Sybaris": [
+      "Dex Sybaris",
+      "Sybaris",
+      "Sybaris Prime"
+    ],
+    "Drakgoon": [
+      "Drakgoon",
+      "Kuva Drakgoon"
+    ],
+    "Dread": [
+      "Dread"
+    ],
+    "Efv-5 Jupiter": [
+      "Efv-5 Jupiter"
+    ],
+    "Enkaus": [
+      "Enkaus"
+    ],
+    "Evensong": [
+      "Evensong"
+    ],
+    "Exergis": [
+      "Exergis"
+    ],
+    "Felarx": [
+      "Felarx"
+    ],
+    "Ferrox": [
+      "Ferrox",
+      "Tenet Ferrox"
+    ],
+    "Flux Rifle": [
+      "Flux Rifle",
+      "Tenet Flux Rifle"
+    ],
+    "Fulmin": [
+      "Fulmin",
+      "Fulmin Prime"
+    ],
+    "Glaxion": [
+      "Glaxion",
+      "Glaxion Vandal",
+      "Tenet Glaxion"
+    ],
+    "Gorgon": [
+      "Gorgon",
+      "Gorgon Wraith",
+      "Prisma Gorgon"
+    ],
+    "Gotva": [
+      "Gotva Prime"
+    ],
+    "Grakata": [
+      "Grakata",
+      "Prisma Grakata"
+    ],
+    "Grinlok": [
+      "Grinlok",
+      "Prisma Grinlok"
+    ],
+    "Haalvu": [
+      "Haalvu"
+    ],
+    "Harpak": [
+      "Harpak"
+    ],
+    "Hek": [
+      "Hek",
+      "Kuva Hek",
+      "Vaykor Hek"
+    ],
+    "Higasa": [
+      "Higasa"
+    ],
+    "Hind": [
+      "Hind",
+      "Kuva Hind"
+    ],
+    "Ignis": [
+      "Ignis",
+      "Ignis Wraith"
+    ],
+    "Javlok": [
+      "Javlok"
+    ],
+    "Karak": [
+      "Karak",
+      "Karak Wraith",
+      "Kuva Karak"
+    ],
+    "Kohm": [
+      "Kohm",
+      "Kuva Kohm"
+    ],
+    "Komorex": [
+      "Komorex"
+    ],
+    "Bramma": [
+      "Kuva Bramma"
+    ],
+    "Chakkhurr": [
+      "Kuva Chakkhurr"
+    ],
+    "Ogris": [
+      "Kuva Ogris",
+      "Ogris"
+    ],
+    "Quartakk": [
+      "Kuva Quartakk",
+      "Quartakk"
+    ],
+    "Sobek": [
+      "Kuva Sobek",
+      "Sobek"
+    ],
+    "Tonkor": [
+      "Kuva Tonkor",
+      "Tonkor"
+    ],
+    "Zarr": [
+      "Kuva Zarr",
+      "Zarr"
+    ],
+    "Lanka": [
+      "Lanka"
+    ],
+    "Latron": [
+      "Latron",
+      "Latron Prime",
+      "Latron Wraith"
+    ],
+    "Lenz": [
+      "Lenz",
+      "Prisma Lenz"
+    ],
+    "Miter": [
+      "Miter"
+    ],
+    "Paris": [
+      "Mk1-Paris",
+      "Paris",
+      "Paris Prime"
+    ],
+    "Strun": [
+      "Mk1-Strun",
+      "Strun",
+      "Strun Prime",
+      "Strun Wraith"
+    ],
+    "Mutalist Cernos": [
+      "Mutalist Cernos"
+    ],
+    "Mutalist Quanta": [
+      "Mutalist Quanta"
+    ],
+    "Nagantaka": [
+      "Nagantaka",
+      "Nagantaka Prime"
+    ],
+    "Nataruk": [
+      "Nataruk"
+    ],
+    "Nunchasa": [
+      "Nunchasa"
+    ],
+    "Opticor": [
+      "Opticor",
+      "Opticor Vandal"
+    ],
+    "Panthera": [
+      "Panthera",
+      "Panthera Prime"
+    ],
+    "Paracyst": [
+      "Paracyst"
+    ],
+    "Perigale": [
+      "Perigale",
+      "Perigale Prime"
+    ],
+    "Phage": [
+      "Phage"
+    ],
+    "Phantasma": [
+      "Phantasma",
+      "Phantasma Prime"
+    ],
+    "Phenmor": [
+      "Phenmor"
+    ],
+    "Tetra": [
+      "Prisma Tetra",
+      "Tenet Tetra",
+      "Tetra"
+    ],
+    "Proboscis Cernos": [
+      "Proboscis Cernos"
+    ],
+    "Purgator 1": [
+      "Purgator 1"
+    ],
+    "Quanta": [
+      "Quanta",
+      "Quanta Vandal",
+      "Tenet Quanta"
+    ],
+    "Quellor": [
+      "Quellor"
+    ],
+    "Rauta": [
+      "Rauta"
+    ],
+    "Reconifex": [
+      "Reconifex"
+    ],
+    "Rubico": [
+      "Rubico",
+      "Rubico Prime"
+    ],
+    "Tigris": [
+      "Sancti Tigris",
+      "Tigris",
+      "Tigris Prime"
+    ],
+    "Scourge": [
+      "Scourge",
+      "Scourge Prime"
+    ],
+    "Shedu": [
+      "Shedu"
+    ],
+    "Simulor": [
+      "Simulor",
+      "Synoid Simulor"
+    ],
+    "Sirocco": [
+      "Sirocco"
+    ],
+    "Snipetron": [
+      "Snipetron",
+      "Snipetron Vandal"
+    ],
+    "Soma": [
+      "Soma",
+      "Soma Prime"
+    ],
+    "Stahlta": [
+      "Stahlta"
+    ],
+    "Steflos": [
+      "Steflos",
+      "Steflos Prime"
+    ],
+    "Stradavar": [
+      "Stradavar",
+      "Stradavar Prime"
+    ],
+    "Supra": [
+      "Supra",
+      "Supra Vandal"
+    ],
+    "Envoy": [
+      "Tenet Envoy"
+    ],
+    "Tenora": [
+      "Tenora",
+      "Tenora Prime"
+    ],
+    "Thornbak": [
+      "Thornbak"
+    ],
+    "Tiberon": [
+      "Tiberon",
+      "Tiberon Prime"
+    ],
+    "Torid": [
+      "Torid"
+    ],
+    "Trumna": [
+      "Trumna",
+      "Trumna Prime"
+    ],
+    "Vadarya": [
+      "Vadarya Prime"
+    ],
+    "Vectis": [
+      "Vectis",
+      "Vectis Prime"
+    ],
+    "Veldt": [
+      "Veldt"
+    ],
+    "Vinquibus": [
+      "Vinquibus"
+    ],
+    "Vulkar": [
+      "Vulkar",
+      "Vulkar Wraith"
+    ],
+    "Zenith": [
+      "Zenith"
+    ],
+    "Zhuge": [
+      "Zhuge",
+      "Zhuge Prime"
+    ],
+    "Acrid": [
+      "Acrid"
+    ],
+    "Aegrit": [
+      "Aegrit"
+    ],
+    "Afuris": [
+      "Afuris",
+      "Afuris Prime"
+    ],
+    "Akarius": [
+      "Akarius",
+      "Akarius Prime"
+    ],
+    "Akbolto": [
+      "Akbolto",
+      "Akbolto Prime",
+      "Telos Akbolto"
+    ],
+    "Akbronco": [
+      "Akbronco",
+      "Akbronco Prime"
+    ],
+    "Akjagara": [
+      "Akjagara",
+      "Akjagara Prime"
+    ],
+    "Aklato": [
+      "Aklato"
+    ],
+    "Aklex": [
+      "Aklex",
+      "Aklex Prime"
+    ],
+    "Akmagnus": [
+      "Akmagnus",
+      "Akmagnus Prime"
+    ],
+    "Aksomati": [
+      "Aksomati",
+      "Aksomati Prime"
+    ],
+    "Aksondol": [
+      "Aksondol"
+    ],
+    "Akstiletto": [
+      "Akstiletto",
+      "Akstiletto Prime"
+    ],
+    "Akvasto": [
+      "Akvasto",
+      "Akvasto Prime"
+    ],
+    "Akzani": [
+      "Akzani"
+    ],
+    "Angstrum": [
+      "Angstrum",
+      "Prisma Angstrum"
+    ],
+    "Arca Scisco": [
+      "Arca Scisco"
+    ],
+    "Athodai": [
+      "Athodai",
+      "Athodai Prime"
+    ],
+    "Atomos": [
+      "Atomos"
+    ],
+    "Azima": [
+      "Azima"
+    ],
+    "Ballistica": [
+      "Ballistica",
+      "Ballistica Prime",
+      "Rakta Ballistica"
+    ],
+    "Bolto": [
+      "Bolto"
+    ],
+    "Brakk": [
+      "Brakk",
+      "Kuva Brakk"
+    ],
+    "Bronco": [
+      "Bronco",
+      "Bronco Prime"
+    ],
+    "Cantare": [
+      "Cantare"
+    ],
+    "Castanas": [
+      "Castanas",
+      "Sancti Castanas"
+    ],
+    "Catabolyst": [
+      "Catabolyst",
+      "Coda Catabolyst"
+    ],
+    "Cestra": [
+      "Cestra"
+    ],
+    "Pox": [
+      "Coda Pox",
+      "Pox"
+    ],
+    "Tysis": [
+      "Coda Tysis",
+      "Tysis"
+    ],
+    "Cyanex": [
+      "Cyanex"
+    ],
+    "Cycron": [
+      "Cycron",
+      "Tenet Cycron"
+    ],
+    "Despair": [
+      "Despair"
+    ],
+    "Detron": [
+      "Detron",
+      "Mara Detron",
+      "Tenet Detron"
+    ],
+    "Furis": [
+      "Dex Furis",
+      "Furis",
+      "Mk1-Furis"
+    ],
+    "Dual Cestra": [
+      "Dual Cestra",
+      "Secura Dual Cestra"
+    ],
+    "Dual Torxica": [
+      "Dual Coda Torxica"
+    ],
+    "Dual Toxocyst": [
+      "Dual Toxocyst"
+    ],
+    "Efv-8 Mars": [
+      "Efv-8 Mars"
+    ],
+    "Embolist": [
+      "Embolist"
+    ],
+    "Epitaph": [
+      "Epitaph",
+      "Epitaph Prime"
+    ],
+    "Euphona": [
+      "Euphona Prime"
+    ],
+    "Fusilai": [
+      "Fusilai"
+    ],
+    "Gammacor": [
+      "Gammacor",
+      "Synoid Gammacor"
+    ],
+    "Grimoire": [
+      "Grimoire"
+    ],
+    "Hikou": [
+      "Hikou",
+      "Hikou Prime"
+    ],
+    "Hystrix": [
+      "Hystrix",
+      "Hystrix Prime"
+    ],
+    "Knell": [
+      "Knell",
+      "Knell Prime"
+    ],
+    "Kohmak": [
+      "Kohmak"
+    ],
+    "Kompressa": [
+      "Kompressa",
+      "Kompressa Prime"
+    ],
+    "Kraken": [
+      "Kraken",
+      "Kuva Kraken"
+    ],
+    "Kulstar": [
+      "Kulstar"
+    ],
+    "Kunai": [
+      "Kunai",
+      "Mk1-Kunai"
+    ],
+    "Nukor": [
+      "Kuva Nukor",
+      "Nukor"
+    ],
+    "Seer": [
+      "Kuva Seer",
+      "Seer"
+    ],
+    "Twin Stubbas": [
+      "Kuva Twin Stubbas"
+    ],
+    "Laetum": [
+      "Laetum"
+    ],
+    "Lato": [
+      "Lato",
+      "Lato Prime",
+      "Lato Vandal"
+    ],
+    "Lex": [
+      "Lex",
+      "Lex Prime"
+    ],
+    "Magnus": [
+      "Magnus",
+      "Magnus Prime"
+    ],
+    "Marelok": [
+      "Marelok",
+      "Vaykor Marelok"
+    ],
+    "Ocucor": [
+      "Ocucor"
+    ],
+    "Onos": [
+      "Onos"
+    ],
+    "Pandero": [
+      "Pandero",
+      "Pandero Prime"
+    ],
+    "Plinx": [
+      "Plinx",
+      "Tenet Plinx"
+    ],
+    "Twin Gremlins": [
+      "Prisma Twin Gremlins",
+      "Twin Gremlins"
+    ],
+    "Pyrana": [
+      "Pyrana",
+      "Pyrana Prime"
+    ],
+    "Quatz": [
+      "Quatz"
+    ],
+    "Riot-848": [
+      "Riot-848"
+    ],
+    "Sagek": [
+      "Sagek Prime"
+    ],
+    "Scyotid": [
+      "Scyotid"
+    ],
+    "Sepulcrum": [
+      "Sepulcrum"
+    ],
+    "Sicarus": [
+      "Sicarus",
+      "Sicarus Prime"
+    ],
+    "Sonicor": [
+      "Sonicor"
+    ],
+    "Spectra": [
+      "Spectra",
+      "Spectra Vandal"
+    ],
+    "Spira": [
+      "Spira",
+      "Spira Prime"
+    ],
+    "Staticor": [
+      "Staticor"
+    ],
+    "Stubba": [
+      "Stubba"
+    ],
+    "Stug": [
+      "Stug"
+    ],
+    "Talons": [
+      "Talons"
+    ],
+    "Diplos": [
+      "Tenet Diplos"
+    ],
+    "Spirex": [
+      "Tenet Spirex"
+    ],
+    "Twin Grakatas": [
+      "Twin Grakatas"
+    ],
+    "Twin Kohmak": [
+      "Twin Kohmak"
+    ],
+    "Twin Rogga": [
+      "Twin Rogga"
+    ],
+    "Twin Vipers": [
+      "Twin Vipers",
+      "Twin Vipers Wraith"
+    ],
+    "Vasto": [
+      "Vasto",
+      "Vasto Prime"
+    ],
+    "Velox": [
+      "Velox",
+      "Velox Prime"
+    ],
+    "Vesper 77": [
+      "Vesper 77"
+    ],
+    "Viper": [
+      "Viper",
+      "Viper Wraith"
+    ],
+    "Zakti": [
+      "Zakti",
+      "Zakti Prime"
+    ],
+    "Zylok": [
+      "Zylok",
+      "Zylok Prime"
+    ],
+    "Zymos": [
+      "Zymos"
+    ],
+    "Ack & Brunt": [
+      "Ack & Brunt"
+    ],
+    "Amanata": [
+      "Amanata"
+    ],
+    "Amphis": [
+      "Amphis"
+    ],
+    "Anku": [
+      "Anku"
+    ],
+    "Ankyros": [
+      "Ankyros",
+      "Ankyros Prime"
+    ],
+    "Arca Titron": [
+      "Arca Titron"
+    ],
+    "Argo & Vel": [
+      "Argo & Vel"
+    ],
+    "Arum Spinosa": [
+      "Arum Spinosa"
+    ],
+    "Atterax": [
+      "Atterax"
+    ],
+    "Azothane": [
+      "Azothane"
+    ],
+    "Balla": [
+      "Balla"
+    ],
+    "Bo": [
+      "Bo",
+      "Bo Prime",
+      "Mk1-Bo"
+    ],
+    "Boltace": [
+      "Boltace",
+      "Telos Boltace"
+    ],
+    "Broken Scepter": [
+      "Broken Scepter"
+    ],
+    "Broken War": [
+      "Broken War"
+    ],
+    "Cadus": [
+      "Cadus"
+    ],
+    "Cassowar": [
+      "Cassowar"
+    ],
+    "Caustacyst": [
+      "Caustacyst",
+      "Coda Caustacyst"
+    ],
+    "Ceramic Dagger": [
+      "Ceramic Dagger"
+    ],
+    "Cerata": [
+      "Cerata"
+    ],
+    "Lacera": [
+      "Ceti Lacera",
+      "Lacera"
+    ],
+    "Cobra & Crane": [
+      "Cobra & Crane",
+      "Cobra & Crane Prime"
+    ],
+    "Hirudo": [
+      "Coda Hirudo",
+      "Hirudo"
+    ],
+    "Mire": [
+      "Coda Mire",
+      "Mire"
+    ],
+    "Motovore": [
+      "Coda Motovore"
+    ],
+    "Pathocyst": [
+      "Coda Pathocyst",
+      "Pathocyst"
+    ],
+    "Corufell": [
+      "Corufell",
+      "Corufell Prime"
+    ],
+    "Cronus": [
+      "Cronus"
+    ],
+    "Cyath": [
+      "Cyath"
+    ],
+    "Dakra": [
+      "Dakra Prime",
+      "Dex Dakra"
+    ],
+    "Dark Dagger": [
+      "Dark Dagger",
+      "Rakta Dark Dagger"
+    ],
+    "Dark Split-Sword": [
+      "Dark Split-Sword"
+    ],
+    "Dark Sword": [
+      "Dark Sword"
+    ],
+    "Dehtat": [
+      "Dehtat"
+    ],
+    "Destreza": [
+      "Destreza",
+      "Destreza Prime"
+    ],
+    "Nikana": [
+      "Dex Nikana",
+      "Nikana",
+      "Nikana Prime"
+    ],
+    "Dokrahm": [
+      "Dokrahm"
+    ],
+    "Dorrclave": [
+      "Dorrclave"
+    ],
+    "Dragon Nikana": [
+      "Dragon Nikana"
+    ],
+    "Dual Cleavers": [
+      "Dual Cleavers",
+      "Prisma Dual Cleavers"
+    ],
+    "Dual Ether": [
+      "Dual Ether"
+    ],
+    "Dual Heat Swords": [
+      "Dual Heat Swords"
+    ],
+    "Dual Ichor": [
+      "Dual Ichor"
+    ],
+    "Dual Kamas": [
+      "Dual Kamas",
+      "Dual Kamas Prime"
+    ],
+    "Dual Keres": [
+      "Dual Keres",
+      "Dual Keres Prime"
+    ],
+    "Dual Raza": [
+      "Dual Raza"
+    ],
+    "Dual Skana": [
+      "Dual Skana"
+    ],
+    "Dual Viciss": [
+      "Dual Viciss"
+    ],
+    "Dual Zoren": [
+      "Dual Zoren",
+      "Dual Zoren Prime"
+    ],
+    "Edun": [
+      "Edun"
+    ],
+    "Ekhein": [
+      "Ekhein"
+    ],
+    "Endura": [
+      "Endura"
+    ],
+    "Ether Daggers": [
+      "Ether Daggers"
+    ],
+    "Ether Reaper": [
+      "Ether Reaper"
+    ],
+    "Ether Sword": [
+      "Ether Sword"
+    ],
+    "Falcor": [
+      "Falcor"
+    ],
+    "Fang": [
+      "Fang",
+      "Fang Prime"
+    ],
+    "Fragor": [
+      "Fragor",
+      "Fragor Prime"
+    ],
+    "Furax": [
+      "Furax",
+      "Furax Wraith",
+      "Mk1-Furax"
+    ],
+    "Galariak": [
+      "Galariak Prime"
+    ],
+    "Galatine": [
+      "Galatine",
+      "Galatine Prime"
+    ],
+    "Galvacord": [
+      "Galvacord"
+    ],
+    "Gazal Machete": [
+      "Gazal Machete"
+    ],
+    "Ghoulsaw": [
+      "Ghoulsaw",
+      "Kuva Ghoulsaw"
+    ],
+    "Glaive": [
+      "Glaive",
+      "Glaive Prime"
+    ],
+    "Gram": [
+      "Gram",
+      "Gram Prime"
+    ],
+    "Guandao": [
+      "Guandao",
+      "Guandao Prime"
+    ],
+    "Gunsen": [
+      "Gunsen",
+      "Gunsen Prime"
+    ],
+    "Halikar": [
+      "Halikar",
+      "Halikar Wraith"
+    ],
+    "Harmony": [
+      "Harmony"
+    ],
+    "Hate": [
+      "Hate"
+    ],
+    "Heat Dagger": [
+      "Heat Dagger"
+    ],
+    "Heat Sword": [
+      "Heat Sword"
+    ],
+    "Heliocor": [
+      "Heliocor",
+      "Synoid Heliocor"
+    ],
+    "Hespar": [
+      "Hespar"
+    ],
+    "Innodem": [
+      "Innodem"
+    ],
+    "Jat Kittag": [
+      "Jat Kittag"
+    ],
+    "Jat Kusar": [
+      "Jat Kusar"
+    ],
+    "Jaw Sword": [
+      "Jaw Sword"
+    ],
+    "Kama": [
+      "Kama"
+    ],
+    "Karyst": [
+      "Karyst",
+      "Karyst Prime"
+    ],
+    "Keratinos": [
+      "Keratinos"
+    ],
+    "Kesheg": [
+      "Kesheg"
+    ],
+    "Kestrel": [
+      "Kestrel",
+      "Kestrel Prime"
+    ],
+    "Kogake": [
+      "Kogake",
+      "Kogake Prime"
+    ],
+    "Korrudo": [
+      "Korrudo"
+    ],
+    "Korumm": [
+      "Korumm"
+    ],
+    "Kreska": [
+      "Kreska"
+    ],
+    "Krohkur": [
+      "Krohkur"
+    ],
+    "Kronen": [
+      "Kronen",
+      "Kronen Prime"
+    ],
+    "Kronsh": [
+      "Kronsh"
+    ],
+    "Shildeg": [
+      "Kuva Shildeg"
+    ],
+    "Lecta": [
+      "Lecta",
+      "Secura Lecta"
+    ],
+    "Lesion": [
+      "Lesion"
+    ],
+    "Machete": [
+      "Machete",
+      "Machete Wraith",
+      "Prisma Machete"
+    ],
+    "Magistar": [
+      "Magistar",
+      "Sancti Magistar"
+    ],
+    "Masseter": [
+      "Masseter",
+      "Masseter Prime"
+    ],
+    "Mewan": [
+      "Mewan"
+    ],
+    "Mios": [
+      "Mios"
+    ],
+    "Nami Skyla": [
+      "Nami Skyla",
+      "Nami Skyla Prime"
+    ],
+    "Nami Solo": [
+      "Nami Solo"
+    ],
+    "Nepheri": [
+      "Nepheri"
+    ],
+    "Ninkondi": [
+      "Ninkondi",
+      "Ninkondi Prime"
+    ],
+    "Obex": [
+      "Obex",
+      "Prisma Obex"
+    ],
+    "Ohma": [
+      "Ohma",
+      "Prisma Ohma"
+    ],
+    "Okina": [
+      "Okina",
+      "Okina Prime"
+    ],
+    "Ooltha": [
+      "Ooltha"
+    ],
+    "Orthos": [
+      "Orthos",
+      "Orthos Prime"
+    ],
+    "Orvius": [
+      "Orvius"
+    ],
+    "Pangolin": [
+      "Pangolin Prime"
+    ],
+    "Pangolin Sword": [
+      "Pangolin Sword"
+    ],
+    "Paracesis": [
+      "Paracesis"
+    ],
+    "Pennant": [
+      "Pennant"
+    ],
+    "Plague Keewar": [
+      "Plague Keewar"
+    ],
+    "Plague Kripath": [
+      "Plague Kripath"
+    ],
+    "Plasma Sword": [
+      "Plasma Sword"
+    ],
+    "Praedos": [
+      "Praedos"
+    ],
+    "Pride": [
+      "Pride"
+    ],
+    "Skana": [
+      "Prisma Skana",
+      "Skana",
+      "Skana Prime"
+    ],
+    "Prova": [
+      "Prova",
+      "Prova Vandal"
+    ],
+    "Pulmonars": [
+      "Pulmonars"
+    ],
+    "Pupacyst": [
+      "Pupacyst"
+    ],
+    "Quassus": [
+      "Quassus",
+      "Quassus Prime"
+    ],
+    "Rabvee": [
+      "Rabvee"
+    ],
+    "Reaper": [
+      "Reaper Prime"
+    ],
+    "Redeemer": [
+      "Redeemer",
+      "Redeemer Prime"
+    ],
+    "Ripkas": [
+      "Ripkas"
+    ],
+    "Rumblejack": [
+      "Rumblejack"
+    ],
+    "Ruvox": [
+      "Ruvox"
+    ],
+    "Sampotes": [
+      "Sampotes"
+    ],
+    "Sarofang": [
+      "Sarofang",
+      "Sarofang Prime"
+    ],
+    "Sarpa": [
+      "Sarpa"
+    ],
+    "Scindo": [
+      "Scindo",
+      "Scindo Prime"
+    ],
+    "Scoliac": [
+      "Scoliac"
+    ],
+    "Sepfahn": [
+      "Sepfahn"
+    ],
+    "Serro": [
+      "Serro"
+    ],
+    "Shaku": [
+      "Shaku"
+    ],
+    "Sheev": [
+      "Sheev"
+    ],
+    "Sibear": [
+      "Sibear"
+    ],
+    "Sigma & Octantis": [
+      "Sigma & Octantis"
+    ],
+    "Silva & Aegis": [
+      "Silva & Aegis",
+      "Silva & Aegis Prime"
+    ],
+    "Skiajati": [
+      "Skiajati"
+    ],
+    "Slaytra": [
+      "Slaytra"
+    ],
+    "Spinnerex": [
+      "Spinnerex"
+    ],
+    "Stropha": [
+      "Stropha"
+    ],
+    "Sun & Moon": [
+      "Sun & Moon"
+    ],
+    "Syam": [
+      "Syam"
+    ],
+    "Sydon": [
+      "Sydon",
+      "Vaykor Sydon"
+    ],
+    "Tak & Lug": [
+      "Tak & Lug"
+    ],
+    "Tatsu": [
+      "Tatsu",
+      "Tatsu Prime"
+    ],
+    "Tekko": [
+      "Tekko",
+      "Tekko Prime"
+    ],
+    "Agendus": [
+      "Tenet Agendus"
+    ],
+    "Exec": [
+      "Tenet Exec"
+    ],
+    "Grigori": [
+      "Tenet Grigori"
+    ],
+    "Livia": [
+      "Tenet Livia"
+    ],
+    "Thalys": [
+      "Thalys"
+    ],
+    "Tipedo": [
+      "Tipedo",
+      "Tipedo Prime"
+    ],
+    "Tonbo": [
+      "Tonbo"
+    ],
+    "Tonkkatt": [
+      "Tonkkatt"
+    ],
+    "Twin Basolk": [
+      "Twin Basolk"
+    ],
+    "Twin Krohkur": [
+      "Twin Krohkur"
+    ],
+    "Vastilok": [
+      "Vastilok"
+    ],
+    "Venato": [
+      "Venato",
+      "Venato Prime"
+    ],
+    "Venka": [
+      "Venka",
+      "Venka Prime"
+    ],
+    "Verdilac": [
+      "Verdilac"
+    ],
+    "Vericres": [
+      "Vericres"
+    ],
+    "Vitrica": [
+      "Vitrica"
+    ],
+    "Volnus": [
+      "Volnus",
+      "Volnus Prime"
+    ],
+    "War": [
+      "War",
+      "War Prime"
+    ],
+    "Wolf Sledge": [
+      "Wolf Sledge"
+    ],
+    "Wrath": [
+      "Wrath"
+    ],
+    "Xoris": [
+      "Xoris"
+    ],
+    "Zenistar": [
+      "Zenistar"
+    ]
   }
 }
