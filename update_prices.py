@@ -66,7 +66,7 @@ SYNDICATE_ITEMS = [
     ("The Holdfasts", "Hub", "Molt Efficiency", "molt_efficiency", 7500),
     ("The Holdfasts", "Hub", "Cascadia Flare", "cascadia_flare", 5500),
     ("The Holdfasts", "Hub", "Eternal Onslaught", "eternal_onslaught", 5500),
-    ("The Holdfasts", "Hub", "Eternal Eradicate", "eternal_eradicate", 5500),
+    ("The Holdfasts", "Hub", "Eternal Eradicate", "eternal_eradicate", 5000),
     ("Cavia", "Hub", "Melee Influence", "melee_influence", 7500),
     ("Cavia", "Hub", "Melee Exposure", "melee_exposure", 7500),
     ("Cavia", "Hub", "Melee Vortex", "melee_vortex", 7500),
@@ -103,6 +103,15 @@ SYNDICATE_ITEMS = [
     ("Necraloid", "Hub", "Necramech Pressure Point", "necramech_pressure_point", 25000),
     ("Cephalon Simaris", "Hub", "Health Conversion", "health_conversion", 100000),
     ("Cephalon Simaris", "Hub", "Energy Conversion", "energy_conversion", 100000),
+    ("The Holdfasts", "Hub", "Molt Reconstruct", "molt_reconstruct", 8500),
+    ("The Holdfasts", "Hub", "Molt Vigor", "molt_vigor", 5000),
+    ("The Holdfasts", "Hub", "Cascadia Empowered", "cascadia_empowered", 7500),
+    ("Cavia", "Hub", "Melee Retaliation", "melee_retaliation", 5000),
+    ("Cavia", "Hub", "Melee Fortification", "melee_fortification", 5000),
+    ("The Hex", "Hub", "Melee Doughty", "melee_doughty", 7500),
+    ("The Hex", "Hub", "Arcane Truculence", "arcane_truculence", 7500),
+    ("Ostrons", "Hub", "Covert Bond", "covert_bond", 20000),
+    ("Cephalon Simaris", "Hub", "Looter", "looter", 75000),
 ]
 
 VOSFOR_COLLECTIONS = {
