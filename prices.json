@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T22:26:17Z",
+  "updatedAt": "2026-11-30T22:40:57Z",
   "syndicates": [
     {
       "syndicate": "Vox Solaris",
@@ -72,7 +72,27 @@
       "platPer1k": 0.52
     },
     {
+      "syndicate": "New Loka",
+      "category": "Pledge",
+      "itemName": "Elusive Retribution",
+      "slug": "elusive_retribution",
+      "standingCost": 25000,
+      "medianPrice": 13.0,
+      "dailyVolume": 2,
+      "platPer1k": 0.52
+    },
+    {
       "syndicate": "Cephalon Suda",
+      "category": "Pledge",
+      "itemName": "Critical Surge",
+      "slug": "critical_surge",
+      "standingCost": 25000,
+      "medianPrice": 12.5,
+      "dailyVolume": 6,
+      "platPer1k": 0.5
+    },
+    {
+      "syndicate": "New Loka",
       "category": "Pledge",
       "itemName": "Critical Surge",
       "slug": "critical_surge",
@@ -132,16 +152,6 @@
       "platPer1k": 0.45
     },
     {
-      "syndicate": "Arbiters of Hexis",
-      "category": "Pledge",
-      "itemName": "Vampire Leech",
-      "slug": "vampire_leech",
-      "standingCost": 25000,
-      "medianPrice": 11.0,
-      "dailyVolume": 6,
-      "platPer1k": 0.44
-    },
-    {
       "syndicate": "The Perrin Sequence",
       "category": "Pledge",
       "itemName": "Vampire Leech",
@@ -152,7 +162,27 @@
       "platPer1k": 0.44
     },
     {
-      "syndicate": "Steel Meridian",
+      "syndicate": "New Loka",
+      "category": "Pledge",
+      "itemName": "Vampire Leech",
+      "slug": "vampire_leech",
+      "standingCost": 25000,
+      "medianPrice": 11.0,
+      "dailyVolume": 6,
+      "platPer1k": 0.44
+    },
+    {
+      "syndicate": "Cephalon Suda",
+      "category": "Pledge",
+      "itemName": "Blazing Pillage",
+      "slug": "blazing_pillage",
+      "standingCost": 25000,
+      "medianPrice": 10.0,
+      "dailyVolume": 6,
+      "platPer1k": 0.4
+    },
+    {
+      "syndicate": "The Perrin Sequence",
       "category": "Pledge",
       "itemName": "Blazing Pillage",
       "slug": "blazing_pillage",
@@ -172,7 +202,17 @@
       "platPer1k": 0.4
     },
     {
-      "syndicate": "Arbiters of Hexis",
+      "syndicate": "Cephalon Suda",
+      "category": "Pledge",
+      "itemName": "Fused Reservoir",
+      "slug": "fused_reservoir",
+      "standingCost": 25000,
+      "medianPrice": 10.0,
+      "dailyVolume": 20,
+      "platPer1k": 0.4
+    },
+    {
+      "syndicate": "New Loka",
       "category": "Pledge",
       "itemName": "Fused Reservoir",
       "slug": "fused_reservoir",
@@ -192,6 +232,16 @@
       "platPer1k": 0.4
     },
     {
+      "syndicate": "New Loka",
+      "category": "Pledge",
+      "itemName": "Pilfering Swarm",
+      "slug": "pilfering_swarm",
+      "standingCost": 25000,
+      "medianPrice": 10.0,
+      "dailyVolume": 24,
+      "platPer1k": 0.4
+    },
+    {
       "syndicate": "Cephalon Suda",
       "category": "Pledge",
       "itemName": "Resonating Quake",
@@ -202,13 +252,43 @@
       "platPer1k": 0.4
     },
     {
-      "syndicate": "Cephalon Suda",
+      "syndicate": "The Perrin Sequence",
+      "category": "Pledge",
+      "itemName": "Resonating Quake",
+      "slug": "resonating_quake",
+      "standingCost": 25000,
+      "medianPrice": 10.0,
+      "dailyVolume": 30,
+      "platPer1k": 0.4
+    },
+    {
+      "syndicate": "Arbiters of Hexis",
       "category": "Pledge",
       "itemName": "Thermal Transfer",
       "slug": "thermal_transfer",
       "standingCost": 25000,
       "medianPrice": 10.0,
       "dailyVolume": 33,
+      "platPer1k": 0.4
+    },
+    {
+      "syndicate": "The Perrin Sequence",
+      "category": "Pledge",
+      "itemName": "Thermal Transfer",
+      "slug": "thermal_transfer",
+      "standingCost": 25000,
+      "medianPrice": 10.0,
+      "dailyVolume": 33,
+      "platPer1k": 0.4
+    },
+    {
+      "syndicate": "Steel Meridian",
+      "category": "Pledge",
+      "itemName": "Molecular Fission",
+      "slug": "molecular_fission",
+      "standingCost": 25000,
+      "medianPrice": 10.0,
+      "dailyVolume": 24,
       "platPer1k": 0.4
     },
     {
@@ -232,7 +312,17 @@
       "platPer1k": 0.4
     },
     {
-      "syndicate": "The Perrin Sequence",
+      "syndicate": "Red Veil",
+      "category": "Pledge",
+      "itemName": "Shield of Shadows",
+      "slug": "shield_of_shadows",
+      "standingCost": 25000,
+      "medianPrice": 10.0,
+      "dailyVolume": 14,
+      "platPer1k": 0.4
+    },
+    {
+      "syndicate": "Arbiters of Hexis",
       "category": "Pledge",
       "itemName": "Intrepid Stand",
       "slug": "intrepid_stand",
@@ -242,13 +332,13 @@
       "platPer1k": 0.4
     },
     {
-      "syndicate": "The Perrin Sequence",
+      "syndicate": "New Loka",
       "category": "Pledge",
-      "itemName": "Blazing Pillage",
-      "slug": "blazing_pillage",
+      "itemName": "Intrepid Stand",
+      "slug": "intrepid_stand",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 6,
+      "dailyVolume": 20,
       "platPer1k": 0.4
     },
     {
@@ -262,7 +352,17 @@
       "platPer1k": 0.4
     },
     {
-      "syndicate": "Red Veil",
+      "syndicate": "Cephalon Suda",
+      "category": "Pledge",
+      "itemName": "Mesmer Shield",
+      "slug": "mesmer_shield",
+      "standingCost": 25000,
+      "medianPrice": 10.0,
+      "dailyVolume": 38,
+      "platPer1k": 0.4
+    },
+    {
+      "syndicate": "The Perrin Sequence",
       "category": "Pledge",
       "itemName": "Mesmer Shield",
       "slug": "mesmer_shield",
@@ -282,37 +382,17 @@
       "platPer1k": 0.4
     },
     {
-      "syndicate": "New Loka",
-      "category": "Pledge",
-      "itemName": "Pilfering Swarm",
-      "slug": "pilfering_swarm",
-      "standingCost": 25000,
-      "medianPrice": 10.0,
-      "dailyVolume": 24,
-      "platPer1k": 0.4
-    },
-    {
-      "syndicate": "New Loka",
-      "category": "Pledge",
-      "itemName": "Fused Reservoir",
-      "slug": "fused_reservoir",
-      "standingCost": 25000,
-      "medianPrice": 10.0,
-      "dailyVolume": 20,
-      "platPer1k": 0.4
-    },
-    {
-      "syndicate": "New Loka",
-      "category": "Pledge",
-      "itemName": "Intrepid Stand",
-      "slug": "intrepid_stand",
-      "standingCost": 25000,
-      "medianPrice": 10.0,
-      "dailyVolume": 20,
-      "platPer1k": 0.4
-    },
-    {
       "syndicate": "Steel Meridian",
+      "category": "Pledge",
+      "itemName": "Venom Dose",
+      "slug": "venom_dose",
+      "standingCost": 25000,
+      "medianPrice": 9.5,
+      "dailyVolume": 58,
+      "platPer1k": 0.38
+    },
+    {
+      "syndicate": "Red Veil",
       "category": "Pledge",
       "itemName": "Venom Dose",
       "slug": "venom_dose",
@@ -332,17 +412,17 @@
       "platPer1k": 0.38
     },
     {
-      "syndicate": "Red Veil",
+      "syndicate": "Steel Meridian",
       "category": "Pledge",
-      "itemName": "Venom Dose",
-      "slug": "venom_dose",
+      "itemName": "Accumulating Whipclaw",
+      "slug": "accumulating_whipclaw",
       "standingCost": 25000,
-      "medianPrice": 9.5,
-      "dailyVolume": 58,
-      "platPer1k": 0.38
+      "medianPrice": 9.0,
+      "dailyVolume": 30,
+      "platPer1k": 0.36
     },
     {
-      "syndicate": "Steel Meridian",
+      "syndicate": "Red Veil",
       "category": "Pledge",
       "itemName": "Accumulating Whipclaw",
       "slug": "accumulating_whipclaw",
@@ -369,16 +449,6 @@
       "standingCost": 25000,
       "medianPrice": 9.0,
       "dailyVolume": 25,
-      "platPer1k": 0.36
-    },
-    {
-      "syndicate": "Red Veil",
-      "category": "Pledge",
-      "itemName": "Accumulating Whipclaw",
-      "slug": "accumulating_whipclaw",
-      "standingCost": 25000,
-      "medianPrice": 9.0,
-      "dailyVolume": 30,
       "platPer1k": 0.36
     },
     {
@@ -422,7 +492,7 @@
       "platPer1k": 0.36
     },
     {
-      "syndicate": "Arbiters of Hexis",
+      "syndicate": "Red Veil",
       "category": "Pledge",
       "itemName": "Razorwing Blitz",
       "slug": "razorwing_blitz",
@@ -452,6 +522,16 @@
       "platPer1k": 0.32
     },
     {
+      "syndicate": "Red Veil",
+      "category": "Pledge",
+      "itemName": "Pilfering Strangledome",
+      "slug": "pilfering_strangledome",
+      "standingCost": 25000,
+      "medianPrice": 8.0,
+      "dailyVolume": 31,
+      "platPer1k": 0.32
+    },
+    {
       "syndicate": "The Perrin Sequence",
       "category": "Pledge",
       "itemName": "Despoil",
@@ -469,16 +549,6 @@
       "standingCost": 25000,
       "medianPrice": 8.0,
       "dailyVolume": 26,
-      "platPer1k": 0.32
-    },
-    {
-      "syndicate": "Red Veil",
-      "category": "Pledge",
-      "itemName": "Pilfering Strangledome",
-      "slug": "pilfering_strangledome",
-      "standingCost": 25000,
-      "medianPrice": 8.0,
-      "dailyVolume": 31,
       "platPer1k": 0.32
     },
     {
@@ -894,7 +964,7 @@
   ],
   "shopRolls": {
     "source": "wiki.warframe.com",
-    "scrapedAt": "2026-11-30T22:25:52Z",
+    "scrapedAt": "2026-11-30T22:40:33Z",
     "codaActiveBatch": "Batch B",
     "coda": {
       "Coda Bassocyst": {
