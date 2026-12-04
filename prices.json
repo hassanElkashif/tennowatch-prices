@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-03T22:02:28Z",
+  "updatedAt": "2026-12-04T04:02:33Z",
   "syndicates": [
+    {
+      "syndicate": "Vox Solaris",
+      "category": "Hub",
+      "itemName": "Magus Repair",
+      "slug": "magus_repair",
+      "standingCost": 10000,
+      "medianPrice": 90.0,
+      "dailyVolume": 8,
+      "platPer1k": 9.0
+    },
+    {
+      "syndicate": "Ostrons",
+      "category": "Hub",
+      "itemName": "Exodia Force",
+      "slug": "exodia_force",
+      "standingCost": 10000,
+      "medianPrice": 64.5,
+      "dailyVolume": 4,
+      "platPer1k": 6.45
+    },
     {
       "syndicate": "The Quills",
       "category": "Hub",
@@ -24,22 +44,12 @@
     {
       "syndicate": "Solaris United",
       "category": "Hub",
-      "itemName": "Aerial Bond",
-      "slug": "aerial_bond",
+      "itemName": "Astral Bond",
+      "slug": "astral_bond",
       "standingCost": 20000,
-      "medianPrice": 14.2,
-      "dailyVolume": 11,
-      "platPer1k": 0.71
-    },
-    {
-      "syndicate": "Ostrons",
-      "category": "Hub",
-      "itemName": "Exodia Force",
-      "slug": "exodia_force",
-      "standingCost": 10000,
-      "medianPrice": 7.0,
-      "dailyVolume": 5,
-      "platPer1k": 0.7
+      "medianPrice": 14.5,
+      "dailyVolume": 2,
+      "platPer1k": 0.72
     },
     {
       "syndicate": "Ostrons",
@@ -48,7 +58,7 @@
       "slug": "restorative_bond",
       "standingCost": 20000,
       "medianPrice": 14.0,
-      "dailyVolume": 14,
+      "dailyVolume": 17,
       "platPer1k": 0.7
     },
     {
@@ -58,7 +68,7 @@
       "slug": "tandem_bond",
       "standingCost": 20000,
       "medianPrice": 14.0,
-      "dailyVolume": 10,
+      "dailyVolume": 12,
       "platPer1k": 0.7
     },
     {
@@ -84,11 +94,11 @@
     {
       "syndicate": "Solaris United",
       "category": "Hub",
-      "itemName": "Astral Bond",
-      "slug": "astral_bond",
+      "itemName": "Aerial Bond",
+      "slug": "aerial_bond",
       "standingCost": 20000,
       "medianPrice": 14.0,
-      "dailyVolume": 3,
+      "dailyVolume": 10,
       "platPer1k": 0.7
     },
     {
@@ -98,7 +108,7 @@
       "slug": "duplex_bond",
       "standingCost": 20000,
       "medianPrice": 14.0,
-      "dailyVolume": 28,
+      "dailyVolume": 32,
       "platPer1k": 0.7
     },
     {
@@ -108,7 +118,7 @@
       "slug": "contagious_bond",
       "standingCost": 20000,
       "medianPrice": 14.0,
-      "dailyVolume": 46,
+      "dailyVolume": 48,
       "platPer1k": 0.7
     },
     {
@@ -128,8 +138,18 @@
       "slug": "seismic_bond",
       "standingCost": 20000,
       "medianPrice": 14.0,
-      "dailyVolume": 18,
+      "dailyVolume": 19,
       "platPer1k": 0.7
+    },
+    {
+      "syndicate": "Ostrons",
+      "category": "Hub",
+      "itemName": "Mystic Bond",
+      "slug": "mystic_bond",
+      "standingCost": 20000,
+      "medianPrice": 13.5,
+      "dailyVolume": 12,
+      "platPer1k": 0.68
     },
     {
       "syndicate": "Cephalon Simaris",
@@ -138,7 +158,7 @@
       "slug": "looter",
       "standingCost": 75000,
       "medianPrice": 50.0,
-      "dailyVolume": 1,
+      "dailyVolume": 2,
       "platPer1k": 0.67
     },
     {
@@ -148,18 +168,8 @@
       "slug": "manifold_bond",
       "standingCost": 20000,
       "medianPrice": 13.2,
-      "dailyVolume": 54,
+      "dailyVolume": 58,
       "platPer1k": 0.66
-    },
-    {
-      "syndicate": "Ostrons",
-      "category": "Hub",
-      "itemName": "Mystic Bond",
-      "slug": "mystic_bond",
-      "standingCost": 20000,
-      "medianPrice": 13.0,
-      "dailyVolume": 11,
-      "platPer1k": 0.65
     },
     {
       "syndicate": "Arbiters of Hexis",
@@ -182,24 +192,14 @@
       "platPer1k": 0.6
     },
     {
-      "syndicate": "Vox Solaris",
-      "category": "Hub",
-      "itemName": "Magus Repair",
-      "slug": "magus_repair",
-      "standingCost": 10000,
-      "medianPrice": 6.0,
-      "dailyVolume": 2,
-      "platPer1k": 0.6
-    },
-    {
       "syndicate": "Necraloid",
       "category": "Hub",
       "itemName": "Necramech Intensify",
       "slug": "necramech_intensify",
       "standingCost": 25000,
-      "medianPrice": 15.0,
-      "dailyVolume": 8,
-      "platPer1k": 0.6
+      "medianPrice": 14.8,
+      "dailyVolume": 9,
+      "platPer1k": 0.59
     },
     {
       "syndicate": "Cephalon Simaris",
@@ -208,18 +208,8 @@
       "slug": "health_conversion",
       "standingCost": 100000,
       "medianPrice": 54.0,
-      "dailyVolume": 18,
+      "dailyVolume": 16,
       "platPer1k": 0.54
-    },
-    {
-      "syndicate": "Vox Solaris",
-      "category": "Hub",
-      "itemName": "Magus Lockdown",
-      "slug": "magus_lockdown",
-      "standingCost": 10000,
-      "medianPrice": 5.0,
-      "dailyVolume": 42,
-      "platPer1k": 0.5
     },
     {
       "syndicate": "Vox Solaris",
@@ -228,7 +218,7 @@
       "slug": "magus_melt",
       "standingCost": 10000,
       "medianPrice": 5.0,
-      "dailyVolume": 22,
+      "dailyVolume": 20,
       "platPer1k": 0.5
     },
     {
@@ -238,7 +228,7 @@
       "slug": "energy_conversion",
       "standingCost": 100000,
       "medianPrice": 50.0,
-      "dailyVolume": 29,
+      "dailyVolume": 31,
       "platPer1k": 0.5
     },
     {
@@ -268,7 +258,7 @@
       "slug": "intrepid_stand",
       "standingCost": 25000,
       "medianPrice": 12.0,
-      "dailyVolume": 33,
+      "dailyVolume": 35,
       "platPer1k": 0.48
     },
     {
@@ -278,7 +268,7 @@
       "slug": "intrepid_stand",
       "standingCost": 25000,
       "medianPrice": 12.0,
-      "dailyVolume": 33,
+      "dailyVolume": 35,
       "platPer1k": 0.48
     },
     {
@@ -292,14 +282,14 @@
       "platPer1k": 0.48
     },
     {
-      "syndicate": "The Perrin Sequence",
-      "category": "Pledge",
-      "itemName": "Deadly Sequence",
-      "slug": "deadly_sequence",
-      "standingCost": 25000,
-      "medianPrice": 11.0,
-      "dailyVolume": 2,
-      "platPer1k": 0.44
+      "syndicate": "Vox Solaris",
+      "category": "Hub",
+      "itemName": "Magus Lockdown",
+      "slug": "magus_lockdown",
+      "standingCost": 10000,
+      "medianPrice": 4.5,
+      "dailyVolume": 18,
+      "platPer1k": 0.45
     },
     {
       "syndicate": "Cephalon Suda",
@@ -307,9 +297,9 @@
       "itemName": "Mesmer Shield",
       "slug": "mesmer_shield",
       "standingCost": 25000,
-      "medianPrice": 10.5,
-      "dailyVolume": 34,
-      "platPer1k": 0.42
+      "medianPrice": 10.8,
+      "dailyVolume": 31,
+      "platPer1k": 0.43
     },
     {
       "syndicate": "The Perrin Sequence",
@@ -317,9 +307,9 @@
       "itemName": "Mesmer Shield",
       "slug": "mesmer_shield",
       "standingCost": 25000,
-      "medianPrice": 10.5,
-      "dailyVolume": 34,
-      "platPer1k": 0.42
+      "medianPrice": 10.8,
+      "dailyVolume": 31,
+      "platPer1k": 0.43
     },
     {
       "syndicate": "Steel Meridian",
@@ -348,7 +338,7 @@
       "slug": "blazing_pillage",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 4,
+      "dailyVolume": 6,
       "platPer1k": 0.4
     },
     {
@@ -358,17 +348,17 @@
       "slug": "blazing_pillage",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 4,
+      "dailyVolume": 6,
       "platPer1k": 0.4
     },
     {
-      "syndicate": "Steel Meridian",
+      "syndicate": "Arbiters of Hexis",
       "category": "Pledge",
-      "itemName": "Scattered Justice",
-      "slug": "scattered_justice",
+      "itemName": "Gilded Truth",
+      "slug": "gilded_truth",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 4,
+      "dailyVolume": 42,
       "platPer1k": 0.4
     },
     {
@@ -378,7 +368,7 @@
       "slug": "fused_reservoir",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 18,
+      "dailyVolume": 16,
       "platPer1k": 0.4
     },
     {
@@ -388,7 +378,7 @@
       "slug": "fused_reservoir",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 18,
+      "dailyVolume": 16,
       "platPer1k": 0.4
     },
     {
@@ -398,7 +388,7 @@
       "slug": "pilfering_swarm",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 28,
+      "dailyVolume": 30,
       "platPer1k": 0.4
     },
     {
@@ -408,7 +398,7 @@
       "slug": "pilfering_swarm",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 28,
+      "dailyVolume": 30,
       "platPer1k": 0.4
     },
     {
@@ -458,7 +448,7 @@
       "slug": "critical_surge",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 6,
+      "dailyVolume": 4,
       "platPer1k": 0.4
     },
     {
@@ -468,7 +458,7 @@
       "slug": "critical_surge",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 6,
+      "dailyVolume": 4,
       "platPer1k": 0.4
     },
     {
@@ -478,7 +468,7 @@
       "slug": "molecular_fission",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 32,
+      "dailyVolume": 30,
       "platPer1k": 0.4
     },
     {
@@ -488,7 +478,7 @@
       "slug": "molecular_fission",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 32,
+      "dailyVolume": 30,
       "platPer1k": 0.4
     },
     {
@@ -498,7 +488,7 @@
       "slug": "shield_of_shadows",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 14,
+      "dailyVolume": 16,
       "platPer1k": 0.4
     },
     {
@@ -508,7 +498,7 @@
       "slug": "shield_of_shadows",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 14,
+      "dailyVolume": 16,
       "platPer1k": 0.4
     },
     {
@@ -528,7 +518,7 @@
       "slug": "eternal_eradicate",
       "standingCost": 5000,
       "medianPrice": 2.0,
-      "dailyVolume": 38,
+      "dailyVolume": 30,
       "platPer1k": 0.4
     },
     {
@@ -562,14 +552,14 @@
       "platPer1k": 0.4
     },
     {
-      "syndicate": "Arbiters of Hexis",
+      "syndicate": "Steel Meridian",
       "category": "Pledge",
-      "itemName": "Gilded Truth",
-      "slug": "gilded_truth",
+      "itemName": "Scattered Justice",
+      "slug": "scattered_justice",
       "standingCost": 25000,
-      "medianPrice": 9.5,
-      "dailyVolume": 39,
-      "platPer1k": 0.38
+      "medianPrice": 9.8,
+      "dailyVolume": 4,
+      "platPer1k": 0.39
     },
     {
       "syndicate": "Steel Meridian",
@@ -578,7 +568,7 @@
       "slug": "accumulating_whipclaw",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 24,
+      "dailyVolume": 26,
       "platPer1k": 0.36
     },
     {
@@ -588,7 +578,7 @@
       "slug": "accumulating_whipclaw",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 24,
+      "dailyVolume": 26,
       "platPer1k": 0.36
     },
     {
@@ -598,7 +588,7 @@
       "slug": "venom_dose",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 49,
+      "dailyVolume": 48,
       "platPer1k": 0.36
     },
     {
@@ -608,7 +598,7 @@
       "slug": "venom_dose",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 49,
+      "dailyVolume": 48,
       "platPer1k": 0.36
     },
     {
@@ -638,7 +628,7 @@
       "slug": "cascadia_flare",
       "standingCost": 5500,
       "medianPrice": 2.0,
-      "dailyVolume": 28,
+      "dailyVolume": 43,
       "platPer1k": 0.36
     },
     {
@@ -648,27 +638,17 @@
       "slug": "eternal_onslaught",
       "standingCost": 5500,
       "medianPrice": 2.0,
-      "dailyVolume": 62,
+      "dailyVolume": 26,
       "platPer1k": 0.36
     },
     {
-      "syndicate": "Red Veil",
-      "category": "Pledge",
-      "itemName": "Razorwing Blitz",
-      "slug": "razorwing_blitz",
-      "standingCost": 25000,
-      "medianPrice": 8.5,
-      "dailyVolume": 50,
-      "platPer1k": 0.34
-    },
-    {
-      "syndicate": "New Loka",
-      "category": "Pledge",
-      "itemName": "Razorwing Blitz",
-      "slug": "razorwing_blitz",
-      "standingCost": 25000,
-      "medianPrice": 8.5,
-      "dailyVolume": 50,
+      "syndicate": "Cavia",
+      "category": "Hub",
+      "itemName": "Melee Retaliation",
+      "slug": "melee_retaliation",
+      "standingCost": 5000,
+      "medianPrice": 1.7,
+      "dailyVolume": 12,
       "platPer1k": 0.34
     },
     {
@@ -678,7 +658,7 @@
       "slug": "pilfering_strangledome",
       "standingCost": 25000,
       "medianPrice": 8.0,
-      "dailyVolume": 27,
+      "dailyVolume": 26,
       "platPer1k": 0.32
     },
     {
@@ -688,7 +668,37 @@
       "slug": "pilfering_strangledome",
       "standingCost": 25000,
       "medianPrice": 8.0,
-      "dailyVolume": 27,
+      "dailyVolume": 26,
+      "platPer1k": 0.32
+    },
+    {
+      "syndicate": "Red Veil",
+      "category": "Pledge",
+      "itemName": "Razorwing Blitz",
+      "slug": "razorwing_blitz",
+      "standingCost": 25000,
+      "medianPrice": 8.0,
+      "dailyVolume": 48,
+      "platPer1k": 0.32
+    },
+    {
+      "syndicate": "New Loka",
+      "category": "Pledge",
+      "itemName": "Razorwing Blitz",
+      "slug": "razorwing_blitz",
+      "standingCost": 25000,
+      "medianPrice": 8.0,
+      "dailyVolume": 48,
+      "platPer1k": 0.32
+    },
+    {
+      "syndicate": "The Perrin Sequence",
+      "category": "Pledge",
+      "itemName": "Deadly Sequence",
+      "slug": "deadly_sequence",
+      "standingCost": 25000,
+      "medianPrice": 8.0,
+      "dailyVolume": 1,
       "platPer1k": 0.32
     },
     {
@@ -708,7 +718,7 @@
       "slug": "molt_augmented",
       "standingCost": 10000,
       "medianPrice": 3.0,
-      "dailyVolume": 234,
+      "dailyVolume": 258,
       "platPer1k": 0.3
     },
     {
@@ -728,7 +738,7 @@
       "slug": "melee_influence",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 232,
+      "dailyVolume": 210,
       "platPer1k": 0.27
     },
     {
@@ -738,7 +748,7 @@
       "slug": "melee_exposure",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 112,
+      "dailyVolume": 114,
       "platPer1k": 0.27
     },
     {
@@ -748,7 +758,7 @@
       "slug": "melee_vortex",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 37,
+      "dailyVolume": 18,
       "platPer1k": 0.27
     },
     {
@@ -758,7 +768,7 @@
       "slug": "melee_animosity",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 16,
+      "dailyVolume": 24,
       "platPer1k": 0.27
     },
     {
@@ -768,7 +778,7 @@
       "slug": "arcane_bellicose",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 72,
+      "dailyVolume": 68,
       "platPer1k": 0.27
     },
     {
@@ -778,7 +788,7 @@
       "slug": "arcane_crepuscular",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 148,
+      "dailyVolume": 154,
       "platPer1k": 0.27
     },
     {
@@ -788,7 +798,7 @@
       "slug": "arcane_camisado",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 56,
+      "dailyVolume": 50,
       "platPer1k": 0.27
     },
     {
@@ -798,7 +808,7 @@
       "slug": "arcane_impetus",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 68,
+      "dailyVolume": 74,
       "platPer1k": 0.27
     },
     {
@@ -808,7 +818,7 @@
       "slug": "primary_crux",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 67,
+      "dailyVolume": 52,
       "platPer1k": 0.27
     },
     {
@@ -818,7 +828,7 @@
       "slug": "secondary_enervate",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 131,
+      "dailyVolume": 125,
       "platPer1k": 0.27
     },
     {
@@ -842,23 +852,13 @@
       "platPer1k": 0.27
     },
     {
-      "syndicate": "Cavia",
-      "category": "Hub",
-      "itemName": "Melee Retaliation",
-      "slug": "melee_retaliation",
-      "standingCost": 5000,
-      "medianPrice": 1.3,
-      "dailyVolume": 17,
-      "platPer1k": 0.26
-    },
-    {
       "syndicate": "The Holdfasts",
       "category": "Hub",
       "itemName": "Molt Reconstruct",
       "slug": "molt_reconstruct",
       "standingCost": 8500,
       "medianPrice": 2.0,
-      "dailyVolume": 6,
+      "dailyVolume": 14,
       "platPer1k": 0.24
     },
     {
@@ -867,9 +867,9 @@
       "itemName": "Cascadia Empowered",
       "slug": "cascadia_empowered",
       "standingCost": 7500,
-      "medianPrice": 1.7,
-      "dailyVolume": 6,
-      "platPer1k": 0.23
+      "medianPrice": 1.8,
+      "dailyVolume": 12,
+      "platPer1k": 0.24
     },
     {
       "syndicate": "Cavia",
@@ -896,14 +896,14 @@
     {
       "packName": "Ostron Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 83.12,
-      "platPer1000Vosfor": 415.6,
+      "expectedPlatPerPack": 93.47,
+      "platPer1000Vosfor": 467.35,
       "topHits": [
         {
           "name": "Exodia Triumph",
           "rarity": "Rare",
-          "rank0Price": 72.5,
-          "rank5Price": 1522.5
+          "rank0Price": 75.0,
+          "rank5Price": 1575.0
         },
         {
           "name": "Exodia Might",
@@ -912,24 +912,24 @@
           "rank5Price": 1365.0
         },
         {
-          "name": "Exodia Valor",
+          "name": "Exodia Force",
           "rarity": "Rare",
-          "rank0Price": 40.0,
-          "rank5Price": 840.0
+          "rank0Price": 64.5,
+          "rank5Price": 1354.5
         },
         {
           "name": "Magus Husk",
           "rarity": "Uncommon",
-          "rank0Price": 40.0,
-          "rank5Price": 40.0
+          "rank0Price": 45.0,
+          "rank5Price": 45.0
         }
       ]
     },
     {
       "packName": "Solaris Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 65.06,
-      "platPer1000Vosfor": 325.3,
+      "expectedPlatPerPack": 86.81,
+      "platPer1000Vosfor": 434.05,
       "topHits": [
         {
           "name": "Magus Destruct",
@@ -938,36 +938,42 @@
           "rank5Price": 128.0
         },
         {
-          "name": "Pax Seeker",
+          "name": "Magus Repair",
           "rarity": "Rare",
-          "rank0Price": 50.0,
-          "rank5Price": 1050.0
-        },
-        {
-          "name": "Pax Soar",
-          "rarity": "Rare",
-          "rank0Price": 40.0,
-          "rank5Price": 840.0
+          "rank0Price": 90.0,
+          "rank5Price": 90.0
         },
         {
           "name": "Virtuos Trojan",
           "rarity": "Uncommon",
-          "rank0Price": 38.0,
-          "rank5Price": 798.0
+          "rank0Price": 54.0,
+          "rank5Price": 1134.0
+        },
+        {
+          "name": "Pax Seeker",
+          "rarity": "Rare",
+          "rank0Price": 50.0,
+          "rank5Price": 1050.0
         }
       ]
     },
     {
       "packName": "Duviri Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 26.86,
-      "platPer1000Vosfor": 134.3,
+      "expectedPlatPerPack": 35.12,
+      "platPer1000Vosfor": 175.6,
       "topHits": [
+        {
+          "name": "Primary Exhilarate",
+          "rarity": "Uncommon",
+          "rank0Price": 30.0,
+          "rank5Price": 30.0
+        },
         {
           "name": "Arcane Reaper",
           "rarity": "Rare",
           "rank0Price": 14.0,
-          "rank5Price": 340.0
+          "rank5Price": 338.0
         },
         {
           "name": "Arcane Intention",
@@ -979,21 +985,47 @@
           "name": "Longbow Sharpshot",
           "rarity": "Rare",
           "rank0Price": 9.0,
-          "rank5Price": 225.0
+          "rank5Price": 229.5
+        }
+      ]
+    },
+    {
+      "packName": "Necralisk Collection",
+      "vosforCost": 200,
+      "expectedPlatPerPack": 18.15,
+      "platPer1000Vosfor": 90.75,
+      "topHits": [
+        {
+          "name": "Residual Boils",
+          "rarity": "Rare",
+          "rank0Price": 19.0,
+          "rank5Price": 399.0
         },
         {
-          "name": "Secondary Shiver",
+          "name": "Arcane Steadfast",
           "rarity": "Rare",
-          "rank0Price": 6.0,
-          "rank5Price": 130.0
+          "rank0Price": 10.0,
+          "rank5Price": 199.2
+        },
+        {
+          "name": "Theorem Infection",
+          "rarity": "Rare",
+          "rank0Price": 7.0,
+          "rank5Price": 64.5
+        },
+        {
+          "name": "Theorem Demulcent",
+          "rarity": "Rare",
+          "rank0Price": 4.5,
+          "rank5Price": 30.0
         }
       ]
     },
     {
       "packName": "Steel Path Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 14.65,
-      "platPer1000Vosfor": 73.25,
+      "expectedPlatPerPack": 14.67,
+      "platPer1000Vosfor": 73.35,
       "topHits": [
         {
           "name": "Arcane Bodyguard",
@@ -1024,14 +1056,14 @@
     {
       "packName": "Eidolon Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 13.25,
-      "platPer1000Vosfor": 66.25,
+      "expectedPlatPerPack": 13.15,
+      "platPer1000Vosfor": 65.75,
       "topHits": [
         {
           "name": "Arcane Ultimatum",
           "rarity": "Rare",
-          "rank0Price": 20.0,
-          "rank5Price": 20.0
+          "rank0Price": 17.5,
+          "rank5Price": 17.5
         },
         {
           "name": "Arcane Aegis",
@@ -1043,77 +1075,13 @@
           "name": "Arcane Fury",
           "rarity": "Rare",
           "rank0Price": 9.0,
-          "rank5Price": 176.0
+          "rank5Price": 175.5
         },
         {
           "name": "Arcane Precision",
           "rarity": "Rare",
           "rank0Price": 9.0,
-          "rank5Price": 160.0
-        }
-      ]
-    },
-    {
-      "packName": "Necralisk Collection",
-      "vosforCost": 200,
-      "expectedPlatPerPack": 12.9,
-      "platPer1000Vosfor": 64.5,
-      "topHits": [
-        {
-          "name": "Arcane Steadfast",
-          "rarity": "Rare",
-          "rank0Price": 10.0,
-          "rank5Price": 200.0
-        },
-        {
-          "name": "Theorem Infection",
-          "rarity": "Rare",
-          "rank0Price": 5.0,
-          "rank5Price": 65.0
-        },
-        {
-          "name": "Theorem Demulcent",
-          "rarity": "Rare",
-          "rank0Price": 4.5,
-          "rank5Price": 30.0
-        },
-        {
-          "name": "Secondary Encumber",
-          "rarity": "Rare",
-          "rank0Price": 4.0,
-          "rank5Price": 48.5
-        }
-      ]
-    },
-    {
-      "packName": "Holdfasts Collection",
-      "vosforCost": 200,
-      "expectedPlatPerPack": 8.29,
-      "platPer1000Vosfor": 41.45,
-      "topHits": [
-        {
-          "name": "Fractalized Reset",
-          "rarity": "Rare",
-          "rank0Price": 10.0,
-          "rank5Price": 10.0
-        },
-        {
-          "name": "Molt Augmented",
-          "rarity": "Rare",
-          "rank0Price": 3.0,
-          "rank5Price": 35.0
-        },
-        {
-          "name": "Molt Efficiency",
-          "rarity": "Rare",
-          "rank0Price": 2.0,
-          "rank5Price": 24.5
-        },
-        {
-          "name": "Molt Reconstruct",
-          "rarity": "Rare",
-          "rank0Price": 2.0,
-          "rank5Price": 20.0
+          "rank5Price": 159.5
         }
       ]
     },
@@ -1127,19 +1095,19 @@
           "name": "Arcane Hot Shot",
           "rarity": "Legendary",
           "rank0Price": 10.0,
-          "rank5Price": 240.0
+          "rank5Price": 239.0
         },
         {
           "name": "Arcane Universal Fallout",
           "rarity": "Legendary",
           "rank0Price": 5.0,
-          "rank5Price": 93.2
+          "rank5Price": 92.5
         },
         {
           "name": "Arcane Escapist",
           "rarity": "Legendary",
           "rank0Price": 2.0,
-          "rank5Price": 28.0
+          "rank5Price": 26.8
         },
         {
           "name": "Arcane Bellicose",
@@ -1152,14 +1120,14 @@
     {
       "packName": "Cavia Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 7.42,
-      "platPer1000Vosfor": 37.1,
+      "expectedPlatPerPack": 7.58,
+      "platPer1000Vosfor": 37.9,
       "topHits": [
         {
           "name": "Melee Duplicate",
           "rarity": "Legendary",
           "rank0Price": 6.0,
-          "rank5Price": 130.0
+          "rank5Price": 129.0
         },
         {
           "name": "Melee Crescendo",
@@ -1180,11 +1148,43 @@
           "rank5Price": 28.0
         }
       ]
+    },
+    {
+      "packName": "Holdfasts Collection",
+      "vosforCost": 200,
+      "expectedPlatPerPack": 5.86,
+      "platPer1000Vosfor": 29.3,
+      "topHits": [
+        {
+          "name": "Molt Augmented",
+          "rarity": "Rare",
+          "rank0Price": 3.0,
+          "rank5Price": 35.0
+        },
+        {
+          "name": "Molt Efficiency",
+          "rarity": "Rare",
+          "rank0Price": 2.0,
+          "rank5Price": 24.5
+        },
+        {
+          "name": "Molt Reconstruct",
+          "rarity": "Rare",
+          "rank0Price": 2.0,
+          "rank5Price": 20.0
+        },
+        {
+          "name": "Molt Vigor",
+          "rarity": "Rare",
+          "rank0Price": 2.0,
+          "rank5Price": 24.0
+        }
+      ]
     }
   ],
   "shopRolls": {
     "source": "wiki.warframe.com",
-    "scrapedAt": "2026-12-03T22:01:59Z",
+    "scrapedAt": "2026-12-04T04:02:05Z",
     "codaActiveBatch": "Batch A",
     "coda": {
       "Coda Catabolyst": {
@@ -1619,7 +1619,7 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/BratonPrime.png",
-        "setPrice": 7.2,
+        "setPrice": 8.0,
         "relics": [
           "Lith S19",
           "Neo C7",
@@ -2005,7 +2005,7 @@
         "status": "dropping",
         "category": "Warframes",
         "image": "https://cdn.warframestat.us/img/CitrinePrime.png",
-        "setPrice": 55.0,
+        "setPrice": 53.5,
         "relics": [
           "Meso C11",
           "Neo C11",
@@ -2371,7 +2371,7 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/HikouPrime.png",
-        "setPrice": 39.8,
+        "setPrice": 39.2,
         "relics": [
           "Axi S8",
           "Lith C7",
@@ -2644,7 +2644,7 @@
         "status": "dropping",
         "category": "Warframes",
         "image": "https://cdn.warframestat.us/img/NyxPrime.png",
-        "setPrice": 54.0,
+        "setPrice": 53.5,
         "relics": [
           "Neo V9",
           "Axi S8",
@@ -2703,7 +2703,7 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/OrthosPrime.png",
-        "setPrice": 10.0,
+        "setPrice": 9.5,
         "relics": [
           "Axi D6",
           "Lith S19",
@@ -2752,7 +2752,7 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/ParisPrime.png",
-        "setPrice": 8.0,
+        "setPrice": 8.5,
         "relics": [
           "Meso C11",
           "Meso V17",
@@ -2888,7 +2888,7 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/SarofangPrime.png",
-        "setPrice": 13.8,
+        "setPrice": 14.0,
         "relics": [
           "Lith S19",
           "Neo A16",
@@ -2939,7 +2939,7 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/ScindoPrime.png",
-        "setPrice": 29.8,
+        "setPrice": 30.0,
         "relics": [
           "Axi S8",
           "Lith C7",
@@ -3230,7 +3230,7 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/VenatoPrime.png",
-        "setPrice": 12.2,
+        "setPrice": 12.0,
         "relics": [
           "Meso V13",
           "Neo K10",
