@@ -540,7 +540,14 @@ def clean_lotus_path(path):
     return slug.strip()
 
 
-def fetch_calendar_1999():
+_cached_worldstate = None
+
+
+def fetch_live_worldstate():
+    global _cached_worldstate
+    if _cached_worldstate is not None:
+        return _cached_worldstate
+
     import gzip
 
     ws_headers = {
@@ -549,11 +556,13 @@ def fetch_calendar_1999():
         "Accept-Encoding": "gzip",
     }
     urls = [
+        f"https://api.warframe.com/cdn/worldState.php?_={int(time.time())}",
         "https://raw.githubusercontent.com/calamity-inc/warframe-worldstate-history/senpai/worldState.json",
-        "https://api.warframe.com/cdn/worldState.php",
     ]
 
-    world = None
+    now_ms = int(time.time() * 1000)
+    fallback_world = None
+
     for url in urls:
         req = urllib.request.Request(url, headers=ws_headers)
         try:
@@ -562,14 +571,31 @@ def fetch_calendar_1999():
                 if resp.headers.get("Content-Encoding") == "gzip" or raw_bytes[:2] == b"\x1f\x8b":
                     raw_bytes = gzip.decompress(raw_bytes)
                 world = json.loads(raw_bytes.decode("utf-8", errors="replace"))
-                if world and world.get("KnownCalendarSeasons"):
-                    print(f"Loaded worldState from {url}")
-                    break
-                print(f"No KnownCalendarSeasons in {url}")
-                world = None
+                seasons = world.get("KnownCalendarSeasons") if world else None
+                if not seasons:
+                    continue
+
+                has_unexpired = any(
+                    int(s.get("Expiry", {}).get("$date", {}).get("$numberLong", 0)) > now_ms
+                    for s in seasons
+                )
+                if has_unexpired:
+                    print(f"Loaded fresh worldState from {url}")
+                    _cached_worldstate = world
+                    return world
+
+                print(f"worldState from {url} has expired calendar, checking next source...")
+                if fallback_world is None:
+                    fallback_world = world
         except Exception as e:
             print(f"worldState fetch failed for {url}: {e}")
 
+    _cached_worldstate = fallback_world
+    return fallback_world
+
+
+def fetch_calendar_1999():
+    world = fetch_live_worldstate()
     if not world or not world.get("KnownCalendarSeasons"):
         return None
 
@@ -582,11 +608,14 @@ def fetch_calendar_1999():
 
     now_ms = int(time.time() * 1000)
     seasons = world["KnownCalendarSeasons"]
-    active = seasons[0]
+    active = max(
+        seasons,
+        key=lambda s: int(s.get("Expiry", {}).get("$date", {}).get("$numberLong", 0)),
+    )
     for s in seasons:
         act = int(s.get("Activation", {}).get("$date", {}).get("$numberLong", 0))
         exp = int(s.get("Expiry", {}).get("$date", {}).get("$numberLong", 0))
-        if act <= now_ms <= exp:
+        if act <= now_ms < exp:
             active = s
             break
 
@@ -700,7 +729,7 @@ def fetch_prime_relics():
     # 2. Active Prime Resurgence relics from Varzia (worldState mirror)
     resurgence_relics = set()
     resurgence_expiry = None
-    world = None
+    world = fetch_live_worldstate()
     for url in (
         "https://raw.githubusercontent.com/calamity-inc/warframe-worldstate-history/senpai/worldState.json",
         "https://api.warframe.com/cdn/worldState.php",
