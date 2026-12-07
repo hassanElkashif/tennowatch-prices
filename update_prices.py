@@ -705,14 +705,6 @@ def _collect_relics_from_obj(obj, out_set):
 
 
 def fetch_prime_relics():
-    import gzip
-
-    ws_headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-        "Accept": "application/json, text/plain, */*",
-        "Accept-Encoding": "gzip",
-    }
-
     # 1. Active mission-drop relics
     mission_data = (
         fetch_json("https://drops.warframestat.us/data/missionRewards.json", headers=WIKI_HEADERS, delay=0)
@@ -726,25 +718,10 @@ def fetch_prime_relics():
     if mission_data:
         _collect_relics_from_obj(mission_data, dropping_relics)
 
-    # 2. Active Prime Resurgence relics from Varzia (worldState mirror)
+    # 2. Active Prime Resurgence relics from Varzia (live worldState)
     resurgence_relics = set()
     resurgence_expiry = None
     world = fetch_live_worldstate()
-    for url in (
-        "https://raw.githubusercontent.com/calamity-inc/warframe-worldstate-history/senpai/worldState.json",
-        "https://api.warframe.com/cdn/worldState.php",
-    ):
-        req = urllib.request.Request(url, headers=ws_headers)
-        try:
-            with urllib.request.urlopen(req, timeout=30) as resp:
-                raw_bytes = resp.read()
-                if resp.headers.get("Content-Encoding") == "gzip" or raw_bytes[:2] == b"\x1f\x8b":
-                    raw_bytes = gzip.decompress(raw_bytes)
-                world = json.loads(raw_bytes.decode("utf-8", errors="replace"))
-                if world:
-                    break
-        except Exception:
-            world = None
 
     if world and world.get("PrimeVaultTraders"):
         langs = fetch_json(
