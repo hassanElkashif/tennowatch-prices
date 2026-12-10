@@ -1,15 +1,35 @@
 {
-  "updatedAt": "2026-12-09T22:02:36Z",
+  "updatedAt": "2026-12-10T04:02:24Z",
   "syndicates": [
+    {
+      "syndicate": "Ostrons",
+      "category": "Hub",
+      "itemName": "Exodia Force",
+      "slug": "exodia_force",
+      "standingCost": 10000,
+      "medianPrice": 52.5,
+      "dailyVolume": 1,
+      "platPer1k": 5.25
+    },
     {
       "syndicate": "The Quills",
       "category": "Hub",
       "itemName": "Virtuos Shadow",
       "slug": "virtuos_shadow",
       "standingCost": 10000,
-      "medianPrice": 26.0,
+      "medianPrice": 29.5,
       "dailyVolume": 2,
-      "platPer1k": 2.6
+      "platPer1k": 2.95
+    },
+    {
+      "syndicate": "Cavia",
+      "category": "Hub",
+      "itemName": "Melee Fortification",
+      "slug": "melee_fortification",
+      "standingCost": 5000,
+      "medianPrice": 7.8,
+      "dailyVolume": 10,
+      "platPer1k": 1.56
     },
     {
       "syndicate": "Solaris United",
@@ -28,7 +48,7 @@
       "slug": "momentous_bond",
       "standingCost": 20000,
       "medianPrice": 14.5,
-      "dailyVolume": 43,
+      "dailyVolume": 48,
       "platPer1k": 0.72
     },
     {
@@ -38,18 +58,8 @@
       "slug": "aerial_bond",
       "standingCost": 20000,
       "medianPrice": 14.5,
-      "dailyVolume": 15,
+      "dailyVolume": 14,
       "platPer1k": 0.72
-    },
-    {
-      "syndicate": "Vox Solaris",
-      "category": "Hub",
-      "itemName": "Magus Repair",
-      "slug": "magus_repair",
-      "standingCost": 10000,
-      "medianPrice": 7.0,
-      "dailyVolume": 4,
-      "platPer1k": 0.7
     },
     {
       "syndicate": "Ostrons",
@@ -68,7 +78,7 @@
       "slug": "manifold_bond",
       "standingCost": 20000,
       "medianPrice": 14.0,
-      "dailyVolume": 72,
+      "dailyVolume": 84,
       "platPer1k": 0.7
     },
     {
@@ -88,7 +98,7 @@
       "slug": "tandem_bond",
       "standingCost": 20000,
       "medianPrice": 14.0,
-      "dailyVolume": 7,
+      "dailyVolume": 6,
       "platPer1k": 0.7
     },
     {
@@ -98,7 +108,7 @@
       "slug": "tenacious_bond",
       "standingCost": 20000,
       "medianPrice": 14.0,
-      "dailyVolume": 66,
+      "dailyVolume": 72,
       "platPer1k": 0.7
     },
     {
@@ -108,7 +118,7 @@
       "slug": "reinforced_bond",
       "standingCost": 20000,
       "medianPrice": 14.0,
-      "dailyVolume": 54,
+      "dailyVolume": 50,
       "platPer1k": 0.7
     },
     {
@@ -118,7 +128,7 @@
       "slug": "duplex_bond",
       "standingCost": 20000,
       "medianPrice": 14.0,
-      "dailyVolume": 30,
+      "dailyVolume": 36,
       "platPer1k": 0.7
     },
     {
@@ -128,7 +138,7 @@
       "slug": "contagious_bond",
       "standingCost": 20000,
       "medianPrice": 14.0,
-      "dailyVolume": 38,
+      "dailyVolume": 52,
       "platPer1k": 0.7
     },
     {
@@ -138,7 +148,7 @@
       "slug": "vicious_bond",
       "standingCost": 20000,
       "medianPrice": 14.0,
-      "dailyVolume": 13,
+      "dailyVolume": 17,
       "platPer1k": 0.7
     },
     {
@@ -148,8 +158,18 @@
       "slug": "seismic_bond",
       "standingCost": 20000,
       "medianPrice": 14.0,
-      "dailyVolume": 18,
+      "dailyVolume": 19,
       "platPer1k": 0.7
+    },
+    {
+      "syndicate": "Ostrons",
+      "category": "Hub",
+      "itemName": "Mystic Bond",
+      "slug": "mystic_bond",
+      "standingCost": 20000,
+      "medianPrice": 13.5,
+      "dailyVolume": 12,
+      "platPer1k": 0.68
     },
     {
       "syndicate": "Necraloid",
@@ -168,18 +188,18 @@
       "slug": "looter",
       "standingCost": 75000,
       "medianPrice": 50.0,
-      "dailyVolume": 2,
+      "dailyVolume": 3,
       "platPer1k": 0.67
     },
     {
-      "syndicate": "Ostrons",
+      "syndicate": "Vox Solaris",
       "category": "Hub",
-      "itemName": "Mystic Bond",
-      "slug": "mystic_bond",
-      "standingCost": 20000,
-      "medianPrice": 13.0,
-      "dailyVolume": 7,
-      "platPer1k": 0.65
+      "itemName": "Magus Repair",
+      "slug": "magus_repair",
+      "standingCost": 10000,
+      "medianPrice": 6.0,
+      "dailyVolume": 1,
+      "platPer1k": 0.6
     },
     {
       "syndicate": "Necraloid",
@@ -187,9 +207,9 @@
       "itemName": "Necramech Intensify",
       "slug": "necramech_intensify",
       "standingCost": 25000,
-      "medianPrice": 14.2,
+      "medianPrice": 14.5,
       "dailyVolume": 6,
-      "platPer1k": 0.57
+      "platPer1k": 0.58
     },
     {
       "syndicate": "Arbiters of Hexis",
@@ -228,7 +248,7 @@
       "slug": "magus_lockdown",
       "standingCost": 10000,
       "medianPrice": 5.0,
-      "dailyVolume": 25,
+      "dailyVolume": 23,
       "platPer1k": 0.5
     },
     {
@@ -238,7 +258,7 @@
       "slug": "health_conversion",
       "standingCost": 100000,
       "medianPrice": 50.0,
-      "dailyVolume": 44,
+      "dailyVolume": 47,
       "platPer1k": 0.5
     },
     {
@@ -248,7 +268,7 @@
       "slug": "energy_conversion",
       "standingCost": 100000,
       "medianPrice": 50.0,
-      "dailyVolume": 24,
+      "dailyVolume": 22,
       "platPer1k": 0.5
     },
     {
@@ -262,23 +282,23 @@
       "platPer1k": 0.5
     },
     {
-      "syndicate": "Arbiters of Hexis",
+      "syndicate": "Cephalon Suda",
       "category": "Pledge",
-      "itemName": "Intrepid Stand",
-      "slug": "intrepid_stand",
+      "itemName": "Critical Surge",
+      "slug": "critical_surge",
       "standingCost": 25000,
       "medianPrice": 12.0,
-      "dailyVolume": 18,
+      "dailyVolume": 2,
       "platPer1k": 0.48
     },
     {
       "syndicate": "New Loka",
       "category": "Pledge",
-      "itemName": "Intrepid Stand",
-      "slug": "intrepid_stand",
+      "itemName": "Critical Surge",
+      "slug": "critical_surge",
       "standingCost": 25000,
       "medianPrice": 12.0,
-      "dailyVolume": 18,
+      "dailyVolume": 2,
       "platPer1k": 0.48
     },
     {
@@ -292,24 +312,44 @@
       "platPer1k": 0.48
     },
     {
-      "syndicate": "Cephalon Suda",
+      "syndicate": "Arbiters of Hexis",
       "category": "Pledge",
-      "itemName": "Critical Surge",
-      "slug": "critical_surge",
+      "itemName": "Intrepid Stand",
+      "slug": "intrepid_stand",
       "standingCost": 25000,
-      "medianPrice": 11.0,
-      "dailyVolume": 3,
-      "platPer1k": 0.44
+      "medianPrice": 11.5,
+      "dailyVolume": 16,
+      "platPer1k": 0.46
     },
     {
       "syndicate": "New Loka",
       "category": "Pledge",
-      "itemName": "Critical Surge",
-      "slug": "critical_surge",
+      "itemName": "Intrepid Stand",
+      "slug": "intrepid_stand",
       "standingCost": 25000,
-      "medianPrice": 11.0,
-      "dailyVolume": 3,
-      "platPer1k": 0.44
+      "medianPrice": 11.5,
+      "dailyVolume": 16,
+      "platPer1k": 0.46
+    },
+    {
+      "syndicate": "The Perrin Sequence",
+      "category": "Pledge",
+      "itemName": "Vampire Leech",
+      "slug": "vampire_leech",
+      "standingCost": 25000,
+      "medianPrice": 10.5,
+      "dailyVolume": 6,
+      "platPer1k": 0.42
+    },
+    {
+      "syndicate": "New Loka",
+      "category": "Pledge",
+      "itemName": "Vampire Leech",
+      "slug": "vampire_leech",
+      "standingCost": 25000,
+      "medianPrice": 10.5,
+      "dailyVolume": 6,
+      "platPer1k": 0.42
     },
     {
       "syndicate": "Cephalon Suda",
@@ -348,27 +388,27 @@
       "slug": "gilded_truth",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 164,
+      "dailyVolume": 147,
       "platPer1k": 0.4
     },
     {
-      "syndicate": "The Perrin Sequence",
+      "syndicate": "Cephalon Suda",
       "category": "Pledge",
-      "itemName": "Vampire Leech",
-      "slug": "vampire_leech",
+      "itemName": "Fused Reservoir",
+      "slug": "fused_reservoir",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 7,
+      "dailyVolume": 15,
       "platPer1k": 0.4
     },
     {
       "syndicate": "New Loka",
       "category": "Pledge",
-      "itemName": "Vampire Leech",
-      "slug": "vampire_leech",
+      "itemName": "Fused Reservoir",
+      "slug": "fused_reservoir",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 7,
+      "dailyVolume": 15,
       "platPer1k": 0.4
     },
     {
@@ -398,7 +438,7 @@
       "slug": "resonating_quake",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 22,
+      "dailyVolume": 18,
       "platPer1k": 0.4
     },
     {
@@ -428,7 +468,7 @@
       "slug": "molecular_fission",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 25,
+      "dailyVolume": 26,
       "platPer1k": 0.4
     },
     {
@@ -438,7 +478,7 @@
       "slug": "molecular_fission",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 25,
+      "dailyVolume": 26,
       "platPer1k": 0.4
     },
     {
@@ -478,7 +518,7 @@
       "slug": "mesmer_shield",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 39,
+      "dailyVolume": 36,
       "platPer1k": 0.4
     },
     {
@@ -488,7 +528,7 @@
       "slug": "mesmer_shield",
       "standingCost": 25000,
       "medianPrice": 10.0,
-      "dailyVolume": 39,
+      "dailyVolume": 36,
       "platPer1k": 0.4
     },
     {
@@ -508,7 +548,7 @@
       "slug": "eternal_eradicate",
       "standingCost": 5000,
       "medianPrice": 2.0,
-      "dailyVolume": 16,
+      "dailyVolume": 8,
       "platPer1k": 0.4
     },
     {
@@ -518,7 +558,27 @@
       "slug": "magus_melt",
       "standingCost": 10000,
       "medianPrice": 4.0,
-      "dailyVolume": 20,
+      "dailyVolume": 23,
+      "platPer1k": 0.4
+    },
+    {
+      "syndicate": "The Holdfasts",
+      "category": "Hub",
+      "itemName": "Molt Vigor",
+      "slug": "molt_vigor",
+      "standingCost": 5000,
+      "medianPrice": 2.0,
+      "dailyVolume": 8,
+      "platPer1k": 0.4
+    },
+    {
+      "syndicate": "Cavia",
+      "category": "Hub",
+      "itemName": "Melee Retaliation",
+      "slug": "melee_retaliation",
+      "standingCost": 5000,
+      "medianPrice": 2.0,
+      "dailyVolume": 18,
       "platPer1k": 0.4
     },
     {
@@ -527,9 +587,9 @@
       "itemName": "Chromatic Blade",
       "slug": "chromatic_blade",
       "standingCost": 25000,
-      "medianPrice": 9.5,
+      "medianPrice": 9.8,
       "dailyVolume": 16,
-      "platPer1k": 0.38
+      "platPer1k": 0.39
     },
     {
       "syndicate": "Arbiters of Hexis",
@@ -537,78 +597,68 @@
       "itemName": "Chromatic Blade",
       "slug": "chromatic_blade",
       "standingCost": 25000,
-      "medianPrice": 9.5,
+      "medianPrice": 9.8,
       "dailyVolume": 16,
-      "platPer1k": 0.38
+      "platPer1k": 0.39
     },
     {
-      "syndicate": "Cephalon Suda",
+      "syndicate": "Steel Meridian",
       "category": "Pledge",
-      "itemName": "Fused Reservoir",
-      "slug": "fused_reservoir",
+      "itemName": "Accumulating Whipclaw",
+      "slug": "accumulating_whipclaw",
       "standingCost": 25000,
-      "medianPrice": 9.5,
-      "dailyVolume": 17,
-      "platPer1k": 0.38
+      "medianPrice": 9.0,
+      "dailyVolume": 30,
+      "platPer1k": 0.36
+    },
+    {
+      "syndicate": "Red Veil",
+      "category": "Pledge",
+      "itemName": "Accumulating Whipclaw",
+      "slug": "accumulating_whipclaw",
+      "standingCost": 25000,
+      "medianPrice": 9.0,
+      "dailyVolume": 30,
+      "platPer1k": 0.36
+    },
+    {
+      "syndicate": "Steel Meridian",
+      "category": "Pledge",
+      "itemName": "Venom Dose",
+      "slug": "venom_dose",
+      "standingCost": 25000,
+      "medianPrice": 9.0,
+      "dailyVolume": 38,
+      "platPer1k": 0.36
+    },
+    {
+      "syndicate": "Red Veil",
+      "category": "Pledge",
+      "itemName": "Venom Dose",
+      "slug": "venom_dose",
+      "standingCost": 25000,
+      "medianPrice": 9.0,
+      "dailyVolume": 38,
+      "platPer1k": 0.36
+    },
+    {
+      "syndicate": "Red Veil",
+      "category": "Pledge",
+      "itemName": "Razorwing Blitz",
+      "slug": "razorwing_blitz",
+      "standingCost": 25000,
+      "medianPrice": 9.0,
+      "dailyVolume": 44,
+      "platPer1k": 0.36
     },
     {
       "syndicate": "New Loka",
       "category": "Pledge",
-      "itemName": "Fused Reservoir",
-      "slug": "fused_reservoir",
-      "standingCost": 25000,
-      "medianPrice": 9.5,
-      "dailyVolume": 17,
-      "platPer1k": 0.38
-    },
-    {
-      "syndicate": "Cavia",
-      "category": "Hub",
-      "itemName": "Melee Retaliation",
-      "slug": "melee_retaliation",
-      "standingCost": 5000,
-      "medianPrice": 1.9,
-      "dailyVolume": 24,
-      "platPer1k": 0.38
-    },
-    {
-      "syndicate": "Steel Meridian",
-      "category": "Pledge",
-      "itemName": "Accumulating Whipclaw",
-      "slug": "accumulating_whipclaw",
+      "itemName": "Razorwing Blitz",
+      "slug": "razorwing_blitz",
       "standingCost": 25000,
       "medianPrice": 9.0,
-      "dailyVolume": 31,
-      "platPer1k": 0.36
-    },
-    {
-      "syndicate": "Red Veil",
-      "category": "Pledge",
-      "itemName": "Accumulating Whipclaw",
-      "slug": "accumulating_whipclaw",
-      "standingCost": 25000,
-      "medianPrice": 9.0,
-      "dailyVolume": 31,
-      "platPer1k": 0.36
-    },
-    {
-      "syndicate": "Steel Meridian",
-      "category": "Pledge",
-      "itemName": "Venom Dose",
-      "slug": "venom_dose",
-      "standingCost": 25000,
-      "medianPrice": 9.0,
-      "dailyVolume": 40,
-      "platPer1k": 0.36
-    },
-    {
-      "syndicate": "Red Veil",
-      "category": "Pledge",
-      "itemName": "Venom Dose",
-      "slug": "venom_dose",
-      "standingCost": 25000,
-      "medianPrice": 9.0,
-      "dailyVolume": 40,
+      "dailyVolume": 44,
       "platPer1k": 0.36
     },
     {
@@ -618,7 +668,7 @@
       "slug": "cascadia_flare",
       "standingCost": 5500,
       "medianPrice": 2.0,
-      "dailyVolume": 110,
+      "dailyVolume": 147,
       "platPer1k": 0.36
     },
     {
@@ -662,33 +712,13 @@
       "platPer1k": 0.34
     },
     {
-      "syndicate": "Red Veil",
-      "category": "Pledge",
-      "itemName": "Razorwing Blitz",
-      "slug": "razorwing_blitz",
-      "standingCost": 25000,
-      "medianPrice": 8.5,
-      "dailyVolume": 44,
-      "platPer1k": 0.34
-    },
-    {
-      "syndicate": "New Loka",
-      "category": "Pledge",
-      "itemName": "Razorwing Blitz",
-      "slug": "razorwing_blitz",
-      "standingCost": 25000,
-      "medianPrice": 8.5,
-      "dailyVolume": 44,
-      "platPer1k": 0.34
-    },
-    {
       "syndicate": "The Perrin Sequence",
       "category": "Pledge",
       "itemName": "Despoil",
       "slug": "despoil",
       "standingCost": 25000,
       "medianPrice": 8.5,
-      "dailyVolume": 29,
+      "dailyVolume": 30,
       "platPer1k": 0.34
     },
     {
@@ -698,28 +728,8 @@
       "slug": "despoil",
       "standingCost": 25000,
       "medianPrice": 8.5,
-      "dailyVolume": 29,
+      "dailyVolume": 30,
       "platPer1k": 0.34
-    },
-    {
-      "syndicate": "The Holdfasts",
-      "category": "Hub",
-      "itemName": "Molt Vigor",
-      "slug": "molt_vigor",
-      "standingCost": 5000,
-      "medianPrice": 1.5,
-      "dailyVolume": 16,
-      "platPer1k": 0.3
-    },
-    {
-      "syndicate": "The Holdfasts",
-      "category": "Hub",
-      "itemName": "Molt Augmented",
-      "slug": "molt_augmented",
-      "standingCost": 10000,
-      "medianPrice": 2.7,
-      "dailyVolume": 184,
-      "platPer1k": 0.27
     },
     {
       "syndicate": "The Holdfasts",
@@ -728,7 +738,7 @@
       "slug": "molt_efficiency",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 38,
+      "dailyVolume": 32,
       "platPer1k": 0.27
     },
     {
@@ -738,7 +748,7 @@
       "slug": "melee_influence",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 165,
+      "dailyVolume": 149,
       "platPer1k": 0.27
     },
     {
@@ -748,7 +758,7 @@
       "slug": "melee_exposure",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 52,
+      "dailyVolume": 54,
       "platPer1k": 0.27
     },
     {
@@ -758,7 +768,7 @@
       "slug": "arcane_bellicose",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 90,
+      "dailyVolume": 80,
       "platPer1k": 0.27
     },
     {
@@ -768,7 +778,7 @@
       "slug": "arcane_crepuscular",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 66,
+      "dailyVolume": 102,
       "platPer1k": 0.27
     },
     {
@@ -778,7 +788,7 @@
       "slug": "arcane_camisado",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 100,
+      "dailyVolume": 108,
       "platPer1k": 0.27
     },
     {
@@ -788,7 +798,7 @@
       "slug": "arcane_impetus",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 62,
+      "dailyVolume": 70,
       "platPer1k": 0.27
     },
     {
@@ -798,7 +808,7 @@
       "slug": "primary_crux",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 94,
+      "dailyVolume": 82,
       "platPer1k": 0.27
     },
     {
@@ -808,7 +818,7 @@
       "slug": "secondary_enervate",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 152,
+      "dailyVolume": 88,
       "platPer1k": 0.27
     },
     {
@@ -818,7 +828,7 @@
       "slug": "melee_doughty",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 26,
+      "dailyVolume": 19,
       "platPer1k": 0.27
     },
     {
@@ -828,8 +838,18 @@
       "slug": "arcane_truculence",
       "standingCost": 7500,
       "medianPrice": 2.0,
-      "dailyVolume": 62,
+      "dailyVolume": 66,
       "platPer1k": 0.27
+    },
+    {
+      "syndicate": "The Holdfasts",
+      "category": "Hub",
+      "itemName": "Molt Augmented",
+      "slug": "molt_augmented",
+      "standingCost": 10000,
+      "medianPrice": 2.5,
+      "dailyVolume": 214,
+      "platPer1k": 0.25
     },
     {
       "syndicate": "Cavia",
@@ -838,7 +858,7 @@
       "slug": "melee_vortex",
       "standingCost": 7500,
       "medianPrice": 1.8,
-      "dailyVolume": 24,
+      "dailyVolume": 12,
       "platPer1k": 0.24
     },
     {
@@ -848,7 +868,7 @@
       "slug": "molt_reconstruct",
       "standingCost": 8500,
       "medianPrice": 2.0,
-      "dailyVolume": 44,
+      "dailyVolume": 52,
       "platPer1k": 0.24
     },
     {
@@ -857,9 +877,9 @@
       "itemName": "Melee Animosity",
       "slug": "melee_animosity",
       "standingCost": 7500,
-      "medianPrice": 1.0,
-      "dailyVolume": 63,
-      "platPer1k": 0.13
+      "medianPrice": 1.5,
+      "dailyVolume": 54,
+      "platPer1k": 0.2
     },
     {
       "syndicate": "The Holdfasts",
@@ -876,40 +896,40 @@
     {
       "packName": "Solaris Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 162.24,
-      "platPer1000Vosfor": 811.2,
+      "expectedPlatPerPack": 155.94,
+      "platPer1000Vosfor": 779.7,
       "topHits": [
         {
           "name": "Magus Anomaly",
           "rarity": "Common",
-          "rank0Price": 80.0,
-          "rank5Price": 80.0
+          "rank0Price": 81.0,
+          "rank5Price": 81.0
         },
         {
           "name": "Virtuos Trojan",
           "rarity": "Uncommon",
-          "rank0Price": 42.0,
-          "rank5Price": 882.0
+          "rank0Price": 39.0,
+          "rank5Price": 819.0
         },
         {
-          "name": "Pax Soar",
+          "name": "Magus Destruct",
           "rarity": "Rare",
-          "rank0Price": 40.0,
-          "rank5Price": 840.0
+          "rank0Price": 10.0,
+          "rank5Price": 210.0
         },
         {
-          "name": "Pax Bolt",
+          "name": "Pax Charge",
           "rarity": "Rare",
-          "rank0Price": 30.0,
-          "rank5Price": 630.0
+          "rank0Price": 8.0,
+          "rank5Price": 168.0
         }
       ]
     },
     {
       "packName": "Ostron Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 84.83,
-      "platPer1000Vosfor": 424.15,
+      "expectedPlatPerPack": 85.26,
+      "platPer1000Vosfor": 426.3,
       "topHits": [
         {
           "name": "Exodia Triumph",
@@ -920,8 +940,8 @@
         {
           "name": "Exodia Force",
           "rarity": "Rare",
-          "rank0Price": 60.0,
-          "rank5Price": 1260.0
+          "rank0Price": 52.5,
+          "rank5Price": 1102.5
         },
         {
           "name": "Magus Husk",
@@ -932,8 +952,8 @@
         {
           "name": "Virtuos Shadow",
           "rarity": "Rare",
-          "rank0Price": 26.0,
-          "rank5Price": 546.0
+          "rank0Price": 29.5,
+          "rank5Price": 619.5
         }
       ]
     },
@@ -972,8 +992,8 @@
     {
       "packName": "Duviri Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 19.21,
-      "platPer1000Vosfor": 96.05,
+      "expectedPlatPerPack": 19.32,
+      "platPer1000Vosfor": 96.6,
       "topHits": [
         {
           "name": "Primary Exhilarate",
@@ -991,12 +1011,12 @@
           "name": "Arcane Reaper",
           "rarity": "Rare",
           "rank0Price": 13.0,
-          "rank5Price": 335.8
+          "rank5Price": 335.0
         },
         {
           "name": "Longbow Sharpshot",
           "rarity": "Rare",
-          "rank0Price": 8.0,
+          "rank0Price": 8.2,
           "rank5Price": 200.0
         }
       ]
@@ -1004,14 +1024,14 @@
     {
       "packName": "Eidolon Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 13.3,
-      "platPer1000Vosfor": 66.5,
+      "expectedPlatPerPack": 13.14,
+      "platPer1000Vosfor": 65.7,
       "topHits": [
         {
           "name": "Arcane Velocity",
           "rarity": "Uncommon",
           "rank0Price": 9.0,
-          "rank5Price": 179.8
+          "rank5Price": 179.2
         },
         {
           "name": "Arcane Aegis",
@@ -1023,7 +1043,7 @@
           "name": "Arcane Fury",
           "rarity": "Rare",
           "rank0Price": 8.0,
-          "rank5Price": 164.0
+          "rank5Price": 160.5
         },
         {
           "name": "Arcane Precision",
@@ -1036,14 +1056,14 @@
     {
       "packName": "Steel Path Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 11.56,
-      "platPer1000Vosfor": 57.8,
+      "expectedPlatPerPack": 11.86,
+      "platPer1000Vosfor": 59.3,
       "topHits": [
         {
           "name": "Arcane Bodyguard",
           "rarity": "Rare",
-          "rank0Price": 28.0,
-          "rank5Price": 28.0
+          "rank0Price": 29.0,
+          "rank5Price": 29.0
         },
         {
           "name": "Arcane Pistoleer",
@@ -1062,6 +1082,38 @@
           "rarity": "Rare",
           "rank0Price": 2.0,
           "rank5Price": 16.0
+        }
+      ]
+    },
+    {
+      "packName": "Cavia Collection",
+      "vosforCost": 200,
+      "expectedPlatPerPack": 10.14,
+      "platPer1000Vosfor": 50.7,
+      "topHits": [
+        {
+          "name": "Melee Fortification",
+          "rarity": "Rare",
+          "rank0Price": 7.8,
+          "rank5Price": 7.8
+        },
+        {
+          "name": "Melee Duplicate",
+          "rarity": "Legendary",
+          "rank0Price": 6.0,
+          "rank5Price": 119.0
+        },
+        {
+          "name": "Melee Crescendo",
+          "rarity": "Legendary",
+          "rank0Price": 5.0,
+          "rank5Price": 85.0
+        },
+        {
+          "name": "Melee Influence",
+          "rarity": "Rare",
+          "rank0Price": 2.0,
+          "rank5Price": 25.0
         }
       ]
     },
@@ -1098,47 +1150,15 @@
       ]
     },
     {
-      "packName": "Cavia Collection",
-      "vosforCost": 200,
-      "expectedPlatPerPack": 7.09,
-      "platPer1000Vosfor": 35.45,
-      "topHits": [
-        {
-          "name": "Melee Duplicate",
-          "rarity": "Legendary",
-          "rank0Price": 6.0,
-          "rank5Price": 119.0
-        },
-        {
-          "name": "Melee Crescendo",
-          "rarity": "Legendary",
-          "rank0Price": 4.7,
-          "rank5Price": 85.0
-        },
-        {
-          "name": "Melee Influence",
-          "rarity": "Rare",
-          "rank0Price": 2.0,
-          "rank5Price": 25.0
-        },
-        {
-          "name": "Melee Exposure",
-          "rarity": "Rare",
-          "rank0Price": 2.0,
-          "rank5Price": 27.0
-        }
-      ]
-    },
-    {
       "packName": "Holdfasts Collection",
       "vosforCost": 200,
-      "expectedPlatPerPack": 5.43,
-      "platPer1000Vosfor": 27.15,
+      "expectedPlatPerPack": 5.54,
+      "platPer1000Vosfor": 27.7,
       "topHits": [
         {
           "name": "Molt Augmented",
           "rarity": "Rare",
-          "rank0Price": 2.7,
+          "rank0Price": 2.5,
           "rank5Price": 34.0
         },
         {
@@ -1154,17 +1174,17 @@
           "rank5Price": 19.5
         },
         {
-          "name": "Cascadia Flare",
+          "name": "Molt Vigor",
           "rarity": "Rare",
           "rank0Price": 2.0,
-          "rank5Price": 24.0
+          "rank5Price": 20.0
         }
       ]
     }
   ],
   "shopRolls": {
     "source": "wiki.warframe.com",
-    "scrapedAt": "2026-12-09T22:02:09Z",
+    "scrapedAt": "2026-12-10T04:01:47Z",
     "codaActiveBatch": "Batch B",
     "coda": {
       "Coda Bassocyst": {
@@ -1399,20 +1419,22 @@
         "image": "https://cdn.warframestat.us/img/AfentisPrime.png",
         "setPrice": 35.0,
         "relics": [
+          "Axi A24",
           "Neo C10",
           "Meso A12",
-          "Axi A22",
-          "Meso D9"
+          "Neo A17",
+          "Axi K14"
         ],
         "parts": [
           {
             "part": "Barrel",
-            "bestRelic": "Neo C10",
-            "tier": "Neo",
+            "bestRelic": "Axi A24",
+            "tier": "Axi",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
-            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
+              "Axi A24",
               "Neo C10"
             ]
           },
@@ -1429,24 +1451,24 @@
           },
           {
             "part": "Blueprint",
-            "bestRelic": "Axi A22",
-            "tier": "Axi",
+            "bestRelic": "Neo A17",
+            "tier": "Neo",
             "rarity": "Rare",
             "refinement": "Radshare",
-            "farmNode": "Apollo, Lua (Disruption)",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
             "allRelics": [
-              "Axi A22"
+              "Neo A17"
             ]
           },
           {
             "part": "Handle",
-            "bestRelic": "Meso D9",
-            "tier": "Meso",
+            "bestRelic": "Axi K14",
+            "tier": "Axi",
             "rarity": "Common",
             "refinement": "Intact",
-            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Meso D9"
+              "Axi K14"
             ]
           }
         ]
@@ -1458,30 +1480,91 @@
         "image": "https://cdn.warframestat.us/img/AkbroncoPrime.png",
         "setPrice": 8.0,
         "relics": [
-          "Meso V17",
-          "Lith L8"
+          "Lith G15",
+          "Meso B14",
+          "Neo R6"
         ],
         "parts": [
           {
             "part": "Blueprint",
-            "bestRelic": "Meso V17",
+            "bestRelic": "Lith G15",
+            "tier": "Lith",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith G15",
+              "Meso B14"
+            ]
+          },
+          {
+            "part": "Link",
+            "bestRelic": "Neo R6",
+            "tier": "Neo",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo R6"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Akjagara Prime",
+        "status": "dropping",
+        "category": "Weapons",
+        "image": "https://cdn.warframestat.us/img/AkjagaraPrime.png",
+        "setPrice": 100.0,
+        "relics": [
+          "Axi A27",
+          "Meso E9",
+          "Lith M11",
+          "Neo D11"
+        ],
+        "parts": [
+          {
+            "part": "Barrel",
+            "bestRelic": "Axi A27",
+            "tier": "Axi",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Apollo, Lua (Disruption)",
+            "allRelics": [
+              "Axi A27"
+            ]
+          },
+          {
+            "part": "Blueprint",
+            "bestRelic": "Meso E9",
             "tier": "Meso",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
             "allRelics": [
-              "Meso V17"
+              "Meso E9"
             ]
           },
           {
             "part": "Link",
-            "bestRelic": "Lith L8",
+            "bestRelic": "Lith M11",
             "tier": "Lith",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
             "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Lith L8"
+              "Lith M11"
+            ]
+          },
+          {
+            "part": "Receiver",
+            "bestRelic": "Neo D11",
+            "tier": "Neo",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo D11"
             ]
           }
         ]
@@ -1493,33 +1576,34 @@
         "image": "https://cdn.warframestat.us/img/AlternoxPrime.png",
         "setPrice": 20.0,
         "relics": [
-          "Lith L8",
-          "Lith A13",
+          "Neo A17",
+          "Axi A24",
           "Axi C12",
           "Axi V14",
-          "Axi A21"
+          "Meso S16",
+          "Lith A14"
         ],
         "parts": [
           {
             "part": "Barrel",
-            "bestRelic": "Lith L8",
-            "tier": "Lith",
+            "bestRelic": "Neo A17",
+            "tier": "Neo",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
-            "farmNode": "Hepit, Void (Capture)",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
             "allRelics": [
-              "Lith L8"
+              "Neo A17"
             ]
           },
           {
             "part": "Blueprint",
-            "bestRelic": "Lith A13",
-            "tier": "Lith",
+            "bestRelic": "Axi A24",
+            "tier": "Axi",
             "rarity": "Rare",
             "refinement": "Radshare",
-            "farmNode": "Hepit, Void (Capture)",
+            "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Lith A13"
+              "Axi A24"
             ]
           },
           {
@@ -1531,18 +1615,125 @@
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
               "Axi C12",
-              "Axi V14"
+              "Axi V14",
+              "Meso S16"
             ]
           },
           {
             "part": "Stock",
-            "bestRelic": "Axi A21",
-            "tier": "Axi",
+            "bestRelic": "Lith A14",
+            "tier": "Lith",
             "rarity": "Rare",
             "refinement": "Radshare",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith A14"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ankyros Prime",
+        "status": "dropping",
+        "category": "Weapons",
+        "image": "https://cdn.warframestat.us/img/AnkyrosPrime.png",
+        "setPrice": 47.0,
+        "relics": [
+          "Meso S24",
+          "Meso B14",
+          "Neo R8"
+        ],
+        "parts": [
+          {
+            "part": "Blade",
+            "bestRelic": "Meso S24",
+            "tier": "Meso",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso S24"
+            ]
+          },
+          {
+            "part": "Blueprint",
+            "bestRelic": "Meso B14",
+            "tier": "Meso",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso B14"
+            ]
+          },
+          {
+            "part": "Gauntlet",
+            "bestRelic": "Neo R8",
+            "tier": "Neo",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo R8"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ash Prime",
+        "status": "dropping",
+        "category": "Warframes",
+        "image": "https://cdn.warframestat.us/img/AshPrime.png",
+        "setPrice": 50.0,
+        "relics": [
+          "Lith N27",
+          "Axi S22",
+          "Meso C16",
+          "Neo A26"
+        ],
+        "parts": [
+          {
+            "part": "Blueprint",
+            "bestRelic": "Lith N27",
+            "tier": "Lith",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith N27"
+            ]
+          },
+          {
+            "part": "Chassis",
+            "bestRelic": "Axi S22",
+            "tier": "Axi",
+            "rarity": "Common",
+            "refinement": "Intact",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Axi A21"
+              "Axi S22"
+            ]
+          },
+          {
+            "part": "Neuroptics",
+            "bestRelic": "Meso C16",
+            "tier": "Meso",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso C16"
+            ]
+          },
+          {
+            "part": "Systems",
+            "bestRelic": "Neo A26",
+            "tier": "Neo",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo A26"
             ]
           }
         ]
@@ -1554,20 +1745,21 @@
         "image": "https://cdn.warframestat.us/img/AthodaiPrime.png",
         "setPrice": 21.0,
         "relics": [
-          "Neo A16",
+          "Axi A25",
           "Meso K9",
-          "Axi P10"
+          "Meso V18",
+          "Lith A14"
         ],
         "parts": [
           {
             "part": "Barrel",
-            "bestRelic": "Neo A16",
-            "tier": "Neo",
+            "bestRelic": "Axi A25",
+            "tier": "Axi",
             "rarity": "Rare",
             "refinement": "Radshare",
-            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Neo A16"
+              "Axi A25"
             ]
           },
           {
@@ -1578,18 +1770,184 @@
             "refinement": "Intact",
             "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
             "allRelics": [
-              "Meso K9"
+              "Meso K9",
+              "Meso V18"
             ]
           },
           {
             "part": "Receiver",
-            "bestRelic": "Axi P10",
-            "tier": "Axi",
+            "bestRelic": "Lith A14",
+            "tier": "Lith",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith A14"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bo Prime",
+        "status": "dropping",
+        "category": "Weapons",
+        "image": "https://cdn.warframestat.us/img/BoPrime.png",
+        "setPrice": 65.5,
+        "relics": [
+          "Lith M11",
+          "Meso E9",
+          "Lith M12"
+        ],
+        "parts": [
+          {
+            "part": "Blueprint",
+            "bestRelic": "Lith M11",
+            "tier": "Lith",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith M11"
+            ]
+          },
+          {
+            "part": "Handle",
+            "bestRelic": "Meso E9",
+            "tier": "Meso",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso E9"
+            ]
+          },
+          {
+            "part": "Ornament",
+            "bestRelic": "Lith M12",
+            "tier": "Lith",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith M12"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Boar Prime",
+        "status": "dropping",
+        "category": "Weapons",
+        "image": "https://cdn.warframestat.us/img/BoarPrime.png",
+        "setPrice": 88.8,
+        "relics": [
+          "Meso S23",
+          "Meso C16",
+          "Neo A26",
+          "Axi B13"
+        ],
+        "parts": [
+          {
+            "part": "Barrel",
+            "bestRelic": "Meso S23",
+            "tier": "Meso",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso S23"
+            ]
+          },
+          {
+            "part": "Blueprint",
+            "bestRelic": "Meso C16",
+            "tier": "Meso",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso C16"
+            ]
+          },
+          {
+            "part": "Receiver",
+            "bestRelic": "Neo A26",
+            "tier": "Neo",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo A26"
+            ]
+          },
+          {
+            "part": "Stock",
+            "bestRelic": "Axi B13",
+            "tier": "Axi",
+            "rarity": "Rare",
+            "refinement": "Radshare",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Axi P10"
+              "Axi B13"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Boltor Prime",
+        "status": "dropping",
+        "category": "Weapons",
+        "image": "https://cdn.warframestat.us/img/BoltorPrime.png",
+        "setPrice": 45.0,
+        "relics": [
+          "Meso S24",
+          "Meso B14",
+          "Lith G16",
+          "Neo R8"
+        ],
+        "parts": [
+          {
+            "part": "Barrel",
+            "bestRelic": "Meso S24",
+            "tier": "Meso",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso S24"
+            ]
+          },
+          {
+            "part": "Blueprint",
+            "bestRelic": "Meso B14",
+            "tier": "Meso",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso B14"
+            ]
+          },
+          {
+            "part": "Receiver",
+            "bestRelic": "Lith G16",
+            "tier": "Lith",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith G16"
+            ]
+          },
+          {
+            "part": "Stock",
+            "bestRelic": "Neo R8",
+            "tier": "Neo",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo R8"
             ]
           }
         ]
@@ -1599,14 +1957,15 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/BratonPrime.png",
-        "setPrice": 5.0,
+        "setPrice": 5.5,
         "relics": [
           "Lith S19",
           "Neo C7",
-          "Meso D8",
+          "Neo R6",
+          "Lith V12",
           "Meso V13",
           "Axi C13",
-          "Lith V11",
+          "Lith A14",
           "Neo C10"
         ],
         "parts": [
@@ -1619,18 +1978,19 @@
             "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
               "Lith S19",
-              "Neo C7"
+              "Neo C7",
+              "Neo R6"
             ]
           },
           {
             "part": "Blueprint",
-            "bestRelic": "Meso D8",
-            "tier": "Meso",
+            "bestRelic": "Lith V12",
+            "tier": "Lith",
             "rarity": "Common",
             "refinement": "Intact",
-            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Meso D8",
+              "Lith V12",
               "Meso V13"
             ]
           },
@@ -1647,13 +2007,13 @@
           },
           {
             "part": "Stock",
-            "bestRelic": "Lith V11",
+            "bestRelic": "Lith A14",
             "tier": "Lith",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Lith V11",
+              "Lith A14",
               "Neo C10"
             ]
           }
@@ -1664,13 +2024,18 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/BroncoPrime.png",
-        "setPrice": 8.0,
+        "setPrice": 8.2,
         "relics": [
           "Axi C13",
-          "Meso D8",
+          "Axi F6",
+          "Meso S16",
           "Meso A12",
+          "Axi A24",
+          "Meso S24",
           "Neo K10",
+          "Lith G16",
           "Lith S19",
+          "Lith V12",
           "Meso V13",
           "Meso Y2"
         ],
@@ -1684,30 +2049,35 @@
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
               "Axi C13",
-              "Meso D8",
+              "Axi F6",
+              "Meso S16",
               "Meso A12"
             ]
           },
           {
             "part": "Blueprint",
-            "bestRelic": "Neo K10",
-            "tier": "Neo",
+            "bestRelic": "Axi A24",
+            "tier": "Axi",
             "rarity": "Common",
             "refinement": "Intact",
-            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
+              "Axi A24",
+              "Meso S24",
               "Neo K10"
             ]
           },
           {
             "part": "Receiver",
-            "bestRelic": "Lith S19",
+            "bestRelic": "Lith G16",
             "tier": "Lith",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
+              "Lith G16",
               "Lith S19",
+              "Lith V12",
               "Meso V13",
               "Meso Y2"
             ]
@@ -1722,9 +2092,10 @@
         "setPrice": 10.0,
         "relics": [
           "Meso V13",
-          "Axi A22",
-          "Meso D9",
-          "Lith C15",
+          "Lith P10",
+          "Neo C12",
+          "Meso V18",
+          "Axi C14",
           "Lith S18",
           "Neo Y2"
         ],
@@ -1742,35 +2113,36 @@
           },
           {
             "part": "Blueprint",
-            "bestRelic": "Axi A22",
+            "bestRelic": "Lith P10",
+            "tier": "Lith",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith P10",
+              "Neo C12"
+            ]
+          },
+          {
+            "part": "Receiver",
+            "bestRelic": "Meso V18",
+            "tier": "Meso",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso V18"
+            ]
+          },
+          {
+            "part": "Stock",
+            "bestRelic": "Axi C14",
             "tier": "Axi",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Axi A22",
-              "Meso D9"
-            ]
-          },
-          {
-            "part": "Receiver",
-            "bestRelic": "Lith C15",
-            "tier": "Lith",
-            "rarity": "Common",
-            "refinement": "Intact",
-            "farmNode": "Hepit, Void (Capture)",
-            "allRelics": [
-              "Lith C15"
-            ]
-          },
-          {
-            "part": "Stock",
-            "bestRelic": "Lith S18",
-            "tier": "Lith",
-            "rarity": "Common",
-            "refinement": "Intact",
-            "farmNode": "Hepit, Void (Capture)",
-            "allRelics": [
+              "Axi C14",
               "Lith S18",
               "Neo Y2"
             ]
@@ -1782,42 +2154,42 @@
         "status": "dropping",
         "category": "Warframes",
         "image": "https://cdn.warframestat.us/img/CalibanPrime.png",
-        "setPrice": 25.0,
+        "setPrice": 24.5,
         "relics": [
-          "Lith V11",
           "Meso K9",
           "Meso V13",
-          "Axi P10",
-          "Axi S21",
+          "Meso V18",
+          "Axi K13",
+          "Lith P10",
           "Neo C10",
           "Axi C13",
           "Neo C7",
-          "Neo C11"
+          "Neo C12"
         ],
         "parts": [
           {
             "part": "Blueprint",
-            "bestRelic": "Lith V11",
-            "tier": "Lith",
+            "bestRelic": "Meso K9",
+            "tier": "Meso",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
-            "farmNode": "Hepit, Void (Capture)",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
             "allRelics": [
-              "Lith V11",
               "Meso K9",
-              "Meso V13"
+              "Meso V13",
+              "Meso V18"
             ]
           },
           {
             "part": "Chassis",
-            "bestRelic": "Axi P10",
+            "bestRelic": "Axi K13",
             "tier": "Axi",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Axi P10",
-              "Axi S21",
+              "Axi K13",
+              "Lith P10",
               "Neo C10"
             ]
           },
@@ -1835,76 +2207,13 @@
           },
           {
             "part": "Systems",
-            "bestRelic": "Neo C11",
+            "bestRelic": "Neo C12",
             "tier": "Neo",
             "rarity": "Rare",
             "refinement": "Radshare",
             "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
             "allRelics": [
-              "Neo C11"
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Cedo Prime",
-        "status": "dropping",
-        "category": "Weapons",
-        "image": "https://cdn.warframestat.us/img/CedoPrime.png",
-        "setPrice": 20.0,
-        "relics": [
-          "Axi A21",
-          "Axi D6",
-          "Neo C11",
-          "Lith C15",
-          "Meso D9",
-          "Axi S21"
-        ],
-        "parts": [
-          {
-            "part": "Barrel",
-            "bestRelic": "Axi A21",
-            "tier": "Axi",
-            "rarity": "Uncommon",
-            "refinement": "Flawless/Rad",
-            "farmNode": "Apollo, Lua (Disruption)",
-            "allRelics": [
-              "Axi A21",
-              "Axi D6",
-              "Neo C11"
-            ]
-          },
-          {
-            "part": "Blueprint",
-            "bestRelic": "Lith C15",
-            "tier": "Lith",
-            "rarity": "Rare",
-            "refinement": "Radshare",
-            "farmNode": "Hepit, Void (Capture)",
-            "allRelics": [
-              "Lith C15"
-            ]
-          },
-          {
-            "part": "Receiver",
-            "bestRelic": "Meso D9",
-            "tier": "Meso",
-            "rarity": "Uncommon",
-            "refinement": "Flawless/Rad",
-            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
-            "allRelics": [
-              "Meso D9"
-            ]
-          },
-          {
-            "part": "Stock",
-            "bestRelic": "Axi S21",
-            "tier": "Axi",
-            "rarity": "Common",
-            "refinement": "Intact",
-            "farmNode": "Apollo, Lua (Disruption)",
-            "allRelics": [
-              "Axi S21"
+              "Neo C12"
             ]
           }
         ]
@@ -1987,32 +2296,32 @@
         "image": "https://cdn.warframestat.us/img/CitrinePrime.png",
         "setPrice": 54.0,
         "relics": [
-          "Meso C11",
-          "Neo C11",
+          "Axi C14",
+          "Neo R6",
           "Axi C12",
           "Lith S19"
         ],
         "parts": [
           {
             "part": "Blueprint",
-            "bestRelic": "Meso C11",
-            "tier": "Meso",
+            "bestRelic": "Axi C14",
+            "tier": "Axi",
             "rarity": "Rare",
             "refinement": "Radshare",
-            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Meso C11"
+              "Axi C14"
             ]
           },
           {
             "part": "Chassis",
-            "bestRelic": "Neo C11",
+            "bestRelic": "Neo R6",
             "tier": "Neo",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
             "allRelics": [
-              "Neo C11"
+              "Neo R6"
             ]
           },
           {
@@ -2046,21 +2355,21 @@
         "image": "https://cdn.warframestat.us/img/CorufellPrime.png",
         "setPrice": 30.0,
         "relics": [
-          "Meso V17",
+          "Meso S16",
           "Axi C12",
           "Neo C10",
-          "Lith C15"
+          "Axi A25"
         ],
         "parts": [
           {
             "part": "Blueprint",
-            "bestRelic": "Meso V17",
+            "bestRelic": "Meso S16",
             "tier": "Meso",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
             "allRelics": [
-              "Meso V17"
+              "Meso S16"
             ]
           },
           {
@@ -2087,13 +2396,13 @@
           },
           {
             "part": "Stock",
-            "bestRelic": "Lith C15",
-            "tier": "Lith",
+            "bestRelic": "Axi A25",
+            "tier": "Axi",
             "rarity": "Common",
             "refinement": "Intact",
-            "farmNode": "Hepit, Void (Capture)",
+            "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Lith C15"
+              "Axi A25"
             ]
           }
         ]
@@ -2106,12 +2415,13 @@
         "setPrice": 15.0,
         "relics": [
           "Axi C12",
-          "Neo C11",
-          "Meso D8",
+          "Axi C14",
+          "Meso D10",
+          "Lith P10",
           "Neo K10",
-          "Lith C15",
           "Lith S18",
-          "Meso C11",
+          "Neo A17",
+          "Axi A24",
           "Meso Y2",
           "Neo C7"
         ],
@@ -2125,52 +2435,53 @@
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
               "Axi C12",
-              "Neo C11"
+              "Axi C14"
             ]
           },
           {
             "part": "Grip",
-            "bestRelic": "Meso D8",
+            "bestRelic": "Meso D10",
             "tier": "Meso",
             "rarity": "Rare",
             "refinement": "Radshare",
             "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
             "allRelics": [
-              "Meso D8"
+              "Meso D10"
             ]
           },
           {
             "part": "Lower Limb",
-            "bestRelic": "Neo K10",
-            "tier": "Neo",
+            "bestRelic": "Lith P10",
+            "tier": "Lith",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
-            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
+              "Lith P10",
               "Neo K10"
             ]
           },
           {
             "part": "String",
-            "bestRelic": "Lith C15",
+            "bestRelic": "Lith S18",
             "tier": "Lith",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Lith C15",
-              "Lith S18"
+              "Lith S18",
+              "Neo A17"
             ]
           },
           {
             "part": "Upper Limb",
-            "bestRelic": "Meso C11",
-            "tier": "Meso",
+            "bestRelic": "Axi A24",
+            "tier": "Axi",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
-            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Meso C11",
+              "Axi A24",
               "Meso Y2",
               "Neo C7"
             ]
@@ -2178,58 +2489,107 @@
         ]
       },
       {
-        "name": "Dual Zoren Prime",
+        "name": "Dakra Prime",
         "status": "dropping",
         "category": "Weapons",
-        "image": "https://cdn.warframestat.us/img/DualZorenPrime.png",
-        "setPrice": 25.0,
+        "image": "https://cdn.warframestat.us/img/DakraPrime.png",
+        "setPrice": 31.5,
         "relics": [
-          "Axi D6",
-          "Meso D9",
-          "Lith A13",
-          "Lith V11",
-          "Axi A22",
-          "Axi S21",
-          "Meso D8",
-          "Neo A16"
+          "Neo D11",
+          "Lith N27",
+          "Meso V19"
         ],
         "parts": [
           {
             "part": "Blade",
-            "bestRelic": "Axi D6",
-            "tier": "Axi",
+            "bestRelic": "Neo D11",
+            "tier": "Neo",
             "rarity": "Rare",
             "refinement": "Radshare",
-            "farmNode": "Apollo, Lua (Disruption)",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
             "allRelics": [
-              "Axi D6",
-              "Meso D9"
+              "Neo D11"
             ]
           },
           {
             "part": "Blueprint",
-            "bestRelic": "Lith A13",
+            "bestRelic": "Lith N27",
             "tier": "Lith",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
             "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Lith A13",
-              "Lith V11"
+              "Lith N27"
             ]
           },
           {
             "part": "Handle",
-            "bestRelic": "Axi A22",
+            "bestRelic": "Meso V19",
+            "tier": "Meso",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso V19"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ember Prime",
+        "status": "dropping",
+        "category": "Warframes",
+        "image": "https://cdn.warframestat.us/img/EmberPrime.png",
+        "setPrice": 49.5,
+        "relics": [
+          "Meso E9",
+          "Meso C16",
+          "Axi A27",
+          "Neo R7"
+        ],
+        "parts": [
+          {
+            "part": "Blueprint",
+            "bestRelic": "Meso E9",
+            "tier": "Meso",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso E9"
+            ]
+          },
+          {
+            "part": "Chassis",
+            "bestRelic": "Meso C16",
+            "tier": "Meso",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso C16"
+            ]
+          },
+          {
+            "part": "Neuroptics",
+            "bestRelic": "Axi A27",
             "tier": "Axi",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Axi A22",
-              "Axi S21",
-              "Meso D8",
-              "Neo A16"
+              "Axi A27"
+            ]
+          },
+          {
+            "part": "Systems",
+            "bestRelic": "Neo R7",
+            "tier": "Neo",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo R7"
             ]
           }
         ]
@@ -2239,48 +2599,154 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/FangPrime.png",
-        "setPrice": 10.0,
+        "setPrice": 9.5,
         "relics": [
-          "Axi P10",
-          "Lith A13",
+          "Lith G15",
+          "Axi A25",
           "Axi V14",
           "Meso K9",
-          "Lith G14"
+          "Lith R6"
         ],
         "parts": [
           {
             "part": "Blade",
-            "bestRelic": "Axi P10",
-            "tier": "Axi",
+            "bestRelic": "Lith G15",
+            "tier": "Lith",
             "rarity": "Common",
             "refinement": "Intact",
-            "farmNode": "Apollo, Lua (Disruption)",
+            "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Axi P10",
-              "Lith A13"
+              "Lith G15"
             ]
           },
           {
             "part": "Blueprint",
-            "bestRelic": "Axi V14",
+            "bestRelic": "Axi A25",
             "tier": "Axi",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
+              "Axi A25",
               "Axi V14",
               "Meso K9"
             ]
           },
           {
             "part": "Handle",
-            "bestRelic": "Lith G14",
+            "bestRelic": "Lith R6",
             "tier": "Lith",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
             "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Lith G14"
+              "Lith R6"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Frost Prime",
+        "status": "dropping",
+        "category": "Warframes",
+        "image": "https://cdn.warframestat.us/img/FrostPrime.png",
+        "setPrice": 69.0,
+        "relics": [
+          "Axi F6",
+          "Neo A26",
+          "Axi S22",
+          "Axi B13"
+        ],
+        "parts": [
+          {
+            "part": "Blueprint",
+            "bestRelic": "Axi F6",
+            "tier": "Axi",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Apollo, Lua (Disruption)",
+            "allRelics": [
+              "Axi F6"
+            ]
+          },
+          {
+            "part": "Chassis",
+            "bestRelic": "Neo A26",
+            "tier": "Neo",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo A26"
+            ]
+          },
+          {
+            "part": "Neuroptics",
+            "bestRelic": "Axi S22",
+            "tier": "Axi",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Apollo, Lua (Disruption)",
+            "allRelics": [
+              "Axi S22"
+            ]
+          },
+          {
+            "part": "Systems",
+            "bestRelic": "Axi B13",
+            "tier": "Axi",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Apollo, Lua (Disruption)",
+            "allRelics": [
+              "Axi B13"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Glaive Prime",
+        "status": "dropping",
+        "category": "Weapons",
+        "image": "https://cdn.warframestat.us/img/GlaivePrime.png",
+        "setPrice": 59.8,
+        "relics": [
+          "Neo R8",
+          "Lith G16",
+          "Meso B14"
+        ],
+        "parts": [
+          {
+            "part": "Blade",
+            "bestRelic": "Neo R8",
+            "tier": "Neo",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo R8"
+            ]
+          },
+          {
+            "part": "Blueprint",
+            "bestRelic": "Lith G16",
+            "tier": "Lith",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith G16"
+            ]
+          },
+          {
+            "part": "Disc",
+            "bestRelic": "Meso B14",
+            "tier": "Meso",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso B14"
             ]
           }
         ]
@@ -2292,54 +2758,56 @@
         "image": "https://cdn.warframestat.us/img/GyrePrime.png",
         "setPrice": 20.0,
         "relics": [
-          "Axi S21",
-          "Lith A13",
-          "Lith G14",
+          "Neo C12",
+          "Axi K14",
+          "Lith G15",
+          "Meso D10",
           "Meso Y2",
           "Neo K10"
         ],
         "parts": [
           {
             "part": "Blueprint",
-            "bestRelic": "Axi S21",
+            "bestRelic": "Neo C12",
+            "tier": "Neo",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo C12"
+            ]
+          },
+          {
+            "part": "Chassis",
+            "bestRelic": "Axi K14",
             "tier": "Axi",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Axi S21"
-            ]
-          },
-          {
-            "part": "Chassis",
-            "bestRelic": "Lith A13",
-            "tier": "Lith",
-            "rarity": "Uncommon",
-            "refinement": "Flawless/Rad",
-            "farmNode": "Hepit, Void (Capture)",
-            "allRelics": [
-              "Lith A13"
+              "Axi K14"
             ]
           },
           {
             "part": "Neuroptics",
-            "bestRelic": "Lith G14",
+            "bestRelic": "Lith G15",
             "tier": "Lith",
             "rarity": "Rare",
             "refinement": "Radshare",
             "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Lith G14"
+              "Lith G15"
             ]
           },
           {
             "part": "Systems",
-            "bestRelic": "Meso Y2",
+            "bestRelic": "Meso D10",
             "tier": "Meso",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
             "allRelics": [
+              "Meso D10",
               "Meso Y2",
               "Neo K10"
             ]
@@ -2351,21 +2819,25 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/HikouPrime.png",
-        "setPrice": 39.0,
+        "setPrice": 39.2,
         "relics": [
+          "Axi A27",
           "Axi S8",
           "Lith C7",
-          "Axi V10"
+          "Meso S23",
+          "Axi V10",
+          "Lith N27"
         ],
         "parts": [
           {
             "part": "Blueprint",
-            "bestRelic": "Axi S8",
+            "bestRelic": "Axi A27",
             "tier": "Axi",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
+              "Axi A27",
               "Axi S8"
             ]
           },
@@ -2377,7 +2849,8 @@
             "refinement": "Intact",
             "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Lith C7"
+              "Lith C7",
+              "Meso S23"
             ]
           },
           {
@@ -2388,7 +2861,8 @@
             "refinement": "Intact",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Axi V10"
+              "Axi V10",
+              "Lith N27"
             ]
           }
         ]
@@ -2400,22 +2874,23 @@
         "image": "https://cdn.warframestat.us/img/KestrelPrime.png",
         "setPrice": 19.0,
         "relics": [
-          "Lith L8",
           "Lith S18",
+          "Meso V20",
           "Axi C12",
+          "Axi K13",
           "Meso K9"
         ],
         "parts": [
           {
             "part": "Blade",
-            "bestRelic": "Lith L8",
+            "bestRelic": "Lith S18",
             "tier": "Lith",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Lith L8",
-              "Lith S18"
+              "Lith S18",
+              "Meso V20"
             ]
           },
           {
@@ -2426,7 +2901,8 @@
             "refinement": "Flawless/Rad",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Axi C12"
+              "Axi C12",
+              "Axi K13"
             ]
           },
           {
@@ -2449,115 +2925,168 @@
         "image": "https://cdn.warframestat.us/img/KompressaPrime.png",
         "setPrice": 10.0,
         "relics": [
+          "Axi K13",
           "Neo K10",
-          "Lith V11",
-          "Meso C11",
+          "Lith R6",
           "Neo C7",
-          "Axi A22",
-          "Axi V14"
+          "Axi K14",
+          "Axi V14",
+          "Meso V20"
         ],
         "parts": [
           {
             "part": "Barrel",
-            "bestRelic": "Neo K10",
-            "tier": "Neo",
+            "bestRelic": "Axi K13",
+            "tier": "Axi",
             "rarity": "Rare",
             "refinement": "Radshare",
-            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
+              "Axi K13",
               "Neo K10"
             ]
           },
           {
             "part": "Blueprint",
-            "bestRelic": "Lith V11",
+            "bestRelic": "Lith R6",
             "tier": "Lith",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Lith V11",
-              "Meso C11",
+              "Lith R6",
               "Neo C7"
             ]
           },
           {
             "part": "Receiver",
-            "bestRelic": "Axi A22",
+            "bestRelic": "Axi K14",
             "tier": "Axi",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Axi A22",
-              "Axi V14"
+              "Axi K14",
+              "Axi V14",
+              "Meso V20"
             ]
           }
         ]
       },
       {
-        "name": "Lavos Prime",
+        "name": "Kullervo Prime",
         "status": "dropping",
-        "category": "Warframes",
-        "image": "https://cdn.warframestat.us/img/LavosPrime.png",
-        "setPrice": 20.0,
+        "category": "Weapons",
+        "image": "",
+        "setPrice": 199.0,
         "relics": [
-          "Meso V17",
-          "Neo A16",
-          "Axi D6",
-          "Lith G14",
-          "Meso C11",
-          "Axi P10",
-          "Neo V13",
-          "Lith L8"
+          "Neo A17",
+          "Lith A14",
+          "Axi K14",
+          "Meso S16"
         ],
         "parts": [
           {
             "part": "Blueprint",
-            "bestRelic": "Meso V17",
+            "bestRelic": "Neo A17",
+            "tier": "Neo",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo A17"
+            ]
+          },
+          {
+            "part": "Chassis",
+            "bestRelic": "Lith A14",
+            "tier": "Lith",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith A14"
+            ]
+          },
+          {
+            "part": "Neuroptics",
+            "bestRelic": "Axi K14",
+            "tier": "Axi",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Apollo, Lua (Disruption)",
+            "allRelics": [
+              "Axi K14"
+            ]
+          },
+          {
+            "part": "Systems",
+            "bestRelic": "Meso S16",
             "tier": "Meso",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
             "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
             "allRelics": [
-              "Meso V17",
-              "Neo A16"
+              "Meso S16"
             ]
-          },
+          }
+        ]
+      },
+      {
+        "name": "Latron Prime",
+        "status": "dropping",
+        "category": "Weapons",
+        "image": "https://cdn.warframestat.us/img/LatronPrime.png",
+        "setPrice": 69.0,
+        "relics": [
+          "Axi F6",
+          "Neo R7",
+          "Lith O8",
+          "Lith V20"
+        ],
+        "parts": [
           {
-            "part": "Chassis",
-            "bestRelic": "Axi D6",
+            "part": "Barrel",
+            "bestRelic": "Axi F6",
             "tier": "Axi",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Axi D6",
-              "Lith G14",
-              "Meso C11"
+              "Axi F6"
             ]
           },
           {
-            "part": "Neuroptics",
-            "bestRelic": "Axi P10",
-            "tier": "Axi",
+            "part": "Blueprint",
+            "bestRelic": "Neo R7",
+            "tier": "Neo",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
-            "farmNode": "Apollo, Lua (Disruption)",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
             "allRelics": [
-              "Axi P10",
-              "Neo V13"
+              "Neo R7"
             ]
           },
           {
-            "part": "Systems",
-            "bestRelic": "Lith L8",
+            "part": "Receiver",
+            "bestRelic": "Lith O8",
             "tier": "Lith",
-            "rarity": "Rare",
-            "refinement": "Radshare",
+            "rarity": "Common",
+            "refinement": "Intact",
             "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Lith L8"
+              "Lith O8"
+            ]
+          },
+          {
+            "part": "Stock",
+            "bestRelic": "Lith V20",
+            "tier": "Lith",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith V20"
             ]
           }
         ]
@@ -2567,26 +3096,28 @@
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/LexPrime.png",
-        "setPrice": 8.0,
+        "setPrice": 8.5,
         "relics": [
+          "Axi K14",
           "Axi V14",
           "Meso N11",
           "Meso Y2",
           "Neo Y2",
           "Neo V9",
-          "Axi D6",
           "Axi V10",
-          "Neo C11"
+          "Lith G15",
+          "Neo C12"
         ],
         "parts": [
           {
             "part": "Barrel",
-            "bestRelic": "Axi V14",
+            "bestRelic": "Axi K14",
             "tier": "Axi",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
+              "Axi K14",
               "Axi V14",
               "Meso N11"
             ]
@@ -2606,15 +3137,251 @@
           },
           {
             "part": "Receiver",
-            "bestRelic": "Axi D6",
+            "bestRelic": "Axi V10",
             "tier": "Axi",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Axi D6",
               "Axi V10",
-              "Neo C11"
+              "Lith G15",
+              "Neo C12"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Loki Prime",
+        "status": "dropping",
+        "category": "Warframes",
+        "image": "https://cdn.warframestat.us/img/LokiPrime.png",
+        "setPrice": 74.0,
+        "relics": [
+          "Neo A26",
+          "Neo D11",
+          "Lith O8",
+          "Neo L9"
+        ],
+        "parts": [
+          {
+            "part": "Blueprint",
+            "bestRelic": "Neo A26",
+            "tier": "Neo",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo A26"
+            ]
+          },
+          {
+            "part": "Chassis",
+            "bestRelic": "Neo D11",
+            "tier": "Neo",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo D11"
+            ]
+          },
+          {
+            "part": "Neuroptics",
+            "bestRelic": "Lith O8",
+            "tier": "Lith",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith O8"
+            ]
+          },
+          {
+            "part": "Systems",
+            "bestRelic": "Neo L9",
+            "tier": "Neo",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo L9"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mag Prime",
+        "status": "dropping",
+        "category": "Warframes",
+        "image": "https://cdn.warframestat.us/img/MagPrime.png",
+        "setPrice": 60.0,
+        "relics": [
+          "Lith M11",
+          "Axi A27",
+          "Lith V20",
+          "Lith M12"
+        ],
+        "parts": [
+          {
+            "part": "Blueprint",
+            "bestRelic": "Lith M11",
+            "tier": "Lith",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith M11"
+            ]
+          },
+          {
+            "part": "Chassis",
+            "bestRelic": "Axi A27",
+            "tier": "Axi",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Apollo, Lua (Disruption)",
+            "allRelics": [
+              "Axi A27"
+            ]
+          },
+          {
+            "part": "Neuroptics",
+            "bestRelic": "Lith V20",
+            "tier": "Lith",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith V20"
+            ]
+          },
+          {
+            "part": "Systems",
+            "bestRelic": "Lith M12",
+            "tier": "Lith",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith M12"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mesa Prime",
+        "status": "dropping",
+        "category": "Warframes",
+        "image": "https://cdn.warframestat.us/img/MesaPrime.png",
+        "setPrice": 49.5,
+        "relics": [
+          "Neo L9",
+          "Axi B13",
+          "Lith M12",
+          "Lith O8"
+        ],
+        "parts": [
+          {
+            "part": "Blueprint",
+            "bestRelic": "Neo L9",
+            "tier": "Neo",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo L9"
+            ]
+          },
+          {
+            "part": "Chassis",
+            "bestRelic": "Axi B13",
+            "tier": "Axi",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Apollo, Lua (Disruption)",
+            "allRelics": [
+              "Axi B13"
+            ]
+          },
+          {
+            "part": "Neuroptics",
+            "bestRelic": "Lith M12",
+            "tier": "Lith",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith M12"
+            ]
+          },
+          {
+            "part": "Systems",
+            "bestRelic": "Lith O8",
+            "tier": "Lith",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith O8"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nova Prime",
+        "status": "dropping",
+        "category": "Warframes",
+        "image": "https://cdn.warframestat.us/img/NovaPrime.png",
+        "setPrice": 64.0,
+        "relics": [
+          "Axi S22",
+          "Lith N27",
+          "Neo D11",
+          "Meso S23"
+        ],
+        "parts": [
+          {
+            "part": "Blueprint",
+            "bestRelic": "Axi S22",
+            "tier": "Axi",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Apollo, Lua (Disruption)",
+            "allRelics": [
+              "Axi S22"
+            ]
+          },
+          {
+            "part": "Chassis",
+            "bestRelic": "Lith N27",
+            "tier": "Lith",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith N27"
+            ]
+          },
+          {
+            "part": "Neuroptics",
+            "bestRelic": "Neo D11",
+            "tier": "Neo",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo D11"
+            ]
+          },
+          {
+            "part": "Systems",
+            "bestRelic": "Meso S23",
+            "tier": "Meso",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso S23"
             ]
           }
         ]
@@ -2626,20 +3393,25 @@
         "image": "https://cdn.warframestat.us/img/NyxPrime.png",
         "setPrice": 50.0,
         "relics": [
+          "Neo R7",
           "Neo V9",
           "Axi S8",
+          "Lith M12",
+          "Axi N26",
           "Meso N11",
-          "Lith C7"
+          "Lith C7",
+          "Meso E9"
         ],
         "parts": [
           {
             "part": "Blueprint",
-            "bestRelic": "Neo V9",
+            "bestRelic": "Neo R7",
             "tier": "Neo",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
             "allRelics": [
+              "Neo R7",
               "Neo V9"
             ]
           },
@@ -2651,17 +3423,19 @@
             "refinement": "Flawless/Rad",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Axi S8"
+              "Axi S8",
+              "Lith M12"
             ]
           },
           {
             "part": "Neuroptics",
-            "bestRelic": "Meso N11",
-            "tier": "Meso",
+            "bestRelic": "Axi N26",
+            "tier": "Axi",
             "rarity": "Rare",
             "refinement": "Radshare",
-            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
+              "Axi N26",
               "Meso N11"
             ]
           },
@@ -2673,7 +3447,67 @@
             "refinement": "Flawless/Rad",
             "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Lith C7"
+              "Lith C7",
+              "Meso E9"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Odonata Prime",
+        "status": "dropping",
+        "category": "Archwing",
+        "image": "https://cdn.warframestat.us/img/OdonataPrime.png",
+        "setPrice": 38.0,
+        "relics": [
+          "Neo L9",
+          "Neo R7",
+          "Meso C16",
+          "Lith O8"
+        ],
+        "parts": [
+          {
+            "part": "Blueprint",
+            "bestRelic": "Neo L9",
+            "tier": "Neo",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo L9"
+            ]
+          },
+          {
+            "part": "Harness",
+            "bestRelic": "Neo R7",
+            "tier": "Neo",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo R7"
+            ]
+          },
+          {
+            "part": "Systems",
+            "bestRelic": "Meso C16",
+            "tier": "Meso",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso C16"
+            ]
+          },
+          {
+            "part": "Wings",
+            "bestRelic": "Lith O8",
+            "tier": "Lith",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith O8"
             ]
           }
         ]
@@ -2685,21 +3519,20 @@
         "image": "https://cdn.warframestat.us/img/OrthosPrime.png",
         "setPrice": 9.0,
         "relics": [
-          "Axi D6",
+          "Meso V18",
           "Lith S19",
-          "Lith L8",
-          "Lith V11"
+          "Lith A14"
         ],
         "parts": [
           {
             "part": "Blade",
-            "bestRelic": "Axi D6",
-            "tier": "Axi",
+            "bestRelic": "Meso V18",
+            "tier": "Meso",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
-            "farmNode": "Apollo, Lua (Disruption)",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
             "allRelics": [
-              "Axi D6"
+              "Meso V18"
             ]
           },
           {
@@ -2715,14 +3548,13 @@
           },
           {
             "part": "Handle",
-            "bestRelic": "Lith L8",
+            "bestRelic": "Lith A14",
             "tier": "Lith",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Lith L8",
-              "Lith V11"
+              "Lith A14"
             ]
           }
         ]
@@ -2734,70 +3566,66 @@
         "image": "https://cdn.warframestat.us/img/ParisPrime.png",
         "setPrice": 8.0,
         "relics": [
-          "Meso C11",
-          "Meso V17",
-          "Axi D6",
-          "Lith A13",
-          "Lith G14",
-          "Neo V13",
-          "Meso D9"
+          "Axi K14",
+          "Lith G15",
+          "Neo R6",
+          "Lith V12",
+          "Meso V20"
         ],
         "parts": [
           {
             "part": "Blueprint",
-            "bestRelic": "Meso C11",
-            "tier": "Meso",
-            "rarity": "Common",
-            "refinement": "Intact",
-            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
-            "allRelics": [
-              "Meso C11"
-            ]
-          },
-          {
-            "part": "Grip",
-            "bestRelic": "Meso V17",
-            "tier": "Meso",
-            "rarity": "Uncommon",
-            "refinement": "Flawless/Rad",
-            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
-            "allRelics": [
-              "Meso V17"
-            ]
-          },
-          {
-            "part": "Lower Limb",
-            "bestRelic": "Axi D6",
+            "bestRelic": "Axi K14",
             "tier": "Axi",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Axi D6",
-              "Lith A13",
-              "Lith G14"
+              "Axi K14"
             ]
           },
           {
-            "part": "String",
-            "bestRelic": "Neo V13",
+            "part": "Grip",
+            "bestRelic": "Lith G15",
+            "tier": "Lith",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith G15"
+            ]
+          },
+          {
+            "part": "Lower Limb",
+            "bestRelic": "Neo R6",
             "tier": "Neo",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
             "allRelics": [
-              "Neo V13"
+              "Neo R6"
+            ]
+          },
+          {
+            "part": "String",
+            "bestRelic": "Lith V12",
+            "tier": "Lith",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith V12"
             ]
           },
           {
             "part": "Upper Limb",
-            "bestRelic": "Meso D9",
+            "bestRelic": "Meso V20",
             "tier": "Meso",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
             "allRelics": [
-              "Meso D9"
+              "Meso V20"
             ]
           }
         ]
@@ -2809,56 +3637,270 @@
         "image": "https://cdn.warframestat.us/img/PerigalePrime.png",
         "setPrice": 25.0,
         "relics": [
-          "Axi P10",
-          "Lith L8",
+          "Lith P10",
           "Meso A12",
+          "Meso D10",
+          "Axi C14",
           "Meso K9",
-          "Neo A16"
+          "Lith R6"
         ],
         "parts": [
           {
             "part": "Barrel",
-            "bestRelic": "Axi P10",
-            "tier": "Axi",
+            "bestRelic": "Lith P10",
+            "tier": "Lith",
             "rarity": "Rare",
             "refinement": "Radshare",
-            "farmNode": "Apollo, Lua (Disruption)",
+            "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Axi P10"
+              "Lith P10"
             ]
           },
           {
             "part": "Blueprint",
-            "bestRelic": "Lith L8",
-            "tier": "Lith",
+            "bestRelic": "Meso A12",
+            "tier": "Meso",
             "rarity": "Common",
             "refinement": "Intact",
-            "farmNode": "Hepit, Void (Capture)",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
             "allRelics": [
-              "Lith L8",
-              "Meso A12"
+              "Meso A12",
+              "Meso D10"
             ]
           },
           {
             "part": "Receiver",
-            "bestRelic": "Meso K9",
-            "tier": "Meso",
+            "bestRelic": "Axi C14",
+            "tier": "Axi",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
-            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
+              "Axi C14",
               "Meso K9"
             ]
           },
           {
             "part": "Stock",
-            "bestRelic": "Neo A16",
-            "tier": "Neo",
+            "bestRelic": "Lith R6",
+            "tier": "Lith",
             "rarity": "Common",
             "refinement": "Intact",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith R6"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rauta Prime",
+        "status": "dropping",
+        "category": "Weapons",
+        "image": "",
+        "setPrice": 180.0,
+        "relics": [
+          "Meso V18",
+          "Lith R6",
+          "Neo R6",
+          "Axi K13"
+        ],
+        "parts": [
+          {
+            "part": "Barrel",
+            "bestRelic": "Meso V18",
+            "tier": "Meso",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso V18"
+            ]
+          },
+          {
+            "part": "Blueprint",
+            "bestRelic": "Lith R6",
+            "tier": "Lith",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith R6"
+            ]
+          },
+          {
+            "part": "Receiver",
+            "bestRelic": "Neo R6",
+            "tier": "Neo",
+            "rarity": "Rare",
+            "refinement": "Radshare",
             "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
             "allRelics": [
-              "Neo A16"
+              "Neo R6"
+            ]
+          },
+          {
+            "part": "Stock",
+            "bestRelic": "Axi K13",
+            "tier": "Axi",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Apollo, Lua (Disruption)",
+            "allRelics": [
+              "Axi K13"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Reaper Prime",
+        "status": "dropping",
+        "category": "Weapons",
+        "image": "https://cdn.warframestat.us/img/ReaperPrime.png",
+        "setPrice": 34.0,
+        "relics": [
+          "Axi F6",
+          "Lith N27",
+          "Axi N26"
+        ],
+        "parts": [
+          {
+            "part": "Blade",
+            "bestRelic": "Axi F6",
+            "tier": "Axi",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Apollo, Lua (Disruption)",
+            "allRelics": [
+              "Axi F6"
+            ]
+          },
+          {
+            "part": "Blueprint",
+            "bestRelic": "Lith N27",
+            "tier": "Lith",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith N27"
+            ]
+          },
+          {
+            "part": "Handle",
+            "bestRelic": "Axi N26",
+            "tier": "Axi",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Apollo, Lua (Disruption)",
+            "allRelics": [
+              "Axi N26"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Redeemer Prime",
+        "status": "dropping",
+        "category": "Weapons",
+        "image": "https://cdn.warframestat.us/img/RedeemerPrime.png",
+        "setPrice": 46.2,
+        "relics": [
+          "Lith O8",
+          "Axi F6",
+          "Neo R7"
+        ],
+        "parts": [
+          {
+            "part": "Blade",
+            "bestRelic": "Lith O8",
+            "tier": "Lith",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith O8"
+            ]
+          },
+          {
+            "part": "Blueprint",
+            "bestRelic": "Axi F6",
+            "tier": "Axi",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Apollo, Lua (Disruption)",
+            "allRelics": [
+              "Axi F6"
+            ]
+          },
+          {
+            "part": "Handle",
+            "bestRelic": "Neo R7",
+            "tier": "Neo",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo R7"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rhino Prime",
+        "status": "dropping",
+        "category": "Warframes",
+        "image": "https://cdn.warframestat.us/img/RhinoPrime.png",
+        "setPrice": 46.5,
+        "relics": [
+          "Neo R8",
+          "Meso B14",
+          "Meso S24",
+          "Lith G16"
+        ],
+        "parts": [
+          {
+            "part": "Blueprint",
+            "bestRelic": "Neo R8",
+            "tier": "Neo",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo R8"
+            ]
+          },
+          {
+            "part": "Chassis",
+            "bestRelic": "Meso B14",
+            "tier": "Meso",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso B14"
+            ]
+          },
+          {
+            "part": "Neuroptics",
+            "bestRelic": "Meso S24",
+            "tier": "Meso",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso S24"
+            ]
+          },
+          {
+            "part": "Systems",
+            "bestRelic": "Lith G16",
+            "tier": "Lith",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith G16"
             ]
           }
         ]
@@ -2871,10 +3913,10 @@
         "setPrice": 13.8,
         "relics": [
           "Lith S19",
-          "Neo A16",
+          "Meso D10",
           "Axi C13",
           "Meso A12",
-          "Neo V13"
+          "Neo A17"
         ],
         "parts": [
           {
@@ -2890,13 +3932,13 @@
           },
           {
             "part": "Blueprint",
-            "bestRelic": "Neo A16",
-            "tier": "Neo",
+            "bestRelic": "Meso D10",
+            "tier": "Meso",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
-            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
             "allRelics": [
-              "Neo A16"
+              "Meso D10"
             ]
           },
           {
@@ -2909,7 +3951,7 @@
             "allRelics": [
               "Axi C13",
               "Meso A12",
-              "Neo V13"
+              "Neo A17"
             ]
           }
         ]
@@ -2921,30 +3963,35 @@
         "image": "https://cdn.warframestat.us/img/ScindoPrime.png",
         "setPrice": 29.5,
         "relics": [
+          "Axi S22",
           "Axi S8",
+          "Axi N26",
           "Lith C7",
-          "Meso N11"
+          "Meso N11",
+          "Axi A27"
         ],
         "parts": [
           {
             "part": "Blade",
-            "bestRelic": "Axi S8",
+            "bestRelic": "Axi S22",
             "tier": "Axi",
             "rarity": "Rare",
             "refinement": "Radshare",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
+              "Axi S22",
               "Axi S8"
             ]
           },
           {
             "part": "Blueprint",
-            "bestRelic": "Lith C7",
-            "tier": "Lith",
+            "bestRelic": "Axi N26",
+            "tier": "Axi",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
-            "farmNode": "Hepit, Void (Capture)",
+            "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
+              "Axi N26",
               "Lith C7"
             ]
           },
@@ -2956,7 +4003,114 @@
             "refinement": "Intact",
             "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
             "allRelics": [
-              "Meso N11"
+              "Meso N11",
+              "Axi A27"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sicarus Prime",
+        "status": "dropping",
+        "category": "Weapons",
+        "image": "https://cdn.warframestat.us/img/SicarusPrime.png",
+        "setPrice": 54.5,
+        "relics": [
+          "Neo R8",
+          "Lith G16",
+          "Meso S24"
+        ],
+        "parts": [
+          {
+            "part": "Barrel",
+            "bestRelic": "Neo R8",
+            "tier": "Neo",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo R8"
+            ]
+          },
+          {
+            "part": "Blueprint",
+            "bestRelic": "Lith G16",
+            "tier": "Lith",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith G16"
+            ]
+          },
+          {
+            "part": "Receiver",
+            "bestRelic": "Meso S24",
+            "tier": "Meso",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso S24"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Soma Prime",
+        "status": "dropping",
+        "category": "Weapons",
+        "image": "https://cdn.warframestat.us/img/SomaPrime.png",
+        "setPrice": 49.0,
+        "relics": [
+          "Neo L9",
+          "Meso V19",
+          "Neo A26",
+          "Meso S23"
+        ],
+        "parts": [
+          {
+            "part": "Barrel",
+            "bestRelic": "Neo L9",
+            "tier": "Neo",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo L9"
+            ]
+          },
+          {
+            "part": "Blueprint",
+            "bestRelic": "Meso V19",
+            "tier": "Meso",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso V19"
+            ]
+          },
+          {
+            "part": "Receiver",
+            "bestRelic": "Neo A26",
+            "tier": "Neo",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo A26"
+            ]
+          },
+          {
+            "part": "Stock",
+            "bestRelic": "Meso S23",
+            "tier": "Meso",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso S23"
             ]
           }
         ]
@@ -2968,21 +4122,21 @@
         "image": "https://cdn.warframestat.us/img/SteflosPrime.png",
         "setPrice": 34.0,
         "relics": [
-          "Axi S21",
+          "Meso S16",
           "Neo Y2",
-          "Lith A13",
-          "Meso D9"
+          "Axi K13",
+          "Lith V12"
         ],
         "parts": [
           {
             "part": "Barrel",
-            "bestRelic": "Axi S21",
-            "tier": "Axi",
+            "bestRelic": "Meso S16",
+            "tier": "Meso",
             "rarity": "Rare",
             "refinement": "Radshare",
-            "farmNode": "Apollo, Lua (Disruption)",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
             "allRelics": [
-              "Axi S21"
+              "Meso S16"
             ]
           },
           {
@@ -2998,24 +4152,24 @@
           },
           {
             "part": "Receiver",
-            "bestRelic": "Lith A13",
-            "tier": "Lith",
+            "bestRelic": "Axi K13",
+            "tier": "Axi",
             "rarity": "Common",
             "refinement": "Intact",
-            "farmNode": "Hepit, Void (Capture)",
+            "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Lith A13"
+              "Axi K13"
             ]
           },
           {
             "part": "Stock",
-            "bestRelic": "Meso D9",
-            "tier": "Meso",
+            "bestRelic": "Lith V12",
+            "tier": "Lith",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
-            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Meso D9"
+              "Lith V12"
             ]
           }
         ]
@@ -3027,23 +4181,24 @@
         "image": "https://cdn.warframestat.us/img/StyanaxPrime.png",
         "setPrice": 30.0,
         "relics": [
-          "Axi A21",
-          "Neo V13",
+          "Axi K13",
+          "Lith R6",
           "Meso Y2",
           "Lith S18",
+          "Axi A25",
           "Neo C10"
         ],
         "parts": [
           {
             "part": "Blueprint",
-            "bestRelic": "Axi A21",
+            "bestRelic": "Axi K13",
             "tier": "Axi",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Axi A21",
-              "Neo V13"
+              "Axi K13",
+              "Lith R6"
             ]
           },
           {
@@ -3070,12 +4225,13 @@
           },
           {
             "part": "Systems",
-            "bestRelic": "Neo C10",
-            "tier": "Neo",
+            "bestRelic": "Axi A25",
+            "tier": "Axi",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
-            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
+              "Axi A25",
               "Neo C10"
             ]
           }
@@ -3089,12 +4245,13 @@
         "setPrice": 13.0,
         "relics": [
           "Lith S18",
-          "Neo V13",
-          "Lith G14",
-          "Neo C11",
+          "Lith V12",
+          "Meso V20",
+          "Meso V18",
+          "Axi A25",
           "Neo C7",
-          "Axi A21",
-          "Axi C12"
+          "Axi C12",
+          "Axi C14"
         ],
         "parts": [
           {
@@ -3105,43 +4262,44 @@
             "refinement": "Flawless/Rad",
             "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Lith S18"
+              "Lith S18",
+              "Lith V12"
             ]
           },
           {
             "part": "Blueprint",
-            "bestRelic": "Neo V13",
-            "tier": "Neo",
-            "rarity": "Rare",
-            "refinement": "Radshare",
-            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "bestRelic": "Meso V20",
+            "tier": "Meso",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
             "allRelics": [
-              "Neo V13"
+              "Meso V20",
+              "Meso V18"
             ]
           },
           {
             "part": "Receiver",
-            "bestRelic": "Lith G14",
-            "tier": "Lith",
+            "bestRelic": "Axi A25",
+            "tier": "Axi",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
-            "farmNode": "Hepit, Void (Capture)",
+            "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Lith G14",
-              "Neo C11",
+              "Axi A25",
               "Neo C7"
             ]
           },
           {
             "part": "Stock",
-            "bestRelic": "Axi A21",
+            "bestRelic": "Axi C12",
             "tier": "Axi",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Axi A21",
-              "Axi C12"
+              "Axi C12",
+              "Axi C14"
             ]
           }
         ]
@@ -3206,15 +4364,122 @@
         ]
       },
       {
+        "name": "Vasto Prime",
+        "status": "dropping",
+        "category": "Weapons",
+        "image": "https://cdn.warframestat.us/img/VastoPrime.png",
+        "setPrice": 24.5,
+        "relics": [
+          "Neo D11",
+          "Axi S22",
+          "Axi N26"
+        ],
+        "parts": [
+          {
+            "part": "Barrel",
+            "bestRelic": "Neo D11",
+            "tier": "Neo",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo D11"
+            ]
+          },
+          {
+            "part": "Blueprint",
+            "bestRelic": "Axi S22",
+            "tier": "Axi",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Apollo, Lua (Disruption)",
+            "allRelics": [
+              "Axi S22"
+            ]
+          },
+          {
+            "part": "Receiver",
+            "bestRelic": "Axi N26",
+            "tier": "Axi",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Apollo, Lua (Disruption)",
+            "allRelics": [
+              "Axi N26"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vectis Prime",
+        "status": "dropping",
+        "category": "Weapons",
+        "image": "https://cdn.warframestat.us/img/VectisPrime.png",
+        "setPrice": 110.0,
+        "relics": [
+          "Axi B13",
+          "Lith M12",
+          "Lith V20",
+          "Meso V19"
+        ],
+        "parts": [
+          {
+            "part": "Barrel",
+            "bestRelic": "Axi B13",
+            "tier": "Axi",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Apollo, Lua (Disruption)",
+            "allRelics": [
+              "Axi B13"
+            ]
+          },
+          {
+            "part": "Blueprint",
+            "bestRelic": "Lith M12",
+            "tier": "Lith",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith M12"
+            ]
+          },
+          {
+            "part": "Receiver",
+            "bestRelic": "Lith V20",
+            "tier": "Lith",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith V20"
+            ]
+          },
+          {
+            "part": "Stock",
+            "bestRelic": "Meso V19",
+            "tier": "Meso",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso V19"
+            ]
+          }
+        ]
+      },
+      {
         "name": "Venato Prime",
         "status": "dropping",
         "category": "Weapons",
         "image": "https://cdn.warframestat.us/img/VenatoPrime.png",
-        "setPrice": 10.0,
+        "setPrice": 11.0,
         "relics": [
           "Meso V13",
+          "Meso S16",
           "Neo K10",
-          "Axi A22",
+          "Axi A25",
           "Neo Y2"
         ],
         "parts": [
@@ -3231,24 +4496,25 @@
           },
           {
             "part": "Blueprint",
-            "bestRelic": "Neo K10",
-            "tier": "Neo",
+            "bestRelic": "Meso S16",
+            "tier": "Meso",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
-            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
             "allRelics": [
+              "Meso S16",
               "Neo K10"
             ]
           },
           {
             "part": "Handle",
-            "bestRelic": "Axi A22",
+            "bestRelic": "Axi A25",
             "tier": "Axi",
             "rarity": "Common",
             "refinement": "Intact",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Axi A22",
+              "Axi A25",
               "Neo Y2"
             ]
           }
@@ -3302,19 +4568,124 @@
         ]
       },
       {
+        "name": "Vitrica Prime",
+        "status": "dropping",
+        "category": "Weapons",
+        "image": "",
+        "setPrice": 120.0,
+        "relics": [
+          "Neo C12",
+          "Axi A24",
+          "Meso V20"
+        ],
+        "parts": [
+          {
+            "part": "Blade",
+            "bestRelic": "Neo C12",
+            "tier": "Neo",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Ukko, Void (Capture) / Ur, Uranus (Disruption)",
+            "allRelics": [
+              "Neo C12"
+            ]
+          },
+          {
+            "part": "Blueprint",
+            "bestRelic": "Axi A24",
+            "tier": "Axi",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Apollo, Lua (Disruption)",
+            "allRelics": [
+              "Axi A24"
+            ]
+          },
+          {
+            "part": "Handle",
+            "bestRelic": "Meso V20",
+            "tier": "Meso",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso V20"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Volt Prime",
+        "status": "dropping",
+        "category": "Warframes",
+        "image": "https://cdn.warframestat.us/img/VoltPrime.png",
+        "setPrice": 49.0,
+        "relics": [
+          "Lith V20",
+          "Axi N26",
+          "Meso V19",
+          "Lith M11"
+        ],
+        "parts": [
+          {
+            "part": "Blueprint",
+            "bestRelic": "Lith V20",
+            "tier": "Lith",
+            "rarity": "Common",
+            "refinement": "Intact",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith V20"
+            ]
+          },
+          {
+            "part": "Chassis",
+            "bestRelic": "Axi N26",
+            "tier": "Axi",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Apollo, Lua (Disruption)",
+            "allRelics": [
+              "Axi N26"
+            ]
+          },
+          {
+            "part": "Neuroptics",
+            "bestRelic": "Meso V19",
+            "tier": "Meso",
+            "rarity": "Rare",
+            "refinement": "Radshare",
+            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "allRelics": [
+              "Meso V19"
+            ]
+          },
+          {
+            "part": "Systems",
+            "bestRelic": "Lith M11",
+            "tier": "Lith",
+            "rarity": "Uncommon",
+            "refinement": "Flawless/Rad",
+            "farmNode": "Hepit, Void (Capture)",
+            "allRelics": [
+              "Lith M11"
+            ]
+          }
+        ]
+      },
+      {
         "name": "Voruna Prime",
         "status": "dropping",
         "category": "Warframes",
         "image": "https://cdn.warframestat.us/img/VorunaPrime.png",
-        "setPrice": 30.8,
+        "setPrice": 32.0,
         "relics": [
           "Axi V14",
-          "Axi A21",
           "Axi C13",
+          "Meso D10",
           "Meso A12",
-          "Meso D8",
-          "Lith V11",
-          "Meso V17"
+          "Neo R6",
+          "Lith V12"
         ],
         "parts": [
           {
@@ -3330,14 +4701,14 @@
           },
           {
             "part": "Chassis",
-            "bestRelic": "Axi A21",
+            "bestRelic": "Axi C13",
             "tier": "Axi",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
             "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Axi A21",
-              "Axi C13"
+              "Axi C13",
+              "Meso D10"
             ]
           },
           {
@@ -3349,19 +4720,18 @@
             "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
             "allRelics": [
               "Meso A12",
-              "Meso D8"
+              "Neo R6"
             ]
           },
           {
             "part": "Systems",
-            "bestRelic": "Lith V11",
+            "bestRelic": "Lith V12",
             "tier": "Lith",
             "rarity": "Rare",
             "refinement": "Radshare",
             "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Lith V11",
-              "Meso V17"
+              "Lith V12"
             ]
           }
         ]
@@ -3371,38 +4741,36 @@
         "status": "dropping",
         "category": "Warframes",
         "image": "https://cdn.warframestat.us/img/YareliPrime.png",
-        "setPrice": 24.2,
+        "setPrice": 24.0,
         "relics": [
-          "Lith C15",
-          "Meso D8",
+          "Lith P10",
+          "Axi A24",
           "Meso K9",
-          "Neo A16",
           "Meso Y2",
           "Neo Y2"
         ],
         "parts": [
           {
             "part": "Blueprint",
-            "bestRelic": "Lith C15",
+            "bestRelic": "Lith P10",
             "tier": "Lith",
             "rarity": "Uncommon",
             "refinement": "Flawless/Rad",
             "farmNode": "Hepit, Void (Capture)",
             "allRelics": [
-              "Lith C15",
-              "Meso D8"
+              "Lith P10"
             ]
           },
           {
             "part": "Chassis",
-            "bestRelic": "Meso K9",
-            "tier": "Meso",
+            "bestRelic": "Axi A24",
+            "tier": "Axi",
             "rarity": "Common",
             "refinement": "Intact",
-            "farmNode": "Ukko, Void (Capture) / Olympus, Mars (Disruption)",
+            "farmNode": "Apollo, Lua (Disruption)",
             "allRelics": [
-              "Meso K9",
-              "Neo A16"
+              "Axi A24",
+              "Meso K9"
             ]
           },
           {
