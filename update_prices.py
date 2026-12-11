@@ -905,7 +905,20 @@ PLEDGE_SYNDICATES = {
     "RedVeilSyndicate": "Red Veil",
     "NewLokaSyndicate": "New Loka",
 }
-
+HUB_SYNDICATES = {
+    "CetusSyndicate": "Ostrons",
+    "QuillsSyndicate": "The Quills",
+    "SolarisSyndicate": "Solaris United",
+    "VentKidsSyndicate": "Ventkids",
+    "VoxSyndicate": "Vox Solaris",
+    "EntratiSyndicate": "Entrati",
+    "NecraloidSyndicate": "Necraloid",
+    "ZarimanSyndicate": "The Holdfasts",
+    "EntratiLabSyndicate": "Cavia",
+    "HexSyndicate": "The Hex",
+    "LibrarySyndicate": "Cephalon Simaris",
+    "TauFornaxSyndicate": "Fornax Alliance",
+}
 
 def fetch_wfm_slug_map():
     v2 = fetch_json("https://api.warframe.market/v2/items", delay=0.5)
@@ -943,29 +956,36 @@ def get_all_syndicate_items():
         print("Warning: Dynamic syndicate load failed, falling back to hardcoded list.")
         return SYNDICATE_ITEMS
 
-    # Keep all hardcoded Hub items so nothing is lost
+    # Keep hardcoded Hub items first as a verified baseline
     items = [row for row in SYNDICATE_ITEMS if row[1] == "Hub"]
     seen = {(row[0], row[3]) for row in items}
 
-    # Auto-discover every tradeable mod across all 6 Pledge syndicates
-    for syn_key, syn_name in PLEDGE_SYNDICATES.items():
-        for offer in syndicates_raw.get(syn_key, {}).get("favours", []):
-            store_item = offer.get("storeItem", "")
-            if not store_item:
-                continue
-            normal_path = store_item.replace("/Lotus/StoreItems/", "/Lotus/", 1)
-            obj = upgrades_raw.get(normal_path)
-            if not obj:
-                continue
-            name_key = obj.get("name", "")
-            item_name = dict_en.get(name_key, name_key).strip()
-            slug = wfm_slugs.get(item_name.lower())
-            if not slug:
-                continue
-            cost = offer.get("standingCost") or 25000
-            if (syn_name, slug) not in seen:
-                seen.add((syn_name, slug))
-                items.append((syn_name, "Pledge", item_name, slug, cost))
+    syndicate_groups = [
+        (PLEDGE_SYNDICATES, "Pledge"),
+        (HUB_SYNDICATES, "Hub"),
+    ]
+
+    for syn_map, category in syndicate_groups:
+        for syn_key, syn_name in syn_map.items():
+            for offer in syndicates_raw.get(syn_key, {}).get("favours", []):
+                store_item = offer.get("storeItem", "")
+                if not store_item:
+                    continue
+                normal_path = store_item.replace("/Lotus/StoreItems/", "/Lotus/", 1)
+                obj = upgrades_raw.get(normal_path)
+                if not obj:
+                    continue
+                name_key = obj.get("name", "")
+                item_name = dict_en.get(name_key, name_key).strip()
+                slug = wfm_slugs.get(item_name.lower())
+                if not slug:
+                    continue
+                cost = offer.get("standingCost") or offer.get("cost") or (25000 if category == "Pledge" else 0)
+                if cost <= 0:
+                    continue
+                if (syn_name, slug) not in seen:
+                    seen.add((syn_name, slug))
+                    items.append((syn_name, category, item_name, slug, cost))
 
     print(f"Loaded {len(items)} total syndicate items for scanning.")
     return items
