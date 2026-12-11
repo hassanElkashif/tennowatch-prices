@@ -908,14 +908,28 @@ PLEDGE_SYNDICATES = {
 
 
 def fetch_wfm_slug_map():
-    data = fetch_json("https://api.warframe.market/v1/items", delay=0.5)
-    if not data or "payload" not in data:
-        return {}
-    return {
-        item["item_name"].strip().lower(): item["url_name"]
-        for item in data["payload"].get("items", [])
-        if item.get("item_name") and item.get("url_name")
-    }
+    v2 = fetch_json("https://api.warframe.market/v2/items", delay=0.5)
+    if v2 and isinstance(v2.get("data"), list):
+        slug_map = {}
+        for item in v2["data"]:
+            slug = item.get("slug")
+            name = (item.get("i18n") or {}).get("en", {}).get("name")
+            if name and slug:
+                slug_map[name.strip().lower()] = slug
+        if slug_map:
+            print(f"Loaded {len(slug_map)} items from WFM v2.")
+            return slug_map
+
+    v1 = fetch_json("https://api.warframe.market/v1/items", delay=0.5)
+    if v1 and "payload" in v1:
+        return {
+            item["item_name"].strip().lower(): item["url_name"]
+            for item in v1["payload"].get("items", [])
+            if item.get("item_name") and item.get("url_name")
+        }
+
+    print("Warning: Failed to load WFM item list from both v2 and v1.")
+    return {}
 
 
 def get_all_syndicate_items():
