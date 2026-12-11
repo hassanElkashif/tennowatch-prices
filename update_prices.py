@@ -956,34 +956,6 @@ def get_all_syndicate_items():
     print(f"Loaded {len(items)} total syndicate items for scanning.")
     return items
 
-    fixed = []
-    seen_pledge = set()
-
-    for row in syndicate_items:
-        if row.get("category") != "Pledge":
-            fixed.append(row)
-            continue
-
-        key = row.get("itemName", "").strip().lower()
-        real_syns = real_map.get(key)
-        if not real_syns:
-            print(f"Unmatched Pledge item (kept as-is): {row.get('itemName')}")
-            fixed.append(row)
-            continue
-
-        if key in seen_pledge:
-            continue
-        seen_pledge.add(key)
-
-        for syn_name in real_syns:
-            new_row = dict(row)
-            new_row["syndicate"] = syn_name
-            fixed.append(new_row)
-
-    fixed.sort(key=lambda x: x.get("platPer1k", 0), reverse=True)
-    fixed = [row for row in fixed if (row.get("dailyVolume") or 0) >= 1]
-    return fixed
-
 def build_prices_json():
     syndicate_rows = []
     for syndicate, category, name, slug, cost in get_all_syndicate_items():
