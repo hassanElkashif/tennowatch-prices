@@ -20,7 +20,7 @@ WIKI_HEADERS = {
     "Accept": "application/json, text/html",
 }
 
-REQUEST_DELAY = 0.40
+REQUEST_DELAY = 0.45
 
 SYNDICATE_ITEMS = [
     # Pledge Syndicates
@@ -907,33 +907,54 @@ PLEDGE_SYNDICATES = {
 }
 
 
-def fix_pledge_syndicates(syndicate_items):
+def fetch_wfm_slug_map():
+    data = fetch_json("https://api.warframe.market/v1/items", delay=0.5)
+    if not data or "payload" not in data:
+        return {}
+    return {
+        item["item_name"].strip().lower(): item["url_name"]
+        for item in data["payload"].get("items", [])
+        if item.get("item_name") and item.get("url_name")
+    }
+
+
+def get_all_syndicate_items():
     base = "https://raw.githubusercontent.com/calamity-inc/warframe-public-export-plus/senpai"
     syndicates_raw = fetch_json(f"{base}/ExportSyndicates.json", headers=WIKI_HEADERS, delay=0) or {}
     upgrades_raw = fetch_json(f"{base}/ExportUpgrades.json", headers=WIKI_HEADERS, delay=0) or {}
-    weapons_raw = fetch_json(f"{base}/ExportWeapons.json", headers=WIKI_HEADERS, delay=0) or {}
     dict_en = fetch_json(f"{base}/dict.en.json", headers=WIKI_HEADERS, delay=0) or {}
+    wfm_slugs = fetch_wfm_slug_map()
 
-    if not syndicates_raw or not dict_en:
-        print("Warning: Could not load ExportSyndicates, keeping existing Pledge list.")
-        return syndicate_items
+    if not syndicates_raw or not upgrades_raw or not dict_en or not wfm_slugs:
+        print("Warning: Dynamic syndicate load failed, falling back to hardcoded list.")
+        return SYNDICATE_ITEMS
 
-    real_map = {}
+    # Keep all hardcoded Hub items so nothing is lost
+    items = [row for row in SYNDICATE_ITEMS if row[1] == "Hub"]
+    seen = {(row[0], row[3]) for row in items}
+
+    # Auto-discover every tradeable mod across all 6 Pledge syndicates
     for syn_key, syn_name in PLEDGE_SYNDICATES.items():
         for offer in syndicates_raw.get(syn_key, {}).get("favours", []):
             store_item = offer.get("storeItem", "")
             if not store_item:
                 continue
             normal_path = store_item.replace("/Lotus/StoreItems/", "/Lotus/", 1)
-            obj = upgrades_raw.get(normal_path) or weapons_raw.get(normal_path)
+            obj = upgrades_raw.get(normal_path)
             if not obj:
                 continue
             name_key = obj.get("name", "")
             item_name = dict_en.get(name_key, name_key).strip()
-            if item_name and not item_name.startswith("/"):
-                real_map.setdefault(item_name.lower(), [])
-                if syn_name not in real_map[item_name.lower()]:
-                    real_map[item_name.lower()].append(syn_name)
+            slug = wfm_slugs.get(item_name.lower())
+            if not slug:
+                continue
+            cost = offer.get("standingCost") or 25000
+            if (syn_name, slug) not in seen:
+                seen.add((syn_name, slug))
+                items.append((syn_name, "Pledge", item_name, slug, cost))
+
+    print(f"Loaded {len(items)} total syndicate items for scanning.")
+    return items
 
     fixed = []
     seen_pledge = set()
@@ -965,7 +986,7 @@ def fix_pledge_syndicates(syndicate_items):
 
 def build_prices_json():
     syndicate_rows = []
-    for syndicate, category, name, slug, cost in SYNDICATE_ITEMS:
+    for syndicate, category, name, slug, cost in get_all_syndicate_items():
         data = get_market_data(slug)
         median_price = data["rank0"]
         if median_price <= 0:
@@ -1036,7 +1057,7 @@ def build_prices_json():
     
     output = {
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "syndicates": fix_pledge_syndicates(syndicate_rows),
+        "syndicates": syndicate_rows,
         "vosforPacks": vosfor_rows,
         "shopRolls": shop_rolls,
         "calendar1999": calendar_1999,
