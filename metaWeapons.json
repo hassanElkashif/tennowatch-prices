@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:35:34Z",
+  "generatedAt": "2026-12-18T12:52:44Z",
   "sources": {
     "deUsage": "https://www-static.warframe.com/repos/WarframeUsageData2025.json",
     "wfcd": "WFCD/warframe-items (Primary/Secondary/Melee)",
@@ -83,6 +83,3828 @@
       },
       "overrideNote": "Update 45: Tau release",
       "isNewRelease": true
+    },
+    {
+      "name": "Torid",
+      "slug": "torid",
+      "slot": "Primary",
+      "subclass": "Launcher",
+      "masteryReq": 4,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 11.0993,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.15000001,
+        "critMult": 2,
+        "statusChance": 0.23000002
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Kuva Nukor",
+      "slug": "kuva_nukor",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 13,
+      "flags": {
+        "prime": false,
+        "kuva": true,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 9.8285,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.07,
+        "critMult": 5,
+        "statusChance": 0.5
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Laetum",
+      "slug": "laetum",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 14,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 8.9448,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.22,
+        "critMult": 2.2,
+        "statusChance": 0.22000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Praedos",
+      "slug": "praedos",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 14,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 8.8346,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.2,
+        "critMult": 2,
+        "statusChance": 0.19999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Ocucor",
+      "slug": "ocucor",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 8,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 7.3435,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.16,
+        "critMult": 1.8,
+        "statusChance": 0.24000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Burston Prime",
+      "slug": "burston_prime",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 12,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 6.6093,
+        "wfmDailyVolume": 76,
+        "wfmMedianPrice": 10.0
+      },
+      "stats": {
+        "critChance": 0.18000001,
+        "critMult": 1.8,
+        "statusChance": 0.30000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Epitaph Prime",
+      "slug": "epitaph_prime",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 14,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 6.0788,
+        "wfmDailyVolume": 57,
+        "wfmMedianPrice": 20.0
+      },
+      "stats": {
+        "critChance": 0.039999999,
+        "critMult": 1.8,
+        "statusChance": 0.13999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Dual Toxocyst",
+      "slug": "dual_toxocyst",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 11,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 5.1385,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.050000001,
+        "critMult": 2,
+        "statusChance": 0.37
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Akarius Prime",
+      "slug": "akarius_prime",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 14,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 4.4604,
+        "wfmDailyVolume": 116,
+        "wfmMedianPrice": 88.0
+      },
+      "stats": {
+        "critChance": 0.18000001,
+        "critMult": 2,
+        "statusChance": 0.34000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Okina Prime",
+      "slug": "okina_prime",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 12,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 4.3908,
+        "wfmDailyVolume": 101,
+        "wfmMedianPrice": 45.0
+      },
+      "stats": {
+        "critChance": 0.30000001,
+        "critMult": 2.5999999,
+        "statusChance": 0.24000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Sancti Magistar",
+      "slug": "sancti_magistar",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 8,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 4.2467,
+        "wfmDailyVolume": 38,
+        "wfmMedianPrice": 29.2
+      },
+      "stats": {
+        "critChance": 0.30000001,
+        "critMult": 2,
+        "statusChance": 0.19999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Glaive Prime",
+      "slug": "glaive_prime",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 10,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 3.9975,
+        "wfmDailyVolume": 37,
+        "wfmMedianPrice": 47.5
+      },
+      "stats": {
+        "critChance": 0.22,
+        "critMult": 2,
+        "statusChance": 0.30000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Magistar",
+      "slug": "magistar",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 1,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 3.5603,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.2,
+        "critMult": 2,
+        "statusChance": 0.10000002
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Tenet Cycron",
+      "slug": "tenet_cycron",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 14,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": true,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 3.5242,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.2,
+        "critMult": 1.8,
+        "statusChance": 0.39999998
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Boar Prime",
+      "slug": "boar_prime",
+      "slot": "Primary",
+      "subclass": "Shotgun",
+      "masteryReq": 11,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 3.3732,
+        "wfmDailyVolume": 80,
+        "wfmMedianPrice": 74.2
+      },
+      "stats": {
+        "critChance": 0.15000001,
+        "critMult": 2,
+        "statusChance": 0.11250001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Acceltra Prime",
+      "slug": "acceltra_prime",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 14,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 3.372,
+        "wfmDailyVolume": 80,
+        "wfmMedianPrice": 44.0
+      },
+      "stats": {
+        "critChance": 0.34,
+        "critMult": 3,
+        "statusChance": 0.18000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Cedo Prime",
+      "slug": "cedo_prime",
+      "slot": "Primary",
+      "subclass": "Shotgun",
+      "masteryReq": 15,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 3.2878,
+        "wfmDailyVolume": 95,
+        "wfmMedianPrice": 20.0
+      },
+      "stats": {
+        "critChance": 0.23999999,
+        "critMult": 2.4000001,
+        "statusChance": 0.019999981
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Dual Coda Torxica",
+      "slug": "dual_coda_torxica",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 17,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 3.2823,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.25,
+        "critMult": 2.4000001,
+        "statusChance": 0.27999997
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Furis",
+      "slug": "furis",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 1,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 3.1946,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.050000001,
+        "critMult": 2,
+        "statusChance": 0.12
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Dual Ichor",
+      "slug": "dual_ichor",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 6,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 3.1728,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.25,
+        "critMult": 3,
+        "statusChance": 0.14999998
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Grimoire",
+      "slug": "grimoire",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 10,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 3.0354,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.2,
+        "critMult": 2,
+        "statusChance": 0.25999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Latron Prime",
+      "slug": "latron_prime",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 10,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 2.9127,
+        "wfmDailyVolume": 42,
+        "wfmMedianPrice": 49.0
+      },
+      "stats": {
+        "critChance": 0.22,
+        "critMult": 2.8,
+        "statusChance": 0.25999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Tenet Arca Plasmor",
+      "slug": "tenet_arca_plasmor",
+      "slot": "Primary",
+      "subclass": "Shotgun",
+      "masteryReq": 16,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": true,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 2.8364,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.22,
+        "critMult": 2,
+        "statusChance": 0.34000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Felarx",
+      "slug": "felarx",
+      "slot": "Primary",
+      "subclass": "Shotgun",
+      "masteryReq": 14,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 2.7737,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.2,
+        "critMult": 2,
+        "statusChance": 0.055000007
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Coda Bassocyst",
+      "slug": "coda_bassocyst",
+      "slot": "Primary",
+      "subclass": "Shotgun",
+      "masteryReq": 17,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": true,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 2.6484,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.18000001,
+        "critMult": 2.2,
+        "statusChance": 0.39999998
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Strun Prime",
+      "slug": "strun_prime",
+      "slot": "Primary",
+      "subclass": "Shotgun",
+      "masteryReq": 14,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 2.6027,
+        "wfmDailyVolume": 71,
+        "wfmMedianPrice": 35.0
+      },
+      "stats": {
+        "critChance": 0.23999999,
+        "critMult": 2.2,
+        "statusChance": 0.066666663
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Hate",
+      "slug": "hate",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 8,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 2.4005,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.30000001,
+        "critMult": 2.5,
+        "statusChance": 0.19999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Kuva Ogris",
+      "slug": "kuva_ogris",
+      "slot": "Primary",
+      "subclass": "Launcher",
+      "masteryReq": 15,
+      "flags": {
+        "prime": false,
+        "kuva": true,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 2.3478,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.090000004,
+        "critMult": 2,
+        "statusChance": 0.47000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Xoris",
+      "slug": "xoris",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 4,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 2.1042,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.2,
+        "critMult": 2.4000001,
+        "statusChance": 0.18000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Lex Prime",
+      "slug": "lex_prime",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 8,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 2.0918,
+        "wfmDailyVolume": 39,
+        "wfmMedianPrice": 6.0
+      },
+      "stats": {
+        "critChance": 0.25,
+        "critMult": 2,
+        "statusChance": 0.25
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Phenmor",
+      "slug": "phenmor",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 14,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 2.0827,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.2,
+        "critMult": 2,
+        "statusChance": 0.19999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Tenet Glaxion",
+      "slug": "tenet_glaxion",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 16,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": true,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.8628,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.2,
+        "critMult": 2.2,
+        "statusChance": 0.39999998
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Tenet Envoy",
+      "slug": "tenet_envoy",
+      "slot": "Primary",
+      "subclass": "Launcher",
+      "masteryReq": 16,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": true,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.8185,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.28,
+        "critMult": 2.5999999,
+        "statusChance": 0.24000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Kompressa Prime",
+      "slug": "kompressa_prime",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 13,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.7994,
+        "wfmDailyVolume": 77,
+        "wfmMedianPrice": 10.0
+      },
+      "stats": {
+        "critChance": 0.16,
+        "critMult": 1.8,
+        "statusChance": 0.36000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Pyrana Prime",
+      "slug": "pyrana_prime",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 13,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.7825,
+        "wfmDailyVolume": 16,
+        "wfmMedianPrice": 60.0
+      },
+      "stats": {
+        "critChance": 0.23999999,
+        "critMult": 2.2,
+        "statusChance": 0.036000013
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Nikana Prime",
+      "slug": "nikana_prime",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 12,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.7756,
+        "wfmDailyVolume": 26,
+        "wfmMedianPrice": 40.0
+      },
+      "stats": {
+        "critChance": 0.28,
+        "critMult": 2.4000001,
+        "statusChance": 0.27999997
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Kuva Sobek",
+      "slug": "kuva_sobek",
+      "slot": "Primary",
+      "subclass": "Shotgun",
+      "masteryReq": 15,
+      "flags": {
+        "prime": false,
+        "kuva": true,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.6273,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.20999999,
+        "critMult": 2.3,
+        "statusChance": 0.20999998
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Ignis Wraith",
+      "slug": "ignis_wraith",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 9,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.6224,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.17,
+        "critMult": 2.5,
+        "statusChance": 0.28999996
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Furax Wraith",
+      "slug": "furax_wraith",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 9,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.5712,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.30000001,
+        "critMult": 2.7,
+        "statusChance": 0.14999998
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Bubonico",
+      "slug": "bubonico",
+      "slot": "Primary",
+      "subclass": "Shotgun",
+      "masteryReq": 13,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.5569,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.25,
+        "critMult": 2.3,
+        "statusChance": 0.092857122
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Atomos",
+      "slug": "atomos",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 5,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.5549,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.15000001,
+        "critMult": 1.7,
+        "statusChance": 0.20999998
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Thalys",
+      "slug": "thalys",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 12,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.5284,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.30000001,
+        "critMult": 2.2,
+        "statusChance": 0.24000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Coda Pathocyst",
+      "slug": "coda_pathocyst",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 17,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": true,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.509,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.2,
+        "critMult": 2.3,
+        "statusChance": 0.35000002
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Sampotes",
+      "slug": "sampotes",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 0,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.4858,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.30000001,
+        "critMult": 3,
+        "statusChance": 0.27999997
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Trumna Prime",
+      "slug": "trumna_prime",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 15,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.4735,
+        "wfmDailyVolume": 66,
+        "wfmMedianPrice": 25.0
+      },
+      "stats": {
+        "critChance": 0.23999999,
+        "critMult": 2.4000001,
+        "statusChance": 0.34000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Nataruk",
+      "slug": "nataruk",
+      "slot": "Primary",
+      "subclass": "Bow",
+      "masteryReq": 0,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.4528,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.2,
+        "critMult": 1.8,
+        "statusChance": 0.5
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Tenet Exec",
+      "slug": "tenet_exec",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 16,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": true,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.4519,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.38,
+        "critMult": 2.4000001,
+        "statusChance": 0.22000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Ceramic Dagger",
+      "slug": "ceramic_dagger",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 3,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.4509,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.1,
+        "critMult": 1.5,
+        "statusChance": 0.19999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Sicarus Prime",
+      "slug": "sicarus_prime",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 14,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.441,
+        "wfmDailyVolume": 35,
+        "wfmMedianPrice": 45.0
+      },
+      "stats": {
+        "critChance": 0.25,
+        "critMult": 2,
+        "statusChance": 0.19999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Arca Titron",
+      "slug": "arca_titron",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 10,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.3809,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.23999999,
+        "critMult": 2,
+        "statusChance": 0.38
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Coda Motovore",
+      "slug": "coda_motovore",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 17,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": true,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.3584,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.25,
+        "critMult": 2.3,
+        "statusChance": 0.30000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Coda Hirudo",
+      "slug": "coda_hirudo",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 17,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": true,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.3335,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.34,
+        "critMult": 3.0999999,
+        "statusChance": 0.18000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Vastilok",
+      "slug": "vastilok",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 9,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.3298,
+        "wfmDailyVolume": 10,
+        "wfmMedianPrice": 50.0
+      },
+      "stats": {
+        "critChance": 0.19,
+        "critMult": 1.7,
+        "statusChance": 0.31
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Guandao Prime",
+      "slug": "guandao_prime",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 12,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.3044,
+        "wfmDailyVolume": 29,
+        "wfmMedianPrice": 55.8
+      },
+      "stats": {
+        "critChance": 0.31999999,
+        "critMult": 2.4000001,
+        "statusChance": 0.19999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Coda Mire",
+      "slug": "coda_mire",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 17,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": true,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.3011,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.18000001,
+        "critMult": 2.4000001,
+        "statusChance": 0.39999998
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Soma Prime",
+      "slug": "soma_prime",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 7,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.2552,
+        "wfmDailyVolume": 40,
+        "wfmMedianPrice": 40.0
+      },
+      "stats": {
+        "critChance": 0.30000001,
+        "critMult": 3,
+        "statusChance": 0.10000002
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Paracesis",
+      "slug": "paracesis",
+      "slot": "Melee",
+      "subclass": "Rifle",
+      "masteryReq": 10,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.2533,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.31,
+        "critMult": 2.5999999,
+        "statusChance": 0.22000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Kuva Zarr",
+      "slug": "kuva_zarr",
+      "slot": "Primary",
+      "subclass": "Launcher",
+      "masteryReq": 15,
+      "flags": {
+        "prime": false,
+        "kuva": true,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.2468,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.25,
+        "critMult": 2.5,
+        "statusChance": 0.31
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Prisma Skana",
+      "slug": "prisma_skana",
+      "slot": "Melee",
+      "subclass": "Rifle",
+      "masteryReq": 8,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.207,
+        "wfmDailyVolume": 10,
+        "wfmMedianPrice": 35.0
+      },
+      "stats": {
+        "critChance": 0.28,
+        "critMult": 2.2,
+        "statusChance": 0.15999997
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Prisma Angstrum",
+      "slug": "prisma_angstrum",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 8,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.2022,
+        "wfmDailyVolume": 6,
+        "wfmMedianPrice": 35.0
+      },
+      "stats": {
+        "critChance": 0.18000001,
+        "critMult": 2.2,
+        "statusChance": 0.25999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Bo Prime",
+      "slug": "bo_prime",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 5,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.1899,
+        "wfmDailyVolume": 36,
+        "wfmMedianPrice": 50.0
+      },
+      "stats": {
+        "critChance": 0.23999999,
+        "critMult": 2.5999999,
+        "statusChance": 0.31999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Kuva Bramma",
+      "slug": "kuva_bramma",
+      "slot": "Primary",
+      "subclass": "Bow",
+      "masteryReq": 15,
+      "flags": {
+        "prime": false,
+        "kuva": true,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.1801,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.34999999,
+        "critMult": 2.0999999,
+        "statusChance": 0.20999998
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Kronen Prime",
+      "slug": "kronen_prime",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 13,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.1185,
+        "wfmDailyVolume": 32,
+        "wfmMedianPrice": 100.0
+      },
+      "stats": {
+        "critChance": 0.22,
+        "critMult": 2,
+        "statusChance": 0.34000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Innodem",
+      "slug": "innodem",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 14,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": true
+      },
+      "signals": {
+        "highMrUsagePct": 1.1129,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.22,
+        "critMult": 2,
+        "statusChance": 0.22000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Ax-52",
+      "slug": "ax_52",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 12,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.104,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.25999999,
+        "critMult": 2.4000001,
+        "statusChance": 0.18000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Braton Prime",
+      "slug": "braton_prime",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 8,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.0942,
+        "wfmDailyVolume": 38,
+        "wfmMedianPrice": 5.0
+      },
+      "stats": {
+        "critChance": 0.12,
+        "critMult": 2,
+        "statusChance": 0.25999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Tenet Plinx",
+      "slug": "tenet_plinx",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 6,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": true,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.0878,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.44,
+        "critMult": 3,
+        "statusChance": 0.12
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Tenet Diplos",
+      "slug": "tenet_diplos",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 16,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": true,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.0802,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.36000001,
+        "critMult": 2.2,
+        "statusChance": 0.13999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Fulmin Prime",
+      "slug": "fulmin_prime",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 12,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.0681,
+        "wfmDailyVolume": 44,
+        "wfmMedianPrice": 40.0
+      },
+      "stats": {
+        "critChance": 0.30000001,
+        "critMult": 2.2,
+        "statusChance": 0.22000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Phantasma Prime",
+      "slug": "phantasma_prime",
+      "slot": "Primary",
+      "subclass": "Shotgun",
+      "masteryReq": 14,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.0644,
+        "wfmDailyVolume": 80,
+        "wfmMedianPrice": 64.8
+      },
+      "stats": {
+        "critChance": 0.11,
+        "critMult": 1.9,
+        "statusChance": 0.222
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Shedu",
+      "slug": "shedu",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 13,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.0501,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.25,
+        "critMult": 2.0999999,
+        "statusChance": 0.23000002
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Vesper 77",
+      "slug": "vesper_77",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 14,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.0439,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.23999999,
+        "critMult": 2.5999999,
+        "statusChance": 0.25999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Stropha",
+      "slug": "stropha",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 10,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.0217,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.30000001,
+        "critMult": 2.4000001,
+        "statusChance": 0.13999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Harmony",
+      "slug": "harmony",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 10,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.0213,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.2,
+        "critMult": 2.2,
+        "statusChance": 0.36000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Kuva Tonkor",
+      "slug": "kuva_tonkor",
+      "slot": "Primary",
+      "subclass": "Launcher",
+      "masteryReq": 13,
+      "flags": {
+        "prime": false,
+        "kuva": true,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 1.0204,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.30000001,
+        "critMult": 2.5,
+        "statusChance": 0.17000002
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Boltor Prime",
+      "slug": "boltor_prime",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 13,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.988,
+        "wfmDailyVolume": 36,
+        "wfmMedianPrice": 35.0
+      },
+      "stats": {
+        "critChance": 0.12,
+        "critMult": 2,
+        "statusChance": 0.34000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Coda Caustacyst",
+      "slug": "coda_caustacyst",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 17,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": true,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.9387,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.19,
+        "critMult": 2.3,
+        "statusChance": 0.40999997
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Balla",
+      "slug": "balla",
+      "slot": "Melee",
+      "subclass": "Zaw Component",
+      "masteryReq": 0,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.9374,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0,
+        "critMult": 0,
+        "statusChance": 0
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Kompressa",
+      "slug": "kompressa",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 8,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.9203,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.059999999,
+        "critMult": 1.8,
+        "statusChance": 0.30000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Coda Catabolyst",
+      "slug": "coda_catabolyst",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 17,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": true,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.907,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.11,
+        "critMult": 2.9000001,
+        "statusChance": 0.5
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Coda Sporothrix",
+      "slug": "coda_sporothrix",
+      "slot": "Primary",
+      "subclass": "Sniper",
+      "masteryReq": 17,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": true,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.895,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.050000001,
+        "critMult": 3,
+        "statusChance": 0.55000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Dual Viciss",
+      "slug": "dual_viciss",
+      "slot": "Melee",
+      "subclass": "Rifle",
+      "masteryReq": 14,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.8942,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.23,
+        "critMult": 2.0999999,
+        "statusChance": 0.28999996
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Falcor",
+      "slug": "falcor",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 8,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.8938,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.12,
+        "critMult": 1.6,
+        "statusChance": 0.34000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Orthos Prime",
+      "slug": "orthos_prime",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 12,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.8912,
+        "wfmDailyVolume": 26,
+        "wfmMedianPrice": 9.0
+      },
+      "stats": {
+        "critChance": 0.23999999,
+        "critMult": 2.2,
+        "statusChance": 0.36000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Rubico Prime",
+      "slug": "rubico_prime",
+      "slot": "Primary",
+      "subclass": "Sniper",
+      "masteryReq": 12,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.8803,
+        "wfmDailyVolume": 32,
+        "wfmMedianPrice": 45.0
+      },
+      "stats": {
+        "critChance": 0.38,
+        "critMult": 3,
+        "statusChance": 0.15999997
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Syam",
+      "slug": "syam",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 0,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.8645,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.22,
+        "critMult": 2,
+        "statusChance": 0.34000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Scyotid",
+      "slug": "scyotid",
+      "slot": "Secondary",
+      "subclass": "Throwing",
+      "masteryReq": 12,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.856,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.23999999,
+        "critMult": 2.4000001,
+        "statusChance": 0.18000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Epitaph",
+      "slug": "epitaph",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 8,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.8309,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.02,
+        "critMult": 1.2,
+        "statusChance": 0.040000021
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Knell Prime",
+      "slug": "knell_prime",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 14,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.8201,
+        "wfmDailyVolume": 23,
+        "wfmMedianPrice": 40.0
+      },
+      "stats": {
+        "critChance": 0.40000001,
+        "critMult": 2,
+        "statusChance": 0.10000002
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Nami Solo",
+      "slug": "nami_solo",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 6,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.7842,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.15000001,
+        "critMult": 2,
+        "statusChance": 0.25
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Kuva Kohm",
+      "slug": "kuva_kohm",
+      "slot": "Primary",
+      "subclass": "Shotgun",
+      "masteryReq": 13,
+      "flags": {
+        "prime": false,
+        "kuva": true,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.7788,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.19,
+        "critMult": 2.3,
+        "statusChance": 0.10000002
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Coda Synapse",
+      "slug": "coda_synapse",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 17,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": true,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.769,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.40000001,
+        "critMult": 2.7,
+        "statusChance": 0.14999998
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Onos",
+      "slug": "onos",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 14,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": true
+      },
+      "signals": {
+        "highMrUsagePct": 0.7556,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.25999999,
+        "critMult": 2.4000001,
+        "statusChance": 0.22000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Dual Keres Prime",
+      "slug": "dual_keres_prime",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 14,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.7471,
+        "wfmDailyVolume": 18,
+        "wfmMedianPrice": 60.0
+      },
+      "stats": {
+        "critChance": 0.31999999,
+        "critMult": 2.5999999,
+        "statusChance": 0.24000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Cedo",
+      "slug": "cedo",
+      "slot": "Primary",
+      "subclass": "Shotgun",
+      "masteryReq": 8,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.7344,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.2,
+        "critMult": 2.4000001,
+        "statusChance": 0.0033333302
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Coda Tysis",
+      "slug": "coda_tysis",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 17,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": true,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.7328,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.13,
+        "critMult": 2,
+        "statusChance": 0.5
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Prisma Ohma",
+      "slug": "prisma_ohma",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 12,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.7267,
+        "wfmDailyVolume": 5,
+        "wfmMedianPrice": 48.0
+      },
+      "stats": {
+        "critChance": 0.30000001,
+        "critMult": 2.2,
+        "statusChance": 0.19999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Skana Prime",
+      "slug": "skana_prime",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 12,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.7034,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.25999999,
+        "critMult": 2.5999999,
+        "statusChance": 0.25999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Coda Hema",
+      "slug": "coda_hema",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 17,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": true,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.7031,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.2,
+        "critMult": 2.3,
+        "statusChance": 0.30000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Gotva Prime",
+      "slug": "gotva_prime",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 14,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.703,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.23,
+        "critMult": 2.5,
+        "statusChance": 0.26999998
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Plague Kripath",
+      "slug": "plague_kripath",
+      "slot": "Melee",
+      "subclass": "Zaw Component",
+      "masteryReq": 0,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.6797,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0,
+        "critMult": 0,
+        "statusChance": 0
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Synoid Gammacor",
+      "slug": "synoid_gammacor",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 7,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.6673,
+        "wfmDailyVolume": 16,
+        "wfmMedianPrice": 27.2
+      },
+      "stats": {
+        "critChance": 0.2,
+        "critMult": 2,
+        "statusChance": 0.27999997
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Zylok Prime",
+      "slug": "zylok_prime",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 13,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.6618,
+        "wfmDailyVolume": 24,
+        "wfmMedianPrice": 24.5
+      },
+      "stats": {
+        "critChance": 0.12,
+        "critMult": 2.4000001,
+        "statusChance": 0.36000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Kuva Hek",
+      "slug": "kuva_hek",
+      "slot": "Primary",
+      "subclass": "Shotgun",
+      "masteryReq": 15,
+      "flags": {
+        "prime": false,
+        "kuva": true,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.6565,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.23,
+        "critMult": 2.0999999,
+        "statusChance": 0.13285714
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Sepfahn",
+      "slug": "sepfahn",
+      "slot": "Melee",
+      "subclass": "Zaw Component",
+      "masteryReq": 0,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.6441,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0,
+        "critMult": 0,
+        "statusChance": 0
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Redeemer Prime",
+      "slug": "redeemer_prime",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 10,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.6343,
+        "wfmDailyVolume": 35,
+        "wfmMedianPrice": 40.0
+      },
+      "stats": {
+        "critChance": 0.23999999,
+        "critMult": 2.2,
+        "statusChance": 0.30000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Amanata",
+      "slug": "amanata",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 2,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.6326,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.23999999,
+        "critMult": 2,
+        "statusChance": 0.24000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Paris Prime",
+      "slug": "paris_prime",
+      "slot": "Primary",
+      "subclass": "Bow",
+      "masteryReq": 8,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.6228,
+        "wfmDailyVolume": 22,
+        "wfmMedianPrice": 8.0
+      },
+      "stats": {
+        "critChance": 0.44999999,
+        "critMult": 2,
+        "statusChance": 0.19999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Sybaris Prime",
+      "slug": "sybaris_prime",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 12,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.6221,
+        "wfmDailyVolume": 20,
+        "wfmMedianPrice": 70.0
+      },
+      "stats": {
+        "critChance": 0.30000001,
+        "critMult": 2,
+        "statusChance": 0.25
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Sagek Prime",
+      "slug": "sagek_prime",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 14,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.6195,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.30000001,
+        "critMult": 2.2,
+        "statusChance": 0.0099999905
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Coda Pox",
+      "slug": "coda_pox",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 17,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": true,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.6115,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.1,
+        "critMult": 2.2,
+        "statusChance": 0.44999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Velox Prime",
+      "slug": "velox_prime",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 13,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.6081,
+        "wfmDailyVolume": 22,
+        "wfmMedianPrice": 15.0
+      },
+      "stats": {
+        "critChance": 0.14,
+        "critMult": 2,
+        "statusChance": 0.31999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Tenet Detron",
+      "slug": "tenet_detron",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 16,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": true,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.5949,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.18000001,
+        "critMult": 2,
+        "statusChance": 0.10000002
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Gram Prime",
+      "slug": "gram_prime",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 14,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.5893,
+        "wfmDailyVolume": 18,
+        "wfmMedianPrice": 36.0
+      },
+      "stats": {
+        "critChance": 0.31999999,
+        "critMult": 2.5999999,
+        "statusChance": 0.31999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Vinquibus",
+      "slug": "vinquibus",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 14,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.5868,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.40000001,
+        "critMult": 3.2,
+        "statusChance": 0.19999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Kuva Brakk",
+      "slug": "kuva_brakk",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 13,
+      "flags": {
+        "prime": false,
+        "kuva": true,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.5842,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.28999999,
+        "critMult": 2,
+        "statusChance": 0.111
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Sun & Moon",
+      "slug": "sun_moon",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 0,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.5788,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.2,
+        "critMult": 2.4000001,
+        "statusChance": 0.22000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Lato Vandal",
+      "slug": "lato_vandal",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 7,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.568,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.25999999,
+        "critMult": 2.4000001,
+        "statusChance": 0.10000002
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Reconifex",
+      "slug": "reconifex",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 14,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.5671,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.28,
+        "critMult": 2.8,
+        "statusChance": 0.15999997
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Vasto Prime",
+      "slug": "vasto_prime",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 10,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.5549,
+        "wfmDailyVolume": 42,
+        "wfmMedianPrice": 25.0
+      },
+      "stats": {
+        "critChance": 0.22,
+        "critMult": 2.4000001,
+        "statusChance": 0.22000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Kuva Twin Stubbas",
+      "slug": "kuva_twin_stubbas",
+      "slot": "Secondary",
+      "subclass": "Dual Pistols",
+      "masteryReq": 13,
+      "flags": {
+        "prime": false,
+        "kuva": true,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.553,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.23,
+        "critMult": 1.9,
+        "statusChance": 0.31
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Lato Prime",
+      "slug": "lato_prime",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 14,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.5453,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.30000001,
+        "critMult": 2.5999999,
+        "statusChance": 0.19999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Skiajati",
+      "slug": "skiajati",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 11,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.5368,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.19,
+        "critMult": 2.0999999,
+        "statusChance": 0.30000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Amprex",
+      "slug": "amprex",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 10,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.5351,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.31999999,
+        "critMult": 2.2,
+        "statusChance": 0.22000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Dread",
+      "slug": "dread",
+      "slot": "Primary",
+      "subclass": "Bow",
+      "masteryReq": 5,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.5338,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.5,
+        "critMult": 2,
+        "statusChance": 0.19999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Corinth Prime",
+      "slug": "corinth_prime",
+      "slot": "Primary",
+      "subclass": "Shotgun",
+      "masteryReq": 14,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.5336,
+        "wfmDailyVolume": 22,
+        "wfmMedianPrice": 71.8
+      },
+      "stats": {
+        "critChance": 0.30000001,
+        "critMult": 2.8,
+        "statusChance": 0.090000033
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Despair",
+      "slug": "despair",
+      "slot": "Secondary",
+      "subclass": "Throwing",
+      "masteryReq": 4,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.5317,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.16,
+        "critMult": 1.6,
+        "statusChance": 0.15999997
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Riot-848",
+      "slug": "riot_848",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 14,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.5303,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.25999999,
+        "critMult": 2.2,
+        "statusChance": 0.25999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Kuva Chakkhurr",
+      "slug": "kuva_chakkhurr",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 15,
+      "flags": {
+        "prime": false,
+        "kuva": true,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.529,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.5,
+        "critMult": 2.3,
+        "statusChance": 0.26999998
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Kuva Shildeg",
+      "slug": "kuva_shildeg",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 13,
+      "flags": {
+        "prime": false,
+        "kuva": true,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.5122,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.31,
+        "critMult": 2.7,
+        "statusChance": 0.26999998
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Dokrahm",
+      "slug": "dokrahm",
+      "slot": "Melee",
+      "subclass": "Zaw Component",
+      "masteryReq": 0,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.5081,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0,
+        "critMult": 0,
+        "statusChance": 0
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Venka Prime",
+      "slug": "venka_prime",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 14,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.5047,
+        "wfmDailyVolume": 24,
+        "wfmMedianPrice": 58.0
+      },
+      "stats": {
+        "critChance": 0.31999999,
+        "critMult": 2.5999999,
+        "statusChance": 0.24000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Rauta",
+      "slug": "rauta",
+      "slot": "Primary",
+      "subclass": "Shotgun",
+      "masteryReq": 8,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.5024,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.059999999,
+        "critMult": 2,
+        "statusChance": 0.12
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Quassus Prime",
+      "slug": "quassus_prime",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 13,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.4946,
+        "wfmDailyVolume": 35,
+        "wfmMedianPrice": 30.0
+      },
+      "stats": {
+        "critChance": 0.34999999,
+        "critMult": 2.5,
+        "statusChance": 0.18000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Rakta Dark Dagger",
+      "slug": "rakta_dark_dagger",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 8,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.4938,
+        "wfmDailyVolume": 26,
+        "wfmMedianPrice": 26.8
+      },
+      "stats": {
+        "critChance": 0.12,
+        "critMult": 1.8,
+        "statusChance": 0.30000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Broken War",
+      "slug": "broken_war",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 10,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.4891,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.34999999,
+        "critMult": 2.2,
+        "statusChance": 0.19999999
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Miter",
+      "slug": "miter",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 6,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.4863,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.050000001,
+        "critMult": 2,
+        "statusChance": 0.5
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Aksomati Prime",
+      "slug": "aksomati_prime",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 12,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.4838,
+        "wfmDailyVolume": 22,
+        "wfmMedianPrice": 80.0
+      },
+      "stats": {
+        "critChance": 0.23999999,
+        "critMult": 3,
+        "statusChance": 0.18000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Akstiletto Prime",
+      "slug": "akstiletto_prime",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 10,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.4831,
+        "wfmDailyVolume": 15,
+        "wfmMedianPrice": 108.0
+      },
+      "stats": {
+        "critChance": 0.15000001,
+        "critMult": 2,
+        "statusChance": 0.30000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Zenith",
+      "slug": "zenith",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 10,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.4667,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.1,
+        "critMult": 2,
+        "statusChance": 0.34000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Reaper Prime",
+      "slug": "reaper_prime",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 10,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.465,
+        "wfmDailyVolume": 24,
+        "wfmMedianPrice": 30.0
+      },
+      "stats": {
+        "critChance": 0.34999999,
+        "critMult": 2.5,
+        "statusChance": 0.25
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Fragor Prime",
+      "slug": "fragor_prime",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 12,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.4506,
+        "wfmDailyVolume": 19,
+        "wfmMedianPrice": 40.0
+      },
+      "stats": {
+        "critChance": 0.40000001,
+        "critMult": 2.5,
+        "statusChance": 0.18000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Stahlta",
+      "slug": "stahlta",
+      "slot": "Primary",
+      "subclass": "Rifle",
+      "masteryReq": 10,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.4484,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.23999999,
+        "critMult": 1.8,
+        "statusChance": 0.22000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Vadarya Prime",
+      "slug": "vadarya_prime",
+      "slot": "Primary",
+      "subclass": "Sniper",
+      "masteryReq": 15,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.4373,
+        "wfmDailyVolume": 70,
+        "wfmMedianPrice": 12.0
+      },
+      "stats": {
+        "critChance": 0.40000001,
+        "critMult": 2.8,
+        "statusChance": 0.18000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Afuris Prime",
+      "slug": "afuris_prime",
+      "slot": "Secondary",
+      "subclass": "Pistol",
+      "masteryReq": 12,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.4316,
+        "wfmDailyVolume": 14,
+        "wfmMedianPrice": 90.0
+      },
+      "stats": {
+        "critChance": 0.16,
+        "critMult": 2,
+        "statusChance": 0.30000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Dual Zoren Prime",
+      "slug": "dual_zoren_prime",
+      "slot": "Melee",
+      "subclass": "Melee",
+      "masteryReq": 13,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.4287,
+        "wfmDailyVolume": 25,
+        "wfmMedianPrice": 25.0
+      },
+      "stats": {
+        "critChance": 0.30000001,
+        "critMult": 3.2,
+        "statusChance": 0.22000003
+      },
+      "overrideNote": null,
+      "isNewRelease": false
+    },
+    {
+      "name": "Vectis Prime",
+      "slug": "vectis_prime",
+      "slot": "Primary",
+      "subclass": "Sniper",
+      "masteryReq": 14,
+      "flags": {
+        "prime": true,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": 0.4236,
+        "wfmDailyVolume": 25,
+        "wfmMedianPrice": 88.0
+      },
+      "stats": {
+        "critChance": 0.30000001,
+        "critMult": 2,
+        "statusChance": 0.30000001
+      },
+      "overrideNote": null,
+      "isNewRelease": false
     }
   ]
 }
