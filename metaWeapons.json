@@ -1,0 +1,88 @@
+{
+  "generatedAt": "2026-12-18T12:35:34Z",
+  "sources": {
+    "deUsage": "https://www-static.warframe.com/repos/WarframeUsageData2025.json",
+    "wfcd": "WFCD/warframe-items (Primary/Secondary/Melee)",
+    "wfm": "warframe.market daily volume & median price"
+  },
+  "weapons": [
+    {
+      "name": "Vondar",
+      "slug": "vondar",
+      "slot": "Primary",
+      "subclass": "Shotgun",
+      "masteryReq": 14,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": null,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.27000001,
+        "critMult": 2.3,
+        "statusChance": 0.11000001
+      },
+      "overrideNote": "Update 45: Tau release",
+      "isNewRelease": true
+    },
+    {
+      "name": "Rain & Shine",
+      "slug": "rain_shine",
+      "slot": "Melee",
+      "subclass": "Rifle",
+      "masteryReq": 14,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": null,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.27000001,
+        "critMult": 2.5,
+        "statusChance": 0.25999999
+      },
+      "overrideNote": "Update 45: Tau release",
+      "isNewRelease": true
+    },
+    {
+      "name": "Dabormu",
+      "slug": "dabormu",
+      "slot": "Melee",
+      "subclass": "Rifle",
+      "masteryReq": 14,
+      "flags": {
+        "prime": false,
+        "kuva": false,
+        "tenet": false,
+        "coda": false,
+        "incarnon": false
+      },
+      "signals": {
+        "highMrUsagePct": null,
+        "wfmDailyVolume": null,
+        "wfmMedianPrice": null
+      },
+      "stats": {
+        "critChance": 0.18000001,
+        "critMult": 2.7,
+        "statusChance": 0.24000001
+      },
+      "overrideNote": "Update 45: Tau release",
+      "isNewRelease": true
+    }
+  ]
+}
