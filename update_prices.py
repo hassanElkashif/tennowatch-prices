@@ -1330,13 +1330,6 @@ def _load_wfcd_weapons():
                 "masteryReq": item.get("masteryReq", 0),
                 "flags": flags,
                 "stats": {
-                    "critChance": round(item["criticalChance"] * 100, 1) if isinstance(item.get("criticalChance"), (int, float)) else None,
-                    "critMult": round(item["criticalMultiplier"], 2) if isinstance(item.get("criticalMultiplier"), (int, float)) else None,
-                    "statusChance": round(item["procChance"] * 100, 1) if isinstance(item.get("procChance"), (int, float)) else None,
-                },
-            }
-
-                "stats": {
                     "critChance": item.get("criticalChance"),
                     "critMult": item.get("criticalMultiplier"),
                     "statusChance": item.get("procChance"),
