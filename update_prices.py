@@ -1106,48 +1106,130 @@ def _is_high_mr_key(key):
     return digits.isdigit() and int(digits) >= 25
 
 
-def _parse_de_usage(raw):
-    usage = {}
-    if not isinstance(raw, dict):
-        print(f"[meta] Unexpected DE JSON type: {type(raw)}")
-        return usage
+SKIP_CATEGORIES = {
+    "warframe", "warframes", "archwing", "archwings",
+    "companion", "companions", "sentinel", "sentinels",
+    "pet", "pets", "amp", "amps", "necramech", "necramechs",
+    "kdrive", "kdrives", "k drive", "operator", "focus",
+}
 
-    def record(slot_label, w_name, val):
-        if not isinstance(val, (int, float)):
+USAGE_KEYS = {"usage", "pct", "percent", "percentage", "value", "rate", "ratio"}
+
+
+def _match_slot(key):
+    kl = str(key).lower().replace("_", " ").strip()
+    if kl in ("primary", "primaries", "primary weapon", "primary weapons"):
+        return "Primary"
+    if kl in ("secondary", "secondaries", "secondary weapon", "secondary weapons"):
+        return "Secondary"
+    if kl in ("melee", "melees", "melee weapon", "melee weapons"):
+        return "Melee"
+    return None
+
+
+def _parse_mr_key(key):
+    s = str(key).strip().upper()
+    if re.fullmatch(r"(?:LR|L|LEGENDARY(?:\s*RANK)?)\s*[-_]?\s*\d+(?:\s*[-–]\s*(?:LR|L)?\s*\d+)?", s):
+        return True
+    m_range = re.fullmatch(r"(?:MR|MASTERY(?:\s*RANK)?\s*)?(\d{1,2})\s*[-–]\s*(\d{1,2})", s)
+    if m_range:
+        return int(m_range.group(1)) >= 25
+    m_lr_range = re.fullmatch(r"(?:MR|MASTERY(?:\s*RANK)?\s*)?(\d{1,2})\s*[-–]\s*(?:LR|L)\s*\d+", s)
+    if m_lr_range:
+        return int(m_lr_range.group(1)) >= 25
+    m_mr = re.fullmatch(r"(?:MR|MASTERY(?:\s*RANK)?)\s*[-_]?\s*(\d+)\+?", s)
+    if m_mr:
+        return int(m_mr.group(1)) >= 25
+    if re.fullmatch(r"\d{1,2}\+?", s):
+        return int(s.rstrip("+")) >= 25
+    return None
+
+
+def _parse_de_usage(raw):
+    high_mr = {}
+    fallback = {}
+
+    def record(target, slot_label, w_name, val):
+        if not w_name or not isinstance(val, (int, float)) or isinstance(val, bool):
+            return
+        if str(w_name).strip().upper() in ("ALL", "TOTAL", "OTHER", "NONE"):
             return
         key = _norm_weapon_name(w_name)
-        bucket = usage.setdefault(key, {"name": str(w_name), "slot": slot_label.capitalize(), "vals": []})
+        if not key:
+            return
+        bucket = target.setdefault(key, {"name": str(w_name), "slot": slot_label, "vals": []})
         bucket["vals"].append(float(val))
 
-    for k, v in raw.items():
-        kl = str(k).lower()
-        if kl in META_SLOTS and isinstance(v, dict):
-            for inner_k, inner_v in v.items():
-                if _is_high_mr_key(inner_k) and isinstance(inner_v, dict):
-                    for w_name, pct in inner_v.items():
-                        record(kl, w_name, pct)
-                elif isinstance(inner_v, dict):
-                    for mr_k, pct in inner_v.items():
-                        if _is_high_mr_key(mr_k):
-                            record(kl, inner_k, pct)
-                elif isinstance(inner_v, (int, float)):
-                    record(kl, inner_k, inner_v)
-        elif _is_high_mr_key(k) and isinstance(v, dict):
-            for slot_k, weapons in v.items():
-                if str(slot_k).lower() in META_SLOTS and isinstance(weapons, dict):
-                    for w_name, pct in weapons.items():
-                        record(slot_k, w_name, pct)
+    def walk(node, slot=None, mr_state=None, weapon=None):
+        if isinstance(node, dict):
+            for k, v in node.items():
+                if mr_state is False:
+                    continue
+                kl = str(k).lower().replace("_", " ").strip()
+                if kl in SKIP_CATEGORIES:
+                    continue
+                detected_slot = _match_slot(k)
+                detected_mr = _parse_mr_key(k)
+                next_slot = detected_slot if detected_slot else slot
+                next_mr = detected_mr if detected_mr is not None else mr_state
 
-    if not usage:
-        print(f"[meta] 0 DE entries parsed. Top-level keys: {list(raw.keys())[:10]}")
+                if isinstance(v, (int, float)) and not isinstance(v, bool):
+                    if not next_slot or detected_slot is not None:
+                        continue
+                    if detected_mr is not None:
+                        if weapon and detected_mr is True:
+                            record(high_mr, next_slot, weapon, v)
+                    elif weapon and kl not in USAGE_KEYS:
+                        continue
+                    else:
+                        target_name = weapon if weapon else k
+                        if next_mr is True:
+                            record(high_mr, next_slot, target_name, v)
+                        elif next_mr is None:
+                            record(fallback, next_slot, target_name, v)
+                elif isinstance(v, (dict, list)):
+                    if detected_slot is not None or detected_mr is not None or kl in ("all", "total", "pc", "ps", "xbox", "switch", "ios"):
+                        next_weapon = None
+                    else:
+                        next_weapon = str(k) if (next_slot and weapon is None) else weapon
+                    walk(v, slot=next_slot, mr_state=next_mr, weapon=next_weapon)
+        elif isinstance(node, list) and slot and mr_state is not False:
+            target = high_mr if mr_state is True else fallback
+            for entry in node:
+                if not isinstance(entry, dict):
+                    continue
+                name = entry.get("name") or entry.get("weapon") or entry.get("item")
+                val = None
+                for vk in USAGE_KEYS:
+                    if isinstance(entry.get(vk), (int, float)) and not isinstance(entry.get(vk), bool):
+                        val = entry[vk]
+                        break
+                if name and val is not None:
+                    record(target, slot, name, val)
+
+    walk(raw)
+
+    chosen = high_mr if high_mr else fallback
+    mode = "high-MR" if high_mr else "overall (no MR split found)"
+
+    if not chosen:
+        all_node = raw.get("ALL", raw) if isinstance(raw, dict) else raw
+        keys = list(all_node.keys())[:15] if isinstance(all_node, dict) else type(all_node).__name__
+        print(f"[meta] 0 DE entries parsed. ALL keys: {keys}")
+        print(f"[meta] Sample: {json.dumps(all_node)[:600]}")
+        return {}
+
+    max_raw = max(max(b["vals"]) for b in chosen.values() if b["vals"])
+    scale = 100.0 if 0 < max_raw <= 1.0 else 1.0
+    print(f"[meta] Parsed {len(chosen)} DE weapons ({mode}, max_raw={max_raw}, scale={scale})")
 
     return {
         key: {
             "name": entry["name"],
             "slot": entry["slot"],
-            "highMrUsagePct": round(sum(entry["vals"]) / len(entry["vals"]), 4),
+            "highMrUsagePct": round((sum(entry["vals"]) / len(entry["vals"])) * scale, 4),
         }
-        for key, entry in usage.items()
+        for key, entry in chosen.items()
         if entry["vals"]
     }
 
