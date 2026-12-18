@@ -1233,6 +1233,71 @@ def _parse_de_usage(raw):
         if entry["vals"]
     }
 
+MELEE_SUBCLASSES = (
+    "Heavy Blade", "Two-Handed Nikana", "Blade and Whip", "Dual Swords",
+    "Dual Daggers", "Dual Nikana", "Sword and Shield", "Assault Saw",
+    "Glaive", "Gunblade", "Nikana", "Scythe", "Hammer", "Whip",
+    "Polearm", "Staff", "Claws", "Tonfa", "Dagger", "Machete",
+    "Rapier", "Sparring", "Fist", "Nunchaku", "Warfan", "Sword",
+)
+
+
+def _has_aoe(item):
+    desc = str(item.get("description", "")).lower()
+    if any(k in desc for k in ("chain", "chains", "ricochet", "explod", "radial", "aoe", "shockwave", "cluster")):
+        return True
+    for atk in (item.get("attacks") or []):
+        if not isinstance(atk, dict):
+            continue
+        aname = str(atk.get("name", "")).lower()
+        if any(k in aname for k in ("radial", "explosion", "blast", "splash", "aoe")):
+            return True
+        falloff = atk.get("falloff")
+        if isinstance(falloff, dict) and (falloff.get("end") or 0) >= 2.5:
+            return True
+    return False
+
+
+def _clean_subclass(item, slot):
+    raw = str(item.get("type") or "").strip()
+    trigger = str(item.get("trigger") or "").lower()
+    desc = str(item.get("description") or "").lower()
+    text = f"{str(item.get('name', '')).lower()} {desc}"
+
+    if slot == "Melee":
+        if raw.lower() in ("", "melee", "rifle", "shotgun", "pistol", "primary", "secondary"):
+            for sub in MELEE_SUBCLASSES:
+                if sub.lower() in text:
+                    return sub
+            return "Melee"
+        return raw
+
+    if trigger == "held":
+        return "Beam"
+    if raw.lower() in ("", "rifle", "pistol") and _has_aoe(item) and "launcher" in desc:
+        return "Launcher"
+    return raw or slot
+
+
+def _infer_roles(item, slot, subclass, flags):
+    roles = []
+    cc = item.get("criticalChance") or 0
+    cd = item.get("criticalMultiplier") or 0
+    sc = item.get("procChance") or 0
+    aoe = _has_aoe(item)
+
+    if aoe or subclass in ("Beam", "Launcher", "Glaive") or flags.get("incarnon"):
+        roles.append("Ad Clear")
+    if (cc >= 0.28 and cd >= 2.2) or (flags.get("incarnon") and slot != "Melee") or (subclass in ("Sniper", "Gunblade") and cc >= 0.20):
+        roles.append("Boss DPS")
+    if (slot in ("Primary", "Secondary") and sc >= 0.25 and (aoe or subclass == "Beam")) or (slot == "Secondary" and sc >= 0.28 and cc <= 0.22):
+        roles.append("Primer")
+    if slot == "Melee" and (subclass in ("Glaive", "Gunblade", "Scythe", "Hammer", "Heavy Blade", "Nikana") or (cc >= 0.26 and cd >= 2.2)):
+        roles.append("Heavy Attack")
+    if not roles:
+        roles.append("Single Target" if cc >= 0.20 else "General DPS")
+    return roles[:3]
+
 
 def _load_wfcd_weapons():
     catalog = {}
@@ -1249,18 +1314,28 @@ def _load_wfcd_weapons():
                 continue
             nl = name.lower()
             desc = str(item.get("description", "")).lower()
+            flags = {
+                "prime": bool(item.get("isPrime")) or " prime" in nl,
+                "kuva": nl.startswith("kuva "),
+                "tenet": nl.startswith("tenet "),
+                "coda": nl.startswith("coda "),
+                "incarnon": "incarnon" in desc,
+            }
+            subclass = _clean_subclass(item, slot)
             catalog[_norm_weapon_name(name)] = {
                 "name": name,
                 "slot": slot,
-                "subclass": item.get("type") or slot,
+                "subclass": subclass,
+                "roles": _infer_roles(item, slot, subclass, flags),
                 "masteryReq": item.get("masteryReq", 0),
-                "flags": {
-                    "prime": bool(item.get("isPrime")) or " prime" in nl,
-                    "kuva": nl.startswith("kuva "),
-                    "tenet": nl.startswith("tenet "),
-                    "coda": nl.startswith("coda "),
-                    "incarnon": "incarnon" in desc,
+                "flags": flags,
+                "stats": {
+                    "critChance": round(item["criticalChance"] * 100, 1) if isinstance(item.get("criticalChance"), (int, float)) else None,
+                    "critMult": round(item["criticalMultiplier"], 2) if isinstance(item.get("criticalMultiplier"), (int, float)) else None,
+                    "statusChance": round(item["procChance"] * 100, 1) if isinstance(item.get("procChance"), (int, float)) else None,
                 },
+            }
+
                 "stats": {
                     "critChance": item.get("criticalChance"),
                     "critMult": item.get("criticalMultiplier"),
@@ -1297,7 +1372,8 @@ def build_meta_weapons(output_path="metaWeapons.json", limit=150):
             "name": meta["name"],
             "slug": _to_weapon_slug(meta["name"]),
             "slot": meta["slot"],
-            "subclass": meta["subclass"],
+            "subclass": override.get("subclass", meta["subclass"]), 
+            "roles": override.get("roles", meta["roles"]),
             "masteryReq": meta["masteryReq"],
             "flags": flags,
             "signals": {
@@ -1322,7 +1398,8 @@ def build_meta_weapons(output_path="metaWeapons.json", limit=150):
             "name": meta.get("name", ov_name),
             "slug": _to_weapon_slug(ov_name),
             "slot": meta.get("slot", "Unknown"),
-            "subclass": meta.get("subclass", "Unknown"),
+            "subclass": ov.get("subclass", meta.get("subclass", "Unknown")),
+            "roles": ov.get("roles", meta.get("roles", ["General DPS"])),
             "masteryReq": meta.get("masteryReq", 0),
             "flags": flags,
             "signals": {"highMrUsagePct": None, "wfmDailyVolume": None, "wfmMedianPrice": None},
