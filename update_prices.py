@@ -1079,6 +1079,206 @@ def build_prices_json():
         f"{len(shop_rolls['coda'])} Coda rolls, and {len(shop_rolls['tenet'])} Tenet rolls."
     )
 
+DE_USAGE_URL = "https://www-static.warframe.com/repos/WarframeUsageData2025.json"
 
+WEAPON_OVERRIDES = {
+    "Vondar": {"isNewRelease": True, "overrideNote": "Update 45: Tau release"},
+    "Rain & Shine": {"isNewRelease": True, "overrideNote": "Update 45: Tau release"},
+    "Dabormu": {"isNewRelease": True, "overrideNote": "Update 45: Tau release"},
+}
+
+META_SLOTS = ("primary", "secondary", "melee")
+
+
+def _norm_weapon_name(name):
+    return re.sub(r"[^a-z0-9]+", " ", str(name).lower()).strip()
+
+
+def _to_weapon_slug(name):
+    return re.sub(r"[^a-z0-9]+", "_", str(name).lower()).strip("_")
+
+
+def _is_high_mr_key(key):
+    s = str(key).strip().upper()
+    if s.startswith("LR"):
+        return True
+    digits = re.sub(r"[^0-9]", "", s)
+    return digits.isdigit() and int(digits) >= 25
+
+
+def _parse_de_usage(raw):
+    usage = {}
+    if not isinstance(raw, dict):
+        print(f"[meta] Unexpected DE JSON type: {type(raw)}")
+        return usage
+
+    def record(slot_label, w_name, val):
+        if not isinstance(val, (int, float)):
+            return
+        key = _norm_weapon_name(w_name)
+        bucket = usage.setdefault(key, {"name": str(w_name), "slot": slot_label.capitalize(), "vals": []})
+        bucket["vals"].append(float(val))
+
+    for k, v in raw.items():
+        kl = str(k).lower()
+        if kl in META_SLOTS and isinstance(v, dict):
+            for inner_k, inner_v in v.items():
+                if _is_high_mr_key(inner_k) and isinstance(inner_v, dict):
+                    for w_name, pct in inner_v.items():
+                        record(kl, w_name, pct)
+                elif isinstance(inner_v, dict):
+                    for mr_k, pct in inner_v.items():
+                        if _is_high_mr_key(mr_k):
+                            record(kl, inner_k, pct)
+                elif isinstance(inner_v, (int, float)):
+                    record(kl, inner_k, inner_v)
+        elif _is_high_mr_key(k) and isinstance(v, dict):
+            for slot_k, weapons in v.items():
+                if str(slot_k).lower() in META_SLOTS and isinstance(weapons, dict):
+                    for w_name, pct in weapons.items():
+                        record(slot_k, w_name, pct)
+
+    if not usage:
+        print(f"[meta] 0 DE entries parsed. Top-level keys: {list(raw.keys())[:10]}")
+
+    return {
+        key: {
+            "name": entry["name"],
+            "slot": entry["slot"],
+            "highMrUsagePct": round(sum(entry["vals"]) / len(entry["vals"]), 4),
+        }
+        for key, entry in usage.items()
+        if entry["vals"]
+    }
+
+
+def _load_wfcd_weapons():
+    catalog = {}
+    for fname in ("Primary.json", "Secondary.json", "Melee.json"):
+        slot = fname.replace(".json", "")
+        url = f"https://raw.githubusercontent.com/WFCD/warframe-items/master/data/json/{fname}"
+        items = fetch_json(url, headers=WIKI_HEADERS, delay=0)
+        if not isinstance(items, list):
+            print(f"[meta] Failed WFCD {slot}")
+            continue
+        for item in items:
+            name = item.get("name", "").strip()
+            if not name or item.get("masterable") is False:
+                continue
+            nl = name.lower()
+            desc = str(item.get("description", "")).lower()
+            catalog[_norm_weapon_name(name)] = {
+                "name": name,
+                "slot": slot,
+                "subclass": item.get("type") or slot,
+                "masteryReq": item.get("masteryReq", 0),
+                "flags": {
+                    "prime": bool(item.get("isPrime")) or " prime" in nl,
+                    "kuva": nl.startswith("kuva "),
+                    "tenet": nl.startswith("tenet "),
+                    "coda": nl.startswith("coda "),
+                    "incarnon": "incarnon" in desc,
+                },
+                "stats": {
+                    "critChance": item.get("criticalChance"),
+                    "critMult": item.get("criticalMultiplier"),
+                    "statusChance": item.get("procChance"),
+                },
+            }
+    return catalog
+
+
+def build_meta_weapons(output_path="metaWeapons.json", limit=150):
+    de_raw = fetch_json(DE_USAGE_URL, headers=WIKI_HEADERS, delay=0)
+    de_usage = _parse_de_usage(de_raw) if de_raw else {}
+    if not de_raw:
+        print(f"[meta] Failed DE usage fetch: {DE_USAGE_URL}")
+
+    wfcd = _load_wfcd_weapons()
+    wfm_slugs = fetch_wfm_slug_map()
+    rows = []
+    seen = set()
+
+    ranked_de = sorted(de_usage.items(), key=lambda kv: kv[1]["highMrUsagePct"], reverse=True)
+    for key, u in ranked_de[:200]:
+        meta = wfcd.get(key)
+        if not meta:
+            if len(rows) < 50:
+                print(f"[meta] Unmatched top weapon: {u['name']}")
+            continue
+        seen.add(key)
+        override = WEAPON_OVERRIDES.get(meta["name"], {})
+        flags = dict(meta["flags"])
+        if override.get("incarnon") is True:
+            flags["incarnon"] = True
+        rows.append({
+            "name": meta["name"],
+            "slug": _to_weapon_slug(meta["name"]),
+            "slot": meta["slot"],
+            "subclass": meta["subclass"],
+            "masteryReq": meta["masteryReq"],
+            "flags": flags,
+            "signals": {
+                "highMrUsagePct": u["highMrUsagePct"],
+                "wfmDailyVolume": None,
+                "wfmMedianPrice": None,
+            },
+            "stats": meta["stats"],
+            "overrideNote": override.get("overrideNote"),
+            "isNewRelease": bool(override.get("isNewRelease", False)),
+        })
+
+    for ov_name, ov in WEAPON_OVERRIDES.items():
+        key = _norm_weapon_name(ov_name)
+        if key in seen:
+            continue
+        meta = wfcd.get(key, {})
+        flags = dict(meta.get("flags", {"prime": False, "kuva": False, "tenet": False, "coda": False, "incarnon": False}))
+        if ov.get("incarnon") is True:
+            flags["incarnon"] = True
+        rows.append({
+            "name": meta.get("name", ov_name),
+            "slug": _to_weapon_slug(ov_name),
+            "slot": meta.get("slot", "Unknown"),
+            "subclass": meta.get("subclass", "Unknown"),
+            "masteryReq": meta.get("masteryReq", 0),
+            "flags": flags,
+            "signals": {"highMrUsagePct": None, "wfmDailyVolume": None, "wfmMedianPrice": None},
+            "stats": meta.get("stats", {"critChance": None, "critMult": None, "statusChance": None}),
+            "overrideNote": ov.get("overrideNote"),
+            "isNewRelease": bool(ov.get("isNewRelease", True)),
+        })
+
+    rows = sorted(
+        rows,
+        key=lambda r: (r["isNewRelease"], r["signals"]["highMrUsagePct"] or 0.0),
+        reverse=True,
+    )[:limit]
+
+    for row in rows:
+        nl = row["name"].lower()
+        wfm_slug = wfm_slugs.get(f"{nl} set") if row["flags"].get("prime") else wfm_slugs.get(nl)
+        if not wfm_slug:
+            continue
+        market = get_market_data(wfm_slug)
+        if market["rank0"] > 0 or market["dailyVolume"] > 0:
+            row["signals"]["wfmDailyVolume"] = market["dailyVolume"]
+            row["signals"]["wfmMedianPrice"] = market["rank0"] if market["rank0"] > 0 else None
+
+    payload = {
+        "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "sources": {
+            "deUsage": DE_USAGE_URL,
+            "wfcd": "WFCD/warframe-items (Primary/Secondary/Melee)",
+            "wfm": "warframe.market daily volume & median price",
+        },
+        "weapons": rows,
+    }
+
+    with open(output_path, "w", encoding="utf-8") as f:
+        json.dump(payload, f, indent=2)
+    print(f"[meta] Wrote {len(rows)} weapons to {output_path}")
+    
 if __name__ == "__main__":
     build_prices_json()
+    build_meta_weapons()
