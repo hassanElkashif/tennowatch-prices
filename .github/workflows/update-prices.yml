@@ -25,6 +25,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add prices.json
+          git add prices.json metaWeapons.json
           git diff --staged --quiet || git commit -m "chore: update warframe.market prices"
           git push
