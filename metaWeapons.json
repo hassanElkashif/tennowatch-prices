@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:52:44Z",
+  "generatedAt": "2026-12-18T16:07:41Z",
   "sources": {
     "deUsage": "https://www-static.warframe.com/repos/WarframeUsageData2025.json",
     "wfcd": "WFCD/warframe-items (Primary/Secondary/Melee)",
@@ -11,6 +11,9 @@
       "slug": "vondar",
       "slot": "Primary",
       "subclass": "Shotgun",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": false,
@@ -36,7 +39,11 @@
       "name": "Rain & Shine",
       "slug": "rain_shine",
       "slot": "Melee",
-      "subclass": "Rifle",
+      "subclass": "Fist",
+      "roles": [
+        "Ad Clear",
+        "Heavy Attack"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": false,
@@ -62,7 +69,10 @@
       "name": "Dabormu",
       "slug": "dabormu",
       "slot": "Melee",
-      "subclass": "Rifle",
+      "subclass": "Tonfa",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": false,
@@ -89,6 +99,9 @@
       "slug": "torid",
       "slot": "Primary",
       "subclass": "Launcher",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 4,
       "flags": {
         "prime": false,
@@ -114,7 +127,11 @@
       "name": "Kuva Nukor",
       "slug": "kuva_nukor",
       "slot": "Secondary",
-      "subclass": "Pistol",
+      "subclass": "Beam",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 13,
       "flags": {
         "prime": false,
@@ -141,6 +158,9 @@
       "slug": "laetum",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": false,
@@ -167,6 +187,9 @@
       "slug": "praedos",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": false,
@@ -192,7 +215,10 @@
       "name": "Ocucor",
       "slug": "ocucor",
       "slot": "Secondary",
-      "subclass": "Pistol",
+      "subclass": "Beam",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 8,
       "flags": {
         "prime": false,
@@ -219,6 +245,10 @@
       "slug": "burston_prime",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 12,
       "flags": {
         "prime": true,
@@ -245,6 +275,9 @@
       "slug": "epitaph_prime",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": true,
@@ -256,7 +289,7 @@
       "signals": {
         "highMrUsagePct": 6.0788,
         "wfmDailyVolume": 57,
-        "wfmMedianPrice": 20.0
+        "wfmMedianPrice": 19.5
       },
       "stats": {
         "critChance": 0.039999999,
@@ -271,6 +304,9 @@
       "slug": "dual_toxocyst",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Primer"
+      ],
       "masteryReq": 11,
       "flags": {
         "prime": false,
@@ -296,7 +332,11 @@
       "name": "Akarius Prime",
       "slug": "akarius_prime",
       "slot": "Secondary",
-      "subclass": "Pistol",
+      "subclass": "Launcher",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": true,
@@ -323,6 +363,11 @@
       "slug": "okina_prime",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 12,
       "flags": {
         "prime": true,
@@ -333,7 +378,7 @@
       },
       "signals": {
         "highMrUsagePct": 4.3908,
-        "wfmDailyVolume": 101,
+        "wfmDailyVolume": 102,
         "wfmMedianPrice": 45.0
       },
       "stats": {
@@ -349,6 +394,9 @@
       "slug": "sancti_magistar",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 8,
       "flags": {
         "prime": false,
@@ -360,7 +408,7 @@
       "signals": {
         "highMrUsagePct": 4.2467,
         "wfmDailyVolume": 38,
-        "wfmMedianPrice": 29.2
+        "wfmMedianPrice": 29.8
       },
       "stats": {
         "critChance": 0.30000001,
@@ -374,7 +422,11 @@
       "name": "Glaive Prime",
       "slug": "glaive_prime",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Glaive",
+      "roles": [
+        "Ad Clear",
+        "Heavy Attack"
+      ],
       "masteryReq": 10,
       "flags": {
         "prime": true,
@@ -386,7 +438,7 @@
       "signals": {
         "highMrUsagePct": 3.9975,
         "wfmDailyVolume": 37,
-        "wfmMedianPrice": 47.5
+        "wfmMedianPrice": 47.8
       },
       "stats": {
         "critChance": 0.22,
@@ -401,6 +453,9 @@
       "slug": "magistar",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 1,
       "flags": {
         "prime": false,
@@ -426,7 +481,11 @@
       "name": "Tenet Cycron",
       "slug": "tenet_cycron",
       "slot": "Secondary",
-      "subclass": "Pistol",
+      "subclass": "Beam",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": false,
@@ -453,6 +512,9 @@
       "slug": "boar_prime",
       "slot": "Primary",
       "subclass": "Shotgun",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 11,
       "flags": {
         "prime": true,
@@ -463,8 +525,8 @@
       },
       "signals": {
         "highMrUsagePct": 3.3732,
-        "wfmDailyVolume": 80,
-        "wfmMedianPrice": 74.2
+        "wfmDailyVolume": 78,
+        "wfmMedianPrice": 75.0
       },
       "stats": {
         "critChance": 0.15000001,
@@ -479,6 +541,10 @@
       "slug": "acceltra_prime",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": true,
@@ -489,7 +555,7 @@
       },
       "signals": {
         "highMrUsagePct": 3.372,
-        "wfmDailyVolume": 80,
+        "wfmDailyVolume": 78,
         "wfmMedianPrice": 44.0
       },
       "stats": {
@@ -505,6 +571,9 @@
       "slug": "cedo_prime",
       "slot": "Primary",
       "subclass": "Shotgun",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 15,
       "flags": {
         "prime": true,
@@ -515,7 +584,7 @@
       },
       "signals": {
         "highMrUsagePct": 3.2878,
-        "wfmDailyVolume": 95,
+        "wfmDailyVolume": 94,
         "wfmMedianPrice": 20.0
       },
       "stats": {
@@ -531,6 +600,9 @@
       "slug": "dual_coda_torxica",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Single Target"
+      ],
       "masteryReq": 17,
       "flags": {
         "prime": false,
@@ -557,6 +629,9 @@
       "slug": "furis",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 1,
       "flags": {
         "prime": false,
@@ -583,6 +658,9 @@
       "slug": "dual_ichor",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 6,
       "flags": {
         "prime": false,
@@ -609,6 +687,10 @@
       "slug": "grimoire",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 10,
       "flags": {
         "prime": false,
@@ -635,6 +717,10 @@
       "slug": "latron_prime",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 10,
       "flags": {
         "prime": true,
@@ -646,7 +732,7 @@
       "signals": {
         "highMrUsagePct": 2.9127,
         "wfmDailyVolume": 42,
-        "wfmMedianPrice": 49.0
+        "wfmMedianPrice": 49.2
       },
       "stats": {
         "critChance": 0.22,
@@ -661,6 +747,10 @@
       "slug": "tenet_arca_plasmor",
       "slot": "Primary",
       "subclass": "Shotgun",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 16,
       "flags": {
         "prime": false,
@@ -687,6 +777,9 @@
       "slug": "felarx",
       "slot": "Primary",
       "subclass": "Shotgun",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": false,
@@ -713,6 +806,10 @@
       "slug": "coda_bassocyst",
       "slot": "Primary",
       "subclass": "Shotgun",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 17,
       "flags": {
         "prime": false,
@@ -739,6 +836,9 @@
       "slug": "strun_prime",
       "slot": "Primary",
       "subclass": "Shotgun",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": true,
@@ -749,7 +849,7 @@
       },
       "signals": {
         "highMrUsagePct": 2.6027,
-        "wfmDailyVolume": 71,
+        "wfmDailyVolume": 70,
         "wfmMedianPrice": 35.0
       },
       "stats": {
@@ -764,7 +864,12 @@
       "name": "Hate",
       "slug": "hate",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Scythe",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 8,
       "flags": {
         "prime": false,
@@ -791,6 +896,10 @@
       "slug": "kuva_ogris",
       "slot": "Primary",
       "subclass": "Launcher",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 15,
       "flags": {
         "prime": false,
@@ -816,7 +925,11 @@
       "name": "Xoris",
       "slug": "xoris",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Glaive",
+      "roles": [
+        "Ad Clear",
+        "Heavy Attack"
+      ],
       "masteryReq": 4,
       "flags": {
         "prime": false,
@@ -843,6 +956,10 @@
       "slug": "lex_prime",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 8,
       "flags": {
         "prime": true,
@@ -853,8 +970,8 @@
       },
       "signals": {
         "highMrUsagePct": 2.0918,
-        "wfmDailyVolume": 39,
-        "wfmMedianPrice": 6.0
+        "wfmDailyVolume": 40,
+        "wfmMedianPrice": 6.2
       },
       "stats": {
         "critChance": 0.25,
@@ -869,6 +986,9 @@
       "slug": "phenmor",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "Single Target"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": false,
@@ -894,7 +1014,11 @@
       "name": "Tenet Glaxion",
       "slug": "tenet_glaxion",
       "slot": "Primary",
-      "subclass": "Rifle",
+      "subclass": "Beam",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 16,
       "flags": {
         "prime": false,
@@ -921,6 +1045,10 @@
       "slug": "tenet_envoy",
       "slot": "Primary",
       "subclass": "Launcher",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS"
+      ],
       "masteryReq": 16,
       "flags": {
         "prime": false,
@@ -947,6 +1075,10 @@
       "slug": "kompressa_prime",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 13,
       "flags": {
         "prime": true,
@@ -957,7 +1089,7 @@
       },
       "signals": {
         "highMrUsagePct": 1.7994,
-        "wfmDailyVolume": 77,
+        "wfmDailyVolume": 82,
         "wfmMedianPrice": 10.0
       },
       "stats": {
@@ -973,6 +1105,9 @@
       "slug": "pyrana_prime",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 13,
       "flags": {
         "prime": true,
@@ -983,7 +1118,7 @@
       },
       "signals": {
         "highMrUsagePct": 1.7825,
-        "wfmDailyVolume": 16,
+        "wfmDailyVolume": 14,
         "wfmMedianPrice": 60.0
       },
       "stats": {
@@ -998,7 +1133,12 @@
       "name": "Nikana Prime",
       "slug": "nikana_prime",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Nikana",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 12,
       "flags": {
         "prime": true,
@@ -1025,6 +1165,9 @@
       "slug": "kuva_sobek",
       "slot": "Primary",
       "subclass": "Shotgun",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 15,
       "flags": {
         "prime": false,
@@ -1050,7 +1193,11 @@
       "name": "Ignis Wraith",
       "slug": "ignis_wraith",
       "slot": "Primary",
-      "subclass": "Rifle",
+      "subclass": "Beam",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 9,
       "flags": {
         "prime": false,
@@ -1077,6 +1224,11 @@
       "slug": "furax_wraith",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 9,
       "flags": {
         "prime": false,
@@ -1103,6 +1255,9 @@
       "slug": "bubonico",
       "slot": "Primary",
       "subclass": "Shotgun",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 13,
       "flags": {
         "prime": false,
@@ -1128,7 +1283,10 @@
       "name": "Atomos",
       "slug": "atomos",
       "slot": "Secondary",
-      "subclass": "Pistol",
+      "subclass": "Beam",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 5,
       "flags": {
         "prime": false,
@@ -1155,6 +1313,11 @@
       "slug": "thalys",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 12,
       "flags": {
         "prime": false,
@@ -1181,6 +1344,9 @@
       "slug": "coda_pathocyst",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 17,
       "flags": {
         "prime": false,
@@ -1207,6 +1373,11 @@
       "slug": "sampotes",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 0,
       "flags": {
         "prime": false,
@@ -1233,6 +1404,10 @@
       "slug": "trumna_prime",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 15,
       "flags": {
         "prime": true,
@@ -1259,6 +1434,9 @@
       "slug": "nataruk",
       "slot": "Primary",
       "subclass": "Bow",
+      "roles": [
+        "Single Target"
+      ],
       "masteryReq": 0,
       "flags": {
         "prime": false,
@@ -1284,7 +1462,12 @@
       "name": "Tenet Exec",
       "slug": "tenet_exec",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Heavy Blade",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 16,
       "flags": {
         "prime": false,
@@ -1310,7 +1493,10 @@
       "name": "Ceramic Dagger",
       "slug": "ceramic_dagger",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Dagger",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 3,
       "flags": {
         "prime": false,
@@ -1337,6 +1523,9 @@
       "slug": "sicarus_prime",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Single Target"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": true,
@@ -1347,7 +1536,7 @@
       },
       "signals": {
         "highMrUsagePct": 1.441,
-        "wfmDailyVolume": 35,
+        "wfmDailyVolume": 34,
         "wfmMedianPrice": 45.0
       },
       "stats": {
@@ -1362,7 +1551,11 @@
       "name": "Arca Titron",
       "slug": "arca_titron",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Hammer",
+      "roles": [
+        "Ad Clear",
+        "Heavy Attack"
+      ],
       "masteryReq": 10,
       "flags": {
         "prime": false,
@@ -1388,7 +1581,11 @@
       "name": "Coda Motovore",
       "slug": "coda_motovore",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Hammer",
+      "roles": [
+        "Ad Clear",
+        "Heavy Attack"
+      ],
       "masteryReq": 17,
       "flags": {
         "prime": false,
@@ -1415,6 +1612,11 @@
       "slug": "coda_hirudo",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 17,
       "flags": {
         "prime": false,
@@ -1440,7 +1642,11 @@
       "name": "Vastilok",
       "slug": "vastilok",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Gunblade",
+      "roles": [
+        "Ad Clear",
+        "Heavy Attack"
+      ],
       "masteryReq": 9,
       "flags": {
         "prime": false,
@@ -1467,6 +1673,11 @@
       "slug": "guandao_prime",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 12,
       "flags": {
         "prime": true,
@@ -1477,8 +1688,8 @@
       },
       "signals": {
         "highMrUsagePct": 1.3044,
-        "wfmDailyVolume": 29,
-        "wfmMedianPrice": 55.8
+        "wfmDailyVolume": 26,
+        "wfmMedianPrice": 57.0
       },
       "stats": {
         "critChance": 0.31999999,
@@ -1493,6 +1704,9 @@
       "slug": "coda_mire",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 17,
       "flags": {
         "prime": false,
@@ -1519,6 +1733,9 @@
       "slug": "soma_prime",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "Boss DPS"
+      ],
       "masteryReq": 7,
       "flags": {
         "prime": true,
@@ -1529,7 +1746,7 @@
       },
       "signals": {
         "highMrUsagePct": 1.2552,
-        "wfmDailyVolume": 40,
+        "wfmDailyVolume": 38,
         "wfmMedianPrice": 40.0
       },
       "stats": {
@@ -1544,7 +1761,12 @@
       "name": "Paracesis",
       "slug": "paracesis",
       "slot": "Melee",
-      "subclass": "Rifle",
+      "subclass": "Melee",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 10,
       "flags": {
         "prime": false,
@@ -1571,6 +1793,10 @@
       "slug": "kuva_zarr",
       "slot": "Primary",
       "subclass": "Launcher",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 15,
       "flags": {
         "prime": false,
@@ -1596,7 +1822,12 @@
       "name": "Prisma Skana",
       "slug": "prisma_skana",
       "slot": "Melee",
-      "subclass": "Rifle",
+      "subclass": "Melee",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 8,
       "flags": {
         "prime": false,
@@ -1607,8 +1838,8 @@
       },
       "signals": {
         "highMrUsagePct": 1.207,
-        "wfmDailyVolume": 10,
-        "wfmMedianPrice": 35.0
+        "wfmDailyVolume": 11,
+        "wfmMedianPrice": 36.5
       },
       "stats": {
         "critChance": 0.28,
@@ -1623,6 +1854,10 @@
       "slug": "prisma_angstrum",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 8,
       "flags": {
         "prime": false,
@@ -1634,7 +1869,7 @@
       "signals": {
         "highMrUsagePct": 1.2022,
         "wfmDailyVolume": 6,
-        "wfmMedianPrice": 35.0
+        "wfmMedianPrice": 37.0
       },
       "stats": {
         "critChance": 0.18000001,
@@ -1649,6 +1884,9 @@
       "slug": "bo_prime",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 5,
       "flags": {
         "prime": true,
@@ -1659,7 +1897,7 @@
       },
       "signals": {
         "highMrUsagePct": 1.1899,
-        "wfmDailyVolume": 36,
+        "wfmDailyVolume": 39,
         "wfmMedianPrice": 50.0
       },
       "stats": {
@@ -1675,6 +1913,9 @@
       "slug": "kuva_bramma",
       "slot": "Primary",
       "subclass": "Bow",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 15,
       "flags": {
         "prime": false,
@@ -1701,6 +1942,9 @@
       "slug": "kronen_prime",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 13,
       "flags": {
         "prime": true,
@@ -1711,7 +1955,7 @@
       },
       "signals": {
         "highMrUsagePct": 1.1185,
-        "wfmDailyVolume": 32,
+        "wfmDailyVolume": 30,
         "wfmMedianPrice": 100.0
       },
       "stats": {
@@ -1727,6 +1971,9 @@
       "slug": "innodem",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": false,
@@ -1753,6 +2000,9 @@
       "slug": "ax_52",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "Single Target"
+      ],
       "masteryReq": 12,
       "flags": {
         "prime": false,
@@ -1779,6 +2029,10 @@
       "slug": "braton_prime",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 8,
       "flags": {
         "prime": true,
@@ -1789,7 +2043,7 @@
       },
       "signals": {
         "highMrUsagePct": 1.0942,
-        "wfmDailyVolume": 38,
+        "wfmDailyVolume": 33,
         "wfmMedianPrice": 5.0
       },
       "stats": {
@@ -1805,6 +2059,10 @@
       "slug": "tenet_plinx",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS"
+      ],
       "masteryReq": 6,
       "flags": {
         "prime": false,
@@ -1831,6 +2089,9 @@
       "slug": "tenet_diplos",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Boss DPS"
+      ],
       "masteryReq": 16,
       "flags": {
         "prime": false,
@@ -1857,6 +2118,10 @@
       "slug": "fulmin_prime",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS"
+      ],
       "masteryReq": 12,
       "flags": {
         "prime": true,
@@ -1867,7 +2132,7 @@
       },
       "signals": {
         "highMrUsagePct": 1.0681,
-        "wfmDailyVolume": 44,
+        "wfmDailyVolume": 46,
         "wfmMedianPrice": 40.0
       },
       "stats": {
@@ -1882,7 +2147,10 @@
       "name": "Phantasma Prime",
       "slug": "phantasma_prime",
       "slot": "Primary",
-      "subclass": "Shotgun",
+      "subclass": "Beam",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": true,
@@ -1893,8 +2161,8 @@
       },
       "signals": {
         "highMrUsagePct": 1.0644,
-        "wfmDailyVolume": 80,
-        "wfmMedianPrice": 64.8
+        "wfmDailyVolume": 76,
+        "wfmMedianPrice": 65.0
       },
       "stats": {
         "critChance": 0.11,
@@ -1909,6 +2177,9 @@
       "slug": "shedu",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 13,
       "flags": {
         "prime": false,
@@ -1935,6 +2206,9 @@
       "slug": "vesper_77",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Single Target"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": false,
@@ -1961,6 +2235,11 @@
       "slug": "stropha",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 10,
       "flags": {
         "prime": false,
@@ -1987,6 +2266,9 @@
       "slug": "harmony",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 10,
       "flags": {
         "prime": false,
@@ -2013,6 +2295,10 @@
       "slug": "kuva_tonkor",
       "slot": "Primary",
       "subclass": "Launcher",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS"
+      ],
       "masteryReq": 13,
       "flags": {
         "prime": false,
@@ -2039,6 +2325,9 @@
       "slug": "boltor_prime",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "General DPS"
+      ],
       "masteryReq": 13,
       "flags": {
         "prime": true,
@@ -2049,7 +2338,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.988,
-        "wfmDailyVolume": 36,
+        "wfmDailyVolume": 37,
         "wfmMedianPrice": 35.0
       },
       "stats": {
@@ -2064,7 +2353,11 @@
       "name": "Coda Caustacyst",
       "slug": "coda_caustacyst",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Scythe",
+      "roles": [
+        "Ad Clear",
+        "Heavy Attack"
+      ],
       "masteryReq": 17,
       "flags": {
         "prime": false,
@@ -2091,6 +2384,9 @@
       "slug": "balla",
       "slot": "Melee",
       "subclass": "Zaw Component",
+      "roles": [
+        "General DPS"
+      ],
       "masteryReq": 0,
       "flags": {
         "prime": false,
@@ -2117,6 +2413,10 @@
       "slug": "kompressa",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 8,
       "flags": {
         "prime": false,
@@ -2142,7 +2442,11 @@
       "name": "Coda Catabolyst",
       "slug": "coda_catabolyst",
       "slot": "Secondary",
-      "subclass": "Pistol",
+      "subclass": "Beam",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 17,
       "flags": {
         "prime": false,
@@ -2169,6 +2473,10 @@
       "slug": "coda_sporothrix",
       "slot": "Primary",
       "subclass": "Sniper",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 17,
       "flags": {
         "prime": false,
@@ -2194,7 +2502,11 @@
       "name": "Dual Viciss",
       "slug": "dual_viciss",
       "slot": "Melee",
-      "subclass": "Rifle",
+      "subclass": "Scythe",
+      "roles": [
+        "Ad Clear",
+        "Heavy Attack"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": false,
@@ -2220,7 +2532,11 @@
       "name": "Falcor",
       "slug": "falcor",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Glaive",
+      "roles": [
+        "Ad Clear",
+        "Heavy Attack"
+      ],
       "masteryReq": 8,
       "flags": {
         "prime": false,
@@ -2247,6 +2563,9 @@
       "slug": "orthos_prime",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 12,
       "flags": {
         "prime": true,
@@ -2257,7 +2576,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.8912,
-        "wfmDailyVolume": 26,
+        "wfmDailyVolume": 24,
         "wfmMedianPrice": 9.0
       },
       "stats": {
@@ -2273,6 +2592,10 @@
       "slug": "rubico_prime",
       "slot": "Primary",
       "subclass": "Sniper",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS"
+      ],
       "masteryReq": 12,
       "flags": {
         "prime": true,
@@ -2299,6 +2622,9 @@
       "slug": "syam",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 0,
       "flags": {
         "prime": false,
@@ -2325,6 +2651,9 @@
       "slug": "scyotid",
       "slot": "Secondary",
       "subclass": "Throwing",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 12,
       "flags": {
         "prime": false,
@@ -2351,6 +2680,9 @@
       "slug": "epitaph",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 8,
       "flags": {
         "prime": false,
@@ -2377,6 +2709,9 @@
       "slug": "knell_prime",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Single Target"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": true,
@@ -2387,7 +2722,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.8201,
-        "wfmDailyVolume": 23,
+        "wfmDailyVolume": 24,
         "wfmMedianPrice": 40.0
       },
       "stats": {
@@ -2403,6 +2738,9 @@
       "slug": "nami_solo",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 6,
       "flags": {
         "prime": false,
@@ -2429,6 +2767,9 @@
       "slug": "kuva_kohm",
       "slot": "Primary",
       "subclass": "Shotgun",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 13,
       "flags": {
         "prime": false,
@@ -2454,7 +2795,11 @@
       "name": "Coda Synapse",
       "slug": "coda_synapse",
       "slot": "Primary",
-      "subclass": "Rifle",
+      "subclass": "Beam",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS"
+      ],
       "masteryReq": 17,
       "flags": {
         "prime": false,
@@ -2481,6 +2826,10 @@
       "slug": "onos",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": false,
@@ -2506,7 +2855,12 @@
       "name": "Dual Keres Prime",
       "slug": "dual_keres_prime",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Sword",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": true,
@@ -2517,7 +2871,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.7471,
-        "wfmDailyVolume": 18,
+        "wfmDailyVolume": 16,
         "wfmMedianPrice": 60.0
       },
       "stats": {
@@ -2533,6 +2887,9 @@
       "slug": "cedo",
       "slot": "Primary",
       "subclass": "Shotgun",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 8,
       "flags": {
         "prime": false,
@@ -2559,6 +2916,9 @@
       "slug": "coda_tysis",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Primer"
+      ],
       "masteryReq": 17,
       "flags": {
         "prime": false,
@@ -2584,7 +2944,12 @@
       "name": "Prisma Ohma",
       "slug": "prisma_ohma",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Tonfa",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 12,
       "flags": {
         "prime": false,
@@ -2611,6 +2976,9 @@
       "slug": "skana_prime",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 12,
       "flags": {
         "prime": true,
@@ -2637,6 +3005,9 @@
       "slug": "coda_hema",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "Single Target"
+      ],
       "masteryReq": 17,
       "flags": {
         "prime": false,
@@ -2663,6 +3034,9 @@
       "slug": "gotva_prime",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "Single Target"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": true,
@@ -2689,6 +3063,9 @@
       "slug": "plague_kripath",
       "slot": "Melee",
       "subclass": "Zaw Component",
+      "roles": [
+        "General DPS"
+      ],
       "masteryReq": 0,
       "flags": {
         "prime": false,
@@ -2714,7 +3091,11 @@
       "name": "Synoid Gammacor",
       "slug": "synoid_gammacor",
       "slot": "Secondary",
-      "subclass": "Pistol",
+      "subclass": "Beam",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 7,
       "flags": {
         "prime": false,
@@ -2725,8 +3106,8 @@
       },
       "signals": {
         "highMrUsagePct": 0.6673,
-        "wfmDailyVolume": 16,
-        "wfmMedianPrice": 27.2
+        "wfmDailyVolume": 15,
+        "wfmMedianPrice": 25.0
       },
       "stats": {
         "critChance": 0.2,
@@ -2741,6 +3122,10 @@
       "slug": "zylok_prime",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 13,
       "flags": {
         "prime": true,
@@ -2767,6 +3152,9 @@
       "slug": "kuva_hek",
       "slot": "Primary",
       "subclass": "Shotgun",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 15,
       "flags": {
         "prime": false,
@@ -2793,6 +3181,9 @@
       "slug": "sepfahn",
       "slot": "Melee",
       "subclass": "Zaw Component",
+      "roles": [
+        "General DPS"
+      ],
       "masteryReq": 0,
       "flags": {
         "prime": false,
@@ -2818,7 +3209,12 @@
       "name": "Redeemer Prime",
       "slug": "redeemer_prime",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Gunblade",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 10,
       "flags": {
         "prime": true,
@@ -2845,6 +3241,9 @@
       "slug": "amanata",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 2,
       "flags": {
         "prime": false,
@@ -2871,6 +3270,9 @@
       "slug": "paris_prime",
       "slot": "Primary",
       "subclass": "Bow",
+      "roles": [
+        "Single Target"
+      ],
       "masteryReq": 8,
       "flags": {
         "prime": true,
@@ -2897,6 +3299,9 @@
       "slug": "sybaris_prime",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "Single Target"
+      ],
       "masteryReq": 12,
       "flags": {
         "prime": true,
@@ -2907,7 +3312,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.6221,
-        "wfmDailyVolume": 20,
+        "wfmDailyVolume": 19,
         "wfmMedianPrice": 70.0
       },
       "stats": {
@@ -2923,6 +3328,9 @@
       "slug": "sagek_prime",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Boss DPS"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": true,
@@ -2949,6 +3357,10 @@
       "slug": "coda_pox",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 17,
       "flags": {
         "prime": false,
@@ -2975,6 +3387,9 @@
       "slug": "velox_prime",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Primer"
+      ],
       "masteryReq": 13,
       "flags": {
         "prime": true,
@@ -2985,7 +3400,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.6081,
-        "wfmDailyVolume": 22,
+        "wfmDailyVolume": 20,
         "wfmMedianPrice": 15.0
       },
       "stats": {
@@ -3001,6 +3416,9 @@
       "slug": "tenet_detron",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 16,
       "flags": {
         "prime": false,
@@ -3026,7 +3444,12 @@
       "name": "Gram Prime",
       "slug": "gram_prime",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Sword",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": true,
@@ -3037,8 +3460,8 @@
       },
       "signals": {
         "highMrUsagePct": 0.5893,
-        "wfmDailyVolume": 18,
-        "wfmMedianPrice": 36.0
+        "wfmDailyVolume": 17,
+        "wfmMedianPrice": 35.0
       },
       "stats": {
         "critChance": 0.31999999,
@@ -3053,6 +3476,9 @@
       "slug": "vinquibus",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "Boss DPS"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": false,
@@ -3079,6 +3505,9 @@
       "slug": "kuva_brakk",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 13,
       "flags": {
         "prime": false,
@@ -3105,6 +3534,9 @@
       "slug": "sun_moon",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 0,
       "flags": {
         "prime": false,
@@ -3131,6 +3563,9 @@
       "slug": "lato_vandal",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Single Target"
+      ],
       "masteryReq": 7,
       "flags": {
         "prime": false,
@@ -3157,6 +3592,9 @@
       "slug": "reconifex",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "Boss DPS"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": false,
@@ -3183,6 +3621,9 @@
       "slug": "vasto_prime",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 10,
       "flags": {
         "prime": true,
@@ -3209,6 +3650,9 @@
       "slug": "kuva_twin_stubbas",
       "slot": "Secondary",
       "subclass": "Dual Pistols",
+      "roles": [
+        "Single Target"
+      ],
       "masteryReq": 13,
       "flags": {
         "prime": false,
@@ -3235,6 +3679,9 @@
       "slug": "lato_prime",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Boss DPS"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": true,
@@ -3260,7 +3707,11 @@
       "name": "Skiajati",
       "slug": "skiajati",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Nikana",
+      "roles": [
+        "Ad Clear",
+        "Heavy Attack"
+      ],
       "masteryReq": 11,
       "flags": {
         "prime": false,
@@ -3286,7 +3737,11 @@
       "name": "Amprex",
       "slug": "amprex",
       "slot": "Primary",
-      "subclass": "Rifle",
+      "subclass": "Beam",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS"
+      ],
       "masteryReq": 10,
       "flags": {
         "prime": false,
@@ -3313,6 +3768,9 @@
       "slug": "dread",
       "slot": "Primary",
       "subclass": "Bow",
+      "roles": [
+        "Single Target"
+      ],
       "masteryReq": 5,
       "flags": {
         "prime": false,
@@ -3339,6 +3797,10 @@
       "slug": "corinth_prime",
       "slot": "Primary",
       "subclass": "Shotgun",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": true,
@@ -3349,8 +3811,8 @@
       },
       "signals": {
         "highMrUsagePct": 0.5336,
-        "wfmDailyVolume": 22,
-        "wfmMedianPrice": 71.8
+        "wfmDailyVolume": 20,
+        "wfmMedianPrice": 72.0
       },
       "stats": {
         "critChance": 0.30000001,
@@ -3365,6 +3827,9 @@
       "slug": "despair",
       "slot": "Secondary",
       "subclass": "Throwing",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 4,
       "flags": {
         "prime": false,
@@ -3391,6 +3856,10 @@
       "slug": "riot_848",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": false,
@@ -3417,6 +3886,11 @@
       "slug": "kuva_chakkhurr",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Primer"
+      ],
       "masteryReq": 15,
       "flags": {
         "prime": false,
@@ -3442,7 +3916,12 @@
       "name": "Kuva Shildeg",
       "slug": "kuva_shildeg",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Hammer",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 13,
       "flags": {
         "prime": false,
@@ -3469,6 +3948,9 @@
       "slug": "dokrahm",
       "slot": "Melee",
       "subclass": "Zaw Component",
+      "roles": [
+        "General DPS"
+      ],
       "masteryReq": 0,
       "flags": {
         "prime": false,
@@ -3495,6 +3977,11 @@
       "slug": "venka_prime",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": true,
@@ -3521,6 +4008,9 @@
       "slug": "rauta",
       "slot": "Primary",
       "subclass": "Shotgun",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 8,
       "flags": {
         "prime": false,
@@ -3547,6 +4037,11 @@
       "slug": "quassus_prime",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 13,
       "flags": {
         "prime": true,
@@ -3557,7 +4052,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.4946,
-        "wfmDailyVolume": 35,
+        "wfmDailyVolume": 34,
         "wfmMedianPrice": 30.0
       },
       "stats": {
@@ -3572,7 +4067,10 @@
       "name": "Rakta Dark Dagger",
       "slug": "rakta_dark_dagger",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Dagger",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 8,
       "flags": {
         "prime": false,
@@ -3583,8 +4081,8 @@
       },
       "signals": {
         "highMrUsagePct": 0.4938,
-        "wfmDailyVolume": 26,
-        "wfmMedianPrice": 26.8
+        "wfmDailyVolume": 24,
+        "wfmMedianPrice": 27.0
       },
       "stats": {
         "critChance": 0.12,
@@ -3598,7 +4096,12 @@
       "name": "Broken War",
       "slug": "broken_war",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Sword",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 10,
       "flags": {
         "prime": false,
@@ -3625,6 +4128,10 @@
       "slug": "miter",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "Ad Clear",
+        "Primer"
+      ],
       "masteryReq": 6,
       "flags": {
         "prime": false,
@@ -3651,6 +4158,9 @@
       "slug": "aksomati_prime",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Single Target"
+      ],
       "masteryReq": 12,
       "flags": {
         "prime": true,
@@ -3677,6 +4187,9 @@
       "slug": "akstiletto_prime",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Primer"
+      ],
       "masteryReq": 10,
       "flags": {
         "prime": true,
@@ -3687,7 +4200,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.4831,
-        "wfmDailyVolume": 15,
+        "wfmDailyVolume": 14,
         "wfmMedianPrice": 108.0
       },
       "stats": {
@@ -3703,6 +4216,9 @@
       "slug": "zenith",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "General DPS"
+      ],
       "masteryReq": 10,
       "flags": {
         "prime": false,
@@ -3728,7 +4244,12 @@
       "name": "Reaper Prime",
       "slug": "reaper_prime",
       "slot": "Melee",
-      "subclass": "Melee",
+      "subclass": "Scythe",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 10,
       "flags": {
         "prime": true,
@@ -3739,7 +4260,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.465,
-        "wfmDailyVolume": 24,
+        "wfmDailyVolume": 22,
         "wfmMedianPrice": 30.0
       },
       "stats": {
@@ -3755,6 +4276,11 @@
       "slug": "fragor_prime",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 12,
       "flags": {
         "prime": true,
@@ -3765,7 +4291,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.4506,
-        "wfmDailyVolume": 19,
+        "wfmDailyVolume": 18,
         "wfmMedianPrice": 40.0
       },
       "stats": {
@@ -3781,6 +4307,9 @@
       "slug": "stahlta",
       "slot": "Primary",
       "subclass": "Rifle",
+      "roles": [
+        "Ad Clear"
+      ],
       "masteryReq": 10,
       "flags": {
         "prime": false,
@@ -3807,6 +4336,10 @@
       "slug": "vadarya_prime",
       "slot": "Primary",
       "subclass": "Sniper",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS"
+      ],
       "masteryReq": 15,
       "flags": {
         "prime": true,
@@ -3817,7 +4350,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.4373,
-        "wfmDailyVolume": 70,
+        "wfmDailyVolume": 71,
         "wfmMedianPrice": 12.0
       },
       "stats": {
@@ -3833,6 +4366,9 @@
       "slug": "afuris_prime",
       "slot": "Secondary",
       "subclass": "Pistol",
+      "roles": [
+        "Primer"
+      ],
       "masteryReq": 12,
       "flags": {
         "prime": true,
@@ -3859,6 +4395,11 @@
       "slug": "dual_zoren_prime",
       "slot": "Melee",
       "subclass": "Melee",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Heavy Attack"
+      ],
       "masteryReq": 13,
       "flags": {
         "prime": true,
@@ -3869,7 +4410,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.4287,
-        "wfmDailyVolume": 25,
+        "wfmDailyVolume": 22,
         "wfmMedianPrice": 25.0
       },
       "stats": {
@@ -3885,6 +4426,11 @@
       "slug": "vectis_prime",
       "slot": "Primary",
       "subclass": "Sniper",
+      "roles": [
+        "Ad Clear",
+        "Boss DPS",
+        "Primer"
+      ],
       "masteryReq": 14,
       "flags": {
         "prime": true,
@@ -3895,8 +4441,8 @@
       },
       "signals": {
         "highMrUsagePct": 0.4236,
-        "wfmDailyVolume": 25,
-        "wfmMedianPrice": 88.0
+        "wfmDailyVolume": 24,
+        "wfmMedianPrice": 86.0
       },
       "stats": {
         "critChance": 0.30000001,
