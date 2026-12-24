@@ -6,11 +6,12 @@ import urllib.request
 from datetime import datetime, timezone
 
 API = "https://wiki.warframe.com/api.php"
+WIKI_RAW = "https://wiki.warframe.com/w/{title}?action=raw"
 WIKI_HEADERS = {
-    "User-Agent": "TennoWatch-IncarnonCache/1.0 (https://github.com/hassanElkashif/tennowatch-prices)",
-    "Accept": "application/json",
+    "User-Agent": "TennoWatch-PriceCache/1.1 (https://github.com/hassanElkashif/tennowatch-prices)",
+    "Accept": "application/json, text/plain, */*",
 }
-REQUEST_DELAY = 0.45
+REQUEST_DELAY = 0.5
 
 NATIVE = ["Laetum", "Phenmor", "Felarx", "Praedos", "Innodem", "Onos", "Ruvox", "Thalys"]
 GENESIS = [
@@ -35,25 +36,45 @@ def fetch_wikitext(title):
         "rvslots": "main",
         "redirects": 1,
         "format": "json",
+        "formatversion": 2,
     })
-    req = urllib.request.Request(f"{API}?{params}", headers=WIKI_HEADERS)
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-    pages = data.get("query", {}).get("pages", {})
-    page = next(iter(pages.values()), {})
-    revs = page.get("revisions") or []
-    if not revs:
-        return ""
-    slot = revs[0].get("slots", {}).get("main", {})
-    return slot.get("*") or slot.get("content") or ""
+    try:
+        req = urllib.request.Request(f"{API}?{params}", headers=WIKI_HEADERS)
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        pages = data.get("query", {}).get("pages") or []
+        if pages and not pages[0].get("missing"):
+            revs = pages[0].get("revisions") or []
+            if revs:
+                return revs[0].get("slots", {}).get("main", {}).get("content", "")
+    except Exception as api_err:
+        last_err = f"api.php: {api_err}"
+    else:
+        last_err = "api.php: page missing or empty revisions"
+
+    raw_url = WIKI_RAW.format(title=urllib.parse.quote(title.replace(" ", "_")))
+    try:
+        req = urllib.request.Request(raw_url, headers=WIKI_HEADERS)
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            return resp.read().decode("utf-8")
+    except Exception as raw_err:
+        raise RuntimeError(f"{last_err} | raw: {raw_err}")
 
 
 def extract_evolutions(text):
-    m = re.search(r"(?m)^==\s*Evolutions\s*==\s*$", text)
-    if not m:
-        return ""
-    section = text[m.end():]
-    return re.split(r"\n==(?!=)", section, maxsplit=1)[0].strip()
+    m = re.search(r"(?im)^(=+)\s*Evolutions\s*\1\s*$", text)
+    if m:
+        level = len(m.group(1))
+        section = text[m.end():]
+        end = re.search(rf"(?m)^(={{1,{level}}})(?!=)[^\n]+?\1\s*$", section)
+        return (section[:end.start()] if end else section).strip()
+    m2 = re.search(r"(?im)^(=+)\s*Evolution\s+I\b", text)
+    if m2:
+        level = max(2, len(m2.group(1)) - 1)
+        section = text[m2.start():]
+        end = re.search(rf"(?m)^(={{1,{level}}})(?!=)[^\n]+?\1\s*$", section)
+        return (section[:end.start()] if end else section).strip()
+    return ""
 
 
 def main():
@@ -64,10 +85,9 @@ def main():
         prev_data = None
 
     previous = (prev_data or {}).get("weapons", {})
-    prev_missing = (prev_data or {}).get("missing", [])
-
     weapons = {}
     missing = []
+    errors = {}
     targets = NATIVE + [f"{w} Incarnon Genesis" for w in GENESIS]
 
     for title in targets:
@@ -80,21 +100,21 @@ def main():
             else:
                 weapons[key] = previous.get(key, "")
                 missing.append(key)
+                errors[key] = f"Heading not found (page len={len(text)})"
             print(f"{key}: {len(evo)} chars")
         except Exception as err:
             weapons[key] = previous.get(key, "")
             missing.append(key)
+            errors[key] = str(err)
             print(f"{key}: ERROR ({err})")
         time.sleep(REQUEST_DELAY)
-
-    if prev_data is not None and weapons == previous and missing == prev_missing:
-        print("No Incarnon changes detected.")
-        return
 
     payload = {
         "updated_at": datetime.now(timezone.utc).isoformat(),
         "count": len(weapons),
+        "found": sum(1 for v in weapons.values() if v),
         "missing": missing,
+        "errors": errors,
         "weapons": weapons,
     }
     with open("incarnon_raw.json", "w", encoding="utf-8") as f:
