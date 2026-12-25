@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:07:04Z",
+  "generatedAt": "2026-12-25T22:07:09Z",
   "sources": {
     "deUsage": "https://www-static.warframe.com/repos/WarframeUsageData2025.json",
     "wfcd": "WFCD/warframe-items (Primary/Secondary/Melee)",
@@ -259,7 +259,7 @@
       },
       "signals": {
         "highMrUsagePct": 6.6093,
-        "wfmDailyVolume": 68,
+        "wfmDailyVolume": 76,
         "wfmMedianPrice": 10.0
       },
       "stats": {
@@ -288,8 +288,8 @@
       },
       "signals": {
         "highMrUsagePct": 6.0788,
-        "wfmDailyVolume": 58,
-        "wfmMedianPrice": 20.0
+        "wfmDailyVolume": 57,
+        "wfmMedianPrice": 19.5
       },
       "stats": {
         "critChance": 0.039999999,
@@ -347,7 +347,7 @@
       },
       "signals": {
         "highMrUsagePct": 4.4604,
-        "wfmDailyVolume": 70,
+        "wfmDailyVolume": 84,
         "wfmMedianPrice": 80.0
       },
       "stats": {
@@ -378,7 +378,7 @@
       },
       "signals": {
         "highMrUsagePct": 4.3908,
-        "wfmDailyVolume": 265,
+        "wfmDailyVolume": 276,
         "wfmMedianPrice": 63.0
       },
       "stats": {
@@ -407,7 +407,7 @@
       },
       "signals": {
         "highMrUsagePct": 4.2467,
-        "wfmDailyVolume": 27,
+        "wfmDailyVolume": 28,
         "wfmMedianPrice": 30.0
       },
       "stats": {
@@ -437,7 +437,7 @@
       },
       "signals": {
         "highMrUsagePct": 3.9975,
-        "wfmDailyVolume": 36,
+        "wfmDailyVolume": 40,
         "wfmMedianPrice": 50.0
       },
       "stats": {
@@ -525,8 +525,8 @@
       },
       "signals": {
         "highMrUsagePct": 3.3732,
-        "wfmDailyVolume": 54,
-        "wfmMedianPrice": 76.8
+        "wfmDailyVolume": 55,
+        "wfmMedianPrice": 75.0
       },
       "stats": {
         "critChance": 0.15000001,
@@ -555,7 +555,7 @@
       },
       "signals": {
         "highMrUsagePct": 3.372,
-        "wfmDailyVolume": 75,
+        "wfmDailyVolume": 69,
         "wfmMedianPrice": 42.2
       },
       "stats": {
@@ -584,7 +584,7 @@
       },
       "signals": {
         "highMrUsagePct": 3.2878,
-        "wfmDailyVolume": 108,
+        "wfmDailyVolume": 106,
         "wfmMedianPrice": 20.0
       },
       "stats": {
@@ -731,7 +731,7 @@
       },
       "signals": {
         "highMrUsagePct": 2.9127,
-        "wfmDailyVolume": 32,
+        "wfmDailyVolume": 34,
         "wfmMedianPrice": 49.5
       },
       "stats": {
@@ -849,7 +849,7 @@
       },
       "signals": {
         "highMrUsagePct": 2.6027,
-        "wfmDailyVolume": 51,
+        "wfmDailyVolume": 52,
         "wfmMedianPrice": 35.0
       },
       "stats": {
@@ -970,7 +970,7 @@
       },
       "signals": {
         "highMrUsagePct": 2.0918,
-        "wfmDailyVolume": 44,
+        "wfmDailyVolume": 49,
         "wfmMedianPrice": 6.0
       },
       "stats": {
@@ -1089,7 +1089,7 @@
       },
       "signals": {
         "highMrUsagePct": 1.7994,
-        "wfmDailyVolume": 108,
+        "wfmDailyVolume": 125,
         "wfmMedianPrice": 10.0
       },
       "stats": {
@@ -1118,7 +1118,7 @@
       },
       "signals": {
         "highMrUsagePct": 1.7825,
-        "wfmDailyVolume": 18,
+        "wfmDailyVolume": 20,
         "wfmMedianPrice": 60.0
       },
       "stats": {
@@ -1149,7 +1149,7 @@
       },
       "signals": {
         "highMrUsagePct": 1.7756,
-        "wfmDailyVolume": 36,
+        "wfmDailyVolume": 35,
         "wfmMedianPrice": 40.0
       },
       "stats": {
@@ -1418,8 +1418,8 @@
       },
       "signals": {
         "highMrUsagePct": 1.4735,
-        "wfmDailyVolume": 48,
-        "wfmMedianPrice": 26.0
+        "wfmDailyVolume": 50,
+        "wfmMedianPrice": 25.0
       },
       "stats": {
         "critChance": 0.23999999,
@@ -1536,7 +1536,7 @@
       },
       "signals": {
         "highMrUsagePct": 1.441,
-        "wfmDailyVolume": 38,
+        "wfmDailyVolume": 35,
         "wfmMedianPrice": 50.0
       },
       "stats": {
@@ -1657,7 +1657,7 @@
       },
       "signals": {
         "highMrUsagePct": 1.3298,
-        "wfmDailyVolume": 6,
+        "wfmDailyVolume": 5,
         "wfmMedianPrice": 50.0
       },
       "stats": {
@@ -1688,8 +1688,8 @@
       },
       "signals": {
         "highMrUsagePct": 1.3044,
-        "wfmDailyVolume": 24,
-        "wfmMedianPrice": 59.0
+        "wfmDailyVolume": 27,
+        "wfmMedianPrice": 58.0
       },
       "stats": {
         "critChance": 0.31999999,
@@ -1746,7 +1746,7 @@
       },
       "signals": {
         "highMrUsagePct": 1.2552,
-        "wfmDailyVolume": 42,
+        "wfmDailyVolume": 41,
         "wfmMedianPrice": 40.0
       },
       "stats": {
@@ -1838,7 +1838,7 @@
       },
       "signals": {
         "highMrUsagePct": 1.207,
-        "wfmDailyVolume": 9,
+        "wfmDailyVolume": 11,
         "wfmMedianPrice": 35.0
       },
       "stats": {
@@ -1869,7 +1869,7 @@
       "signals": {
         "highMrUsagePct": 1.2022,
         "wfmDailyVolume": 8,
-        "wfmMedianPrice": 46.5
+        "wfmMedianPrice": 48.0
       },
       "stats": {
         "critChance": 0.18000001,
@@ -1897,8 +1897,8 @@
       },
       "signals": {
         "highMrUsagePct": 1.1899,
-        "wfmDailyVolume": 26,
-        "wfmMedianPrice": 50.0
+        "wfmDailyVolume": 29,
+        "wfmMedianPrice": 49.5
       },
       "stats": {
         "critChance": 0.23999999,
@@ -1955,8 +1955,8 @@
       },
       "signals": {
         "highMrUsagePct": 1.1185,
-        "wfmDailyVolume": 12,
-        "wfmMedianPrice": 95.0
+        "wfmDailyVolume": 11,
+        "wfmMedianPrice": 95.5
       },
       "stats": {
         "critChance": 0.22,
@@ -2043,8 +2043,8 @@
       },
       "signals": {
         "highMrUsagePct": 1.0942,
-        "wfmDailyVolume": 62,
-        "wfmMedianPrice": 5.0
+        "wfmDailyVolume": 67,
+        "wfmMedianPrice": 5.5
       },
       "stats": {
         "critChance": 0.12,
@@ -2132,7 +2132,7 @@
       },
       "signals": {
         "highMrUsagePct": 1.0681,
-        "wfmDailyVolume": 53,
+        "wfmDailyVolume": 55,
         "wfmMedianPrice": 40.0
       },
       "stats": {
@@ -2161,8 +2161,8 @@
       },
       "signals": {
         "highMrUsagePct": 1.0644,
-        "wfmDailyVolume": 62,
-        "wfmMedianPrice": 68.0
+        "wfmDailyVolume": 65,
+        "wfmMedianPrice": 67.8
       },
       "stats": {
         "critChance": 0.11,
@@ -2338,7 +2338,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.988,
-        "wfmDailyVolume": 28,
+        "wfmDailyVolume": 29,
         "wfmMedianPrice": 35.0
       },
       "stats": {
@@ -2576,8 +2576,8 @@
       },
       "signals": {
         "highMrUsagePct": 0.8912,
-        "wfmDailyVolume": 80,
-        "wfmMedianPrice": 9.0
+        "wfmDailyVolume": 128,
+        "wfmMedianPrice": 10.0
       },
       "stats": {
         "critChance": 0.23999999,
@@ -2606,8 +2606,8 @@
       },
       "signals": {
         "highMrUsagePct": 0.8803,
-        "wfmDailyVolume": 32,
-        "wfmMedianPrice": 44.2
+        "wfmDailyVolume": 31,
+        "wfmMedianPrice": 42.5
       },
       "stats": {
         "critChance": 0.38,
@@ -2722,7 +2722,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.8201,
-        "wfmDailyVolume": 22,
+        "wfmDailyVolume": 20,
         "wfmMedianPrice": 40.0
       },
       "stats": {
@@ -2871,7 +2871,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.7471,
-        "wfmDailyVolume": 21,
+        "wfmDailyVolume": 24,
         "wfmMedianPrice": 60.0
       },
       "stats": {
@@ -3106,8 +3106,8 @@
       },
       "signals": {
         "highMrUsagePct": 0.6673,
-        "wfmDailyVolume": 18,
-        "wfmMedianPrice": 25.0
+        "wfmDailyVolume": 22,
+        "wfmMedianPrice": 27.5
       },
       "stats": {
         "critChance": 0.2,
@@ -3136,8 +3136,8 @@
       },
       "signals": {
         "highMrUsagePct": 0.6618,
-        "wfmDailyVolume": 30,
-        "wfmMedianPrice": 25.0
+        "wfmDailyVolume": 31,
+        "wfmMedianPrice": 24.0
       },
       "stats": {
         "critChance": 0.12,
@@ -3225,7 +3225,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.6343,
-        "wfmDailyVolume": 23,
+        "wfmDailyVolume": 22,
         "wfmMedianPrice": 39.0
       },
       "stats": {
@@ -3283,8 +3283,8 @@
       },
       "signals": {
         "highMrUsagePct": 0.6228,
-        "wfmDailyVolume": 46,
-        "wfmMedianPrice": 8.0
+        "wfmDailyVolume": 54,
+        "wfmMedianPrice": 9.0
       },
       "stats": {
         "critChance": 0.44999999,
@@ -3312,8 +3312,8 @@
       },
       "signals": {
         "highMrUsagePct": 0.6221,
-        "wfmDailyVolume": 34,
-        "wfmMedianPrice": 77.5
+        "wfmDailyVolume": 35,
+        "wfmMedianPrice": 76.0
       },
       "stats": {
         "critChance": 0.30000001,
@@ -3460,7 +3460,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.5893,
-        "wfmDailyVolume": 21,
+        "wfmDailyVolume": 22,
         "wfmMedianPrice": 35.0
       },
       "stats": {
@@ -3634,7 +3634,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.5549,
-        "wfmDailyVolume": 34,
+        "wfmDailyVolume": 36,
         "wfmMedianPrice": 25.0
       },
       "stats": {
@@ -3811,7 +3811,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.5336,
-        "wfmDailyVolume": 28,
+        "wfmDailyVolume": 30,
         "wfmMedianPrice": 70.0
       },
       "stats": {
@@ -3992,7 +3992,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.5047,
-        "wfmDailyVolume": 17,
+        "wfmDailyVolume": 20,
         "wfmMedianPrice": 58.0
       },
       "stats": {
@@ -4052,7 +4052,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.4946,
-        "wfmDailyVolume": 33,
+        "wfmDailyVolume": 38,
         "wfmMedianPrice": 30.0
       },
       "stats": {
@@ -4081,8 +4081,8 @@
       },
       "signals": {
         "highMrUsagePct": 0.4938,
-        "wfmDailyVolume": 17,
-        "wfmMedianPrice": 23.8
+        "wfmDailyVolume": 20,
+        "wfmMedianPrice": 25.0
       },
       "stats": {
         "critChance": 0.12,
@@ -4171,8 +4171,8 @@
       },
       "signals": {
         "highMrUsagePct": 0.4838,
-        "wfmDailyVolume": 18,
-        "wfmMedianPrice": 87.0
+        "wfmDailyVolume": 20,
+        "wfmMedianPrice": 88.0
       },
       "stats": {
         "critChance": 0.23999999,
@@ -4350,8 +4350,8 @@
       },
       "signals": {
         "highMrUsagePct": 0.4373,
-        "wfmDailyVolume": 104,
-        "wfmMedianPrice": 13.0
+        "wfmDailyVolume": 146,
+        "wfmMedianPrice": 13.5
       },
       "stats": {
         "critChance": 0.40000001,
@@ -4379,7 +4379,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.4316,
-        "wfmDailyVolume": 13,
+        "wfmDailyVolume": 14,
         "wfmMedianPrice": 90.0
       },
       "stats": {
@@ -4410,7 +4410,7 @@
       },
       "signals": {
         "highMrUsagePct": 0.4287,
-        "wfmDailyVolume": 29,
+        "wfmDailyVolume": 34,
         "wfmMedianPrice": 25.0
       },
       "stats": {
