@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T05:48:56.509320+00:00",
+  "updated_at": "2026-12-28T15:57:55.902130+00:00",
   "source": "Warframe Wiki (CC BY-NC-SA 3.0)",
   "count": 53,
   "variantIndex": {
@@ -219,7 +219,7 @@
             {
               "id": "laetum_e4_caput_mortuum",
               "name": "Caput Mortuum",
-              "notes": "Affects both modes.",
+              "notes": "Affects both modes.\nBonus is additive with Headshot bonuses like Secondary Deadhead.\nBonus is multiplicative to Weakpoint bonuses like Pistol Acuity and Crack Shot.",
               "variants": {
                 "Laetum": {
                   "description": "+50% Headshot damage",
@@ -6822,7 +6822,7 @@
             {
               "id": "dual_toxocyst_e1_incarnon_form",
               "name": "Incarnon Form",
-              "notes": "Incarnon Form becomes fully automatic with higher Critical Chance, Critical Multiplier, Status Chance, Fire Rate, significantly less Recoil, and shots now ricochet to 1 nearby enemy per shot within 5 meters of the main target.\nThe ricochet is capable of headshotting and triggering Dual Toxocyst's Frenzy buff.\nAdditional pellets generated via Multishot can ricochet into different targets.\nRicochet rounds are affected by Galvanized Shot and the base damage values of both Evolution II perks.\nBy using Punch Through every enemy hit with the main shot along the punch through line creates ricochet rounds.\nEnemies in a Ragdoll state cannot be hit by ricochet rounds so any grouping tool that isn't Magus Anomaly or Ensnare will prevent ricochet shots from hitting any of the other grouped targets.",
+              "notes": "Incarnon Form becomes fully automatic, with higher Critical Chance, Critical Multiplier, Status Chance, and Fire Rate, as well as significantly less Recoil. Shots also now Ricochet to 1 nearby enemy within 5 meters of the target.\nThe ricochet is capable of headshotting, triggering Dual Toxocyst's Frenzy buff and mods like Galvanized Crosshairs.\nAdditional pellets generated via Multishot can ricochet into different targets.\nRicochet rounds are affected by Galvanized Shot and the base damage bonuses of both Evolution II perks.\nWhen modded for Punch Through, every enemy hit by the main shot along the punch through line creates additional ricochet rounds.\nEnemies in a Ragdoll state cannot be hit by ricochet rounds, so many grouping tools will prevent ricochet shots from hitting any of the other grouped targets.",
               "variants": {
                 "Dual Toxocyst": {
                   "description": "Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.\nGain an Auto Fire mode and Ricochet.",
@@ -6839,7 +6839,7 @@
             {
               "id": "dual_toxocyst_e2_carnage_reign",
               "name": "Carnage Reign",
-              "notes": "Damage per Status Type bonus has an unlisted requirement of \"With Energy Max ≥ 200.\"",
+              "notes": "Damage per Status Type bonus has an unlisted requirement of \"With Energy Max ≥ 200.\"\nLike all additive Damage per Status Type effects, this bonus does not apply to the 60 bonus damage provided by this evolution, making the bonus about 45% less effective than it should be.",
               "variants": {
                 "Dual Toxocyst": {
                   "description": "Increase Base Damage by +60.\n+33% Direct Damage per Status Type affecting the target.",
